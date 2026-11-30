@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Popularne zadania"
+      "title": "Popularne zadania",
+      "all": "Pokaż wszystkie narzędzia"
     }
   },
   "kb": {
@@ -1076,7 +1077,7 @@
   },
   "pixels": {
     "title": "Zmiana rozmiaru zdjęcia w pikselach online - za darmo",
-    "description": "Zmiana rozmiaru zdjęcia w pikselach online za darmo: wpisz szerokość i wysokość w px, zachowaj proporcje, dopasuj lub przytnij. Bez rejestracji, prywatnie.",
+    "description": "Zmiana rozmiaru zdjęcia w pikselach online za darmo: wpisz rozmiar zdjęcia (szerokość i wysokość w px), dopasuj lub przytnij. Bez rejestracji, prywatnie.",
     "h1": "Zmiana rozmiaru zdjęcia w pikselach",
     "intro": "Ustaw dokładną szerokość i wysokość obrazu w pikselach, do strony internetowej, formularza, miniatury lub posta w mediach społecznościowych. Dodaj obraz, wpisz rozmiar i pobierz wynik. Proporcje są domyślnie zablokowane, więc nic nie wygląda na rozciągnięte.",
     "blurb": "Ustaw dokładną szerokość i wysokość w pikselach.",

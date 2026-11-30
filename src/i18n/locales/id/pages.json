@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Tugas populer"
+      "title": "Tugas populer",
+      "all": "Tampilkan semua alat"
     }
   },
   "kb": {

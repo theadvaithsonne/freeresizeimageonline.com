@@ -67,6 +67,15 @@ const showInline = ads && INLINE_ADS_LIVE;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    {/* Offline use and "install as app": saves this site's own files only (public/sw.js). */}
+    <script is:inline>
+      if ('serviceWorker' in navigator && window.isSecureContext) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script>
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t(lang, 'brand.name')} />

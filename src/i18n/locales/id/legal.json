@@ -82,7 +82,7 @@
         },
         {
           "title": "Cookie dan penyimpanan lokal",
-          "text": "Kami menyimpan pilihan Anda, seperti tema dan bahasa, di penyimpanan lokal (local storage) browser Anda, dan pilihan untuk menyembunyikan saran bahasa di penyimpanan sesi (session storage). Data ini tetap berada di perangkat Anda. Mitra periklanan dapat menetapkan cookie seperti yang dijelaskan di bagian berikutnya."
+          "text": "Kami menyimpan pilihan Anda, seperti tema dan bahasa, di penyimpanan lokal (local storage) browser Anda, dan pilihan untuk menyembunyikan saran bahasa di penyimpanan sesi (session storage). Data ini tetap berada di perangkat Anda. Agar alat ini juga berfungsi tanpa koneksi, browser Anda menyimpan salinan halaman dan file milik situs ini (tidak pernah gambar Anda); menghapus data situs di browser Anda akan menghilangkan salinan tersebut. Mitra periklanan dapat menetapkan cookie seperti yang dijelaskan di bagian berikutnya."
         },
         {
           "title": "Periklanan",

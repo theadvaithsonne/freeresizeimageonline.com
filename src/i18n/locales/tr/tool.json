@@ -43,7 +43,9 @@
       "target": "Dosya boyutunu sınırla",
       "targetValue": "En büyük dosya boyutu",
       "targetNote": "Sınıra sığan en iyi kalite sizin için seçilir.",
-      "pngNote": "PNG kayıpsızdır. Dosyayı belirgin biçimde küçültmek için JPG veya WebP seçin."
+      "pngNote": "PNG kayıpsızdır. Dosyayı belirgin biçimde küçültmek için JPG veya WebP seçin.",
+      "fileDpi": "Dosyadaki baskı çözünürlüğü (DPI)",
+      "fileDpiNote": "İsteğe bağlı, JPG ve PNG için. Bazı formlar ve baskı merkezleri 300 ister."
     },
     "actions": {
       "resize": "Resimleri boyutlandır",
@@ -52,7 +54,13 @@
       "download": "İndir",
       "working": "Çalışıyor...",
       "saveAs": "Şu biçimde indir",
-      "sameAsResized": "Yeniden boyutlandırılmış hâliyle aynı"
+      "sameAsResized": "Yeniden boyutlandırılmış hâliyle aynı",
+      "more": "Daha fazla seçenek",
+      "compressMore": "Daha fazla sıkıştır",
+      "makePdf": "PDF oluştur",
+      "compare": "Karşılaştır",
+      "close": "Kapat",
+      "edit": "{name} dosyasını kırp veya döndür"
     },
     "status": {
       "queued": "Bekliyor",
@@ -111,7 +119,8 @@
       "resized": "Yeni boyut",
       "allFailed": "Hiçbir resim boyutlandırılamadı. Kartlardaki iletileri okuyun veya ayarları değiştirip tekrar deneyin.",
       "limitNote": "PNG, dosya boyutu sınırınıza sığacak kadar küçültülemez. Sınıra uymak için JPG veya WebP seçin.",
-      "progress": "Boyutlandırma ilerlemesi"
+      "progress": "Boyutlandırma ilerlemesi",
+      "pdfLimit": "Tek bir PDF'ye yalnızca ilk {max} resim sığar."
     },
     "noscript": "Resimleri tarayıcınızda boyutlandırmak için JavaScript gerekir. Lütfen JavaScript'i açın.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Fotoğraf baskısı",
         "card": "Kartvizit"
       }
+    },
+    "edit": {
+      "title": "Kırp ve döndür",
+      "hint": "Kalacak kısmı seçmek için kutuyu veya köşelerini sürükleyin.",
+      "area": "Resmin korunacak kısmı",
+      "shape": "Şekil",
+      "free": "Serbest",
+      "original": "Orijinal oran",
+      "square": "Kare",
+      "passport": "Pasaport fotoğrafı",
+      "rotateLeft": "Sola döndür",
+      "rotateRight": "Sağa döndür",
+      "flip": "Aynala",
+      "apply": "Uygula",
+      "reset": "Tüm değişiklikleri geri al"
+    },
+    "compare": {
+      "title": "Önce ve sonra",
+      "hint": "Karşılaştırmak için kaydırıcıyı sürükleyin.",
+      "slider": "Orijinalin ne kadarı gösterilsin"
     }
   }
 }

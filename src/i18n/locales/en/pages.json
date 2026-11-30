@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Popular tasks"
+      "title": "Popular tasks",
+      "all": "Show all tools"
     }
   },
   "kb": {
@@ -1075,10 +1076,10 @@
     }
   },
   "pixels": {
-    "title": "Resize Image in Pixels Online - Set Width and Height",
-    "description": "Resize image in pixels online free: enter the exact width and height, keep the aspect ratio, fit or crop. No signup, and your images stay on your device.",
-    "h1": "Resize image in pixels",
-    "intro": "Set the exact width and height of a picture in pixels, for a website, an application form, a thumbnail or a social media post. Add your image, type the size and download the result. The aspect ratio is locked by default, so nothing looks stretched.",
+    "title": "Resize Image Pixels Online - Change Pixel Size Free",
+    "description": "Resize image pixels online free: change the pixel size to any width and height, keep the proportions, fit or crop. No signup, images stay on your device.",
+    "h1": "Resize image pixels (change pixel size)",
+    "intro": "Change the pixel size of a picture for a website, an application form, a thumbnail or a social media post. Add your image, type the new width or height and download the result. The aspect ratio is locked by default, so nothing looks stretched.",
     "blurb": "Set the exact width and height in pixels.",
     "steps": [
       {
@@ -1087,7 +1088,7 @@
       },
       {
         "title": "Enter the width and height",
-        "text": "Type a width, a height or both. Keep Lock aspect ratio on to avoid a stretched picture. If you give both, choose whether the picture is fitted, cropped or stretched."
+        "text": "The picture's current size is filled in. Type a new width, height or both, and keep Lock aspect ratio on to avoid a stretched picture. If you give both, choose whether the picture is fitted, cropped or stretched."
       },
       {
         "title": "Resize and download",
@@ -1109,7 +1110,7 @@
     "faq": {
       "items": [
         {
-          "q": "How do I resize an image to a specific size in pixels?",
+          "q": "How do I change the pixel size of a picture?",
           "a": "Add the image, type the width and height under Size and press Resize images. Make sure the unit is set to px."
         },
         {

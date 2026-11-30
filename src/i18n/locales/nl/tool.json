@@ -43,7 +43,9 @@
       "target": "Bestandsgrootte beperken",
       "targetValue": "Maximale bestandsgrootte",
       "targetNote": "We kiezen automatisch de beste kwaliteit die past.",
-      "pngNote": "PNG is verliesvrij. Kies JPG of WebP om een bestand veel kleiner te maken."
+      "pngNote": "PNG is verliesvrij. Kies JPG of WebP om een bestand veel kleiner te maken.",
+      "fileDpi": "Afdrukresolutie in het bestand (DPI)",
+      "fileDpiNote": "Optioneel, voor JPG en PNG. Sommige formulieren en drukkerijen vragen om 300."
     },
     "actions": {
       "resize": "Formaat wijzigen",
@@ -52,7 +54,13 @@
       "download": "Downloaden",
       "working": "Bezig...",
       "saveAs": "Downloaden als",
-      "sameAsResized": "Hetzelfde als het resultaat"
+      "sameAsResized": "Hetzelfde als het resultaat",
+      "more": "Meer opties",
+      "compressMore": "Meer comprimeren",
+      "makePdf": "PDF maken",
+      "compare": "Vergelijken",
+      "close": "Sluiten",
+      "edit": "{name} bijsnijden of draaien"
     },
     "status": {
       "queued": "Wachten",
@@ -111,7 +119,8 @@
       "resized": "Nieuw formaat",
       "allFailed": "Er kon geen enkele afbeelding worden aangepast. Lees de berichten op de kaarten of wijzig de instellingen en probeer het opnieuw.",
       "limitNote": "Een PNG kan niet kleiner worden gemaakt om binnen je limiet voor de bestandsgrootte te blijven. Kies JPG of WebP om de limiet te halen.",
-      "progress": "Voortgang van het formaat wijzigen"
+      "progress": "Voortgang van het formaat wijzigen",
+      "pdfLimit": "Alleen de eerste {max} afbeeldingen passen in één PDF."
     },
     "noscript": "JavaScript is nodig om afbeeldingen in je browser te verkleinen. Schakel het in.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Fotoafdruk",
         "card": "Visitekaartje"
       }
+    },
+    "edit": {
+      "title": "Bijsnijden en draaien",
+      "hint": "Sleep het kader of de hoeken ervan om te kiezen wat je wilt behouden.",
+      "area": "Deel van de afbeelding dat je wilt behouden",
+      "shape": "Vorm",
+      "free": "Vrij",
+      "original": "Originele verhouding",
+      "square": "Vierkant",
+      "passport": "Pasfoto",
+      "rotateLeft": "Linksom draaien",
+      "rotateRight": "Rechtsom draaien",
+      "flip": "Spiegelen",
+      "apply": "Toepassen",
+      "reset": "Alle wijzigingen ongedaan maken"
+    },
+    "compare": {
+      "title": "Voor en na",
+      "hint": "Sleep de schuifregelaar om te vergelijken.",
+      "slider": "Hoeveel van het origineel wordt getoond"
     }
   }
 }

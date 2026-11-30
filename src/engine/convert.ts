@@ -1,3 +1,4 @@
+import { blobWithDpi } from './dpi';
 import type { Encoder } from './encoder';
 import { baseName, extensionFor } from './naming';
 import { fitToTargetSize } from './target-size';
@@ -25,6 +26,8 @@ export async function convertResult(
     background?: string;
     /** Keep the converted file under this many bytes (JPG and WebP: the quality is searched; PNG cannot be reduced). */
     targetBytes?: number;
+    /** Print resolution to write into a JPG or PNG (the one the resized result was made with). */
+    dpi?: number;
   } = {},
 ): Promise<ConvertedFile> {
   if (result.format === format) return { blob: result.blob, name: result.name, format };
@@ -58,14 +61,15 @@ export async function convertResult(
         minScale: 1,
         encode: async (quality) => {
           const out = await encoder.encode(format, quality, false);
-          return { size: out.size, data: out.blob };
+          const blob = await blobWithDpi(out.blob, format, options.dpi);
+          return { size: blob.size, data: blob };
         },
       });
       return { blob: fit.data, name, format, reachedTarget: fit.reachedTarget };
     }
 
     const encoded = await encoder.encode(format, options.quality ?? 0.92, true);
-    return { blob: encoded.blob, name, format };
+    return { blob: await blobWithDpi(encoded.blob, format, options.dpi), name, format };
   } finally {
     bitmap.close();
   }

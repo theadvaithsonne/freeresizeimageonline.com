@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Beliebte Aufgaben"
+      "title": "Beliebte Aufgaben",
+      "all": "Alle Tools anzeigen"
     }
   },
   "kb": {

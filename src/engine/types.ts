@@ -32,6 +32,8 @@ export interface ResizeOptions {
   targetBytes?: number;
   /** CSS color used to replace transparency when the output is JPEG. */
   background: string;
+  /** Print resolution written into a JPG or PNG result (the pixels do not change). Left out when not wanted. */
+  writeDpi?: number;
 }
 
 export const DEFAULT_OPTIONS: ResizeOptions = {

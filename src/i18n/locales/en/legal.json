@@ -82,7 +82,7 @@
         },
         {
           "title": "Cookies and local storage",
-          "text": "We save your choices, such as theme and language, in your browser's local storage, and the choice to hide the language suggestion in its session storage. This stays on your device. Advertising partners may set cookies as described in the next section."
+          "text": "We save your choices, such as theme and language, in your browser's local storage, and the choice to hide the language suggestion in its session storage. This stays on your device. So that the tool also works without a connection, your browser keeps a copy of this site's own pages and files (never your pictures); clearing the site data in your browser removes it. Advertising partners may set cookies as described in the next section."
         },
         {
           "title": "Advertising",

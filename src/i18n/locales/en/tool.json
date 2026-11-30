@@ -43,7 +43,9 @@
       "target": "Limit the file size",
       "targetValue": "Maximum file size",
       "targetNote": "The best quality that fits is chosen for you.",
-      "pngNote": "PNG is lossless. To make a file much smaller, choose JPG or WebP."
+      "pngNote": "PNG is lossless. To make a file much smaller, choose JPG or WebP.",
+      "fileDpi": "Print resolution in the file (DPI)",
+      "fileDpiNote": "Optional, for JPG and PNG. Some forms and print shops ask for 300."
     },
     "actions": {
       "resize": "Resize images",
@@ -52,7 +54,13 @@
       "download": "Download",
       "working": "Working...",
       "saveAs": "Download as",
-      "sameAsResized": "Same as resized"
+      "sameAsResized": "Same as resized",
+      "more": "More options",
+      "compressMore": "Compress more",
+      "makePdf": "Make a PDF",
+      "compare": "Compare",
+      "close": "Close",
+      "edit": "Crop or rotate {name}"
     },
     "status": {
       "queued": "Waiting",
@@ -111,7 +119,8 @@
       "resized": "Resized",
       "allFailed": "No image could be resized. Read the messages on the cards, or change the settings and try again.",
       "limitNote": "PNG cannot be made smaller to fit your file size limit. Choose JPG or WebP to keep it.",
-      "progress": "Resizing progress"
+      "progress": "Resizing progress",
+      "pdfLimit": "Only the first {max} pictures fit in one PDF."
     },
     "noscript": "JavaScript is needed to resize images in your browser. Please turn it on.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Photo print",
         "card": "Business card"
       }
+    },
+    "edit": {
+      "title": "Crop and rotate",
+      "hint": "Drag the box or its corners to choose what to keep.",
+      "area": "Part of the picture to keep",
+      "shape": "Shape",
+      "free": "Free",
+      "original": "Original shape",
+      "square": "Square",
+      "passport": "Passport photo",
+      "rotateLeft": "Rotate left",
+      "rotateRight": "Rotate right",
+      "flip": "Flip",
+      "apply": "Apply",
+      "reset": "Undo all changes"
+    },
+    "compare": {
+      "title": "Before and after",
+      "hint": "Drag the slider to compare.",
+      "slider": "How much of the original to show"
     }
   }
 }

@@ -43,7 +43,9 @@
       "target": "Giới hạn dung lượng tệp",
       "targetValue": "Dung lượng tệp tối đa",
       "targetNote": "Công cụ sẽ tự chọn chất lượng tốt nhất vẫn nằm trong giới hạn.",
-      "pngNote": "PNG là định dạng không làm giảm chất lượng. Muốn tệp nhẹ hơn nhiều, hãy chọn JPG hoặc WebP."
+      "pngNote": "PNG là định dạng không làm giảm chất lượng. Muốn tệp nhẹ hơn nhiều, hãy chọn JPG hoặc WebP.",
+      "fileDpi": "Độ phân giải in ghi trong tệp (DPI)",
+      "fileDpiNote": "Không bắt buộc, dành cho JPG và PNG. Một số biểu mẫu và tiệm in yêu cầu 300."
     },
     "actions": {
       "resize": "Đổi kích thước ảnh",
@@ -52,7 +54,13 @@
       "download": "Tải xuống",
       "working": "Đang xử lý...",
       "saveAs": "Tải xuống dưới dạng",
-      "sameAsResized": "Giữ nguyên như kết quả"
+      "sameAsResized": "Giữ nguyên như kết quả",
+      "more": "Thêm tùy chọn",
+      "compressMore": "Nén thêm",
+      "makePdf": "Tạo PDF",
+      "compare": "So sánh",
+      "close": "Đóng",
+      "edit": "Cắt hoặc xoay {name}"
     },
     "status": {
       "queued": "Đang chờ",
@@ -111,7 +119,8 @@
       "resized": "Sau khi đổi",
       "allFailed": "Không đổi được kích thước ảnh nào. Hãy đọc thông báo trên các thẻ, hoặc đổi cài đặt rồi thử lại.",
       "limitNote": "Không thể làm PNG nhẹ hơn để vừa giới hạn dung lượng tệp của bạn. Hãy chọn JPG hoặc WebP để giữ giới hạn đó.",
-      "progress": "Tiến độ đổi kích thước"
+      "progress": "Tiến độ đổi kích thước",
+      "pdfLimit": "Một tệp PDF chỉ chứa được {max} ảnh đầu tiên."
     },
     "noscript": "Cần bật JavaScript để đổi kích thước ảnh ngay trong trình duyệt. Vui lòng bật JavaScript.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Ảnh in",
         "card": "Danh thiếp"
       }
+    },
+    "edit": {
+      "title": "Cắt và xoay",
+      "hint": "Kéo khung hoặc các góc khung để chọn phần muốn giữ lại.",
+      "area": "Phần ảnh muốn giữ lại",
+      "shape": "Hình dạng",
+      "free": "Tự do",
+      "original": "Tỷ lệ gốc",
+      "square": "Hình vuông",
+      "passport": "Ảnh hộ chiếu",
+      "rotateLeft": "Xoay trái",
+      "rotateRight": "Xoay phải",
+      "flip": "Lật",
+      "apply": "Áp dụng",
+      "reset": "Hoàn tác mọi thay đổi"
+    },
+    "compare": {
+      "title": "Trước và sau",
+      "hint": "Kéo thanh trượt để so sánh.",
+      "slider": "Phần ảnh gốc được hiển thị"
     }
   }
 }

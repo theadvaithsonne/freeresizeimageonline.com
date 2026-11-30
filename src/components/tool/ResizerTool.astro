@@ -60,6 +60,15 @@ const clientData = {
       <p class="tool__notice" role="alert" data-notice hidden></p>
       <noscript><p class="tool__notice">{t(lang, 'tool.noscript')}</p></noscript>
 
+      <!-- Once pictures are added the main button is right here, with a line saying what it will do. -->
+      <div class="quick" data-quick hidden>
+        <button type="button" class="btn btn--big quick__run" data-quick-run>{t(lang, 'tool.actions.resize')}</button>
+        <p class="quick__summary">
+          <span data-quick-summary></span>
+          <button type="button" class="link-button quick__change" data-quick-change>{t(lang, 'tool.results.back')}</button>
+        </p>
+      </div>
+
       <div class="files" data-files hidden>
         <div class="files__head">
           <h2 class="files__title" data-files-title></h2>
@@ -150,12 +159,6 @@ const clientData = {
         <p class="field__note" data-png-note hidden>{t(lang, 'tool.options.pngNote')}</p>
       </div>
 
-      <div class="field" data-quality-field>
-        <label for="opt-quality">{t(lang, 'tool.options.quality')}: <output data-quality-out>85</output></label>
-        <input id="opt-quality" type="range" min="10" max="100" value="85" data-quality />
-        <p class="field__note">{t(lang, 'tool.options.qualityNote')}</p>
-      </div>
-
       <div class="field">
         <label class="check"><input type="checkbox" data-target-toggle /><span>{t(lang, 'tool.options.target')}</span></label>
         <div class="row row--target" data-target-row hidden>
@@ -173,6 +176,23 @@ const clientData = {
       <div class="actions" data-actions>
         <button type="submit" class="btn btn--big" data-run disabled>{t(lang, 'tool.actions.resize')}</button>
       </div>
+
+      <!-- The settings most people leave alone, below the button. Open on the pages where quality is the point. -->
+      <details class="more" data-more open={mode === 'keep'}>
+        <summary>{t(lang, 'tool.actions.more')}</summary>
+        <div class="more__body">
+          <div class="field" data-quality-field>
+            <label for="opt-quality">{t(lang, 'tool.options.quality')}: <output data-quality-out>85</output></label>
+            <input id="opt-quality" type="range" min="10" max="100" value="85" data-quality />
+            <p class="field__note">{t(lang, 'tool.options.qualityNote')}</p>
+          </div>
+          <div class="field">
+            <label for="opt-file-dpi">{t(lang, 'tool.options.fileDpi')}</label>
+            <input id="opt-file-dpi" type="number" inputmode="numeric" min="1" max="2400" step="1" placeholder="300" data-file-dpi />
+            <p class="field__note">{t(lang, 'tool.options.fileDpiNote')}</p>
+          </div>
+        </div>
+      </details>
     </form>
   </div>
 
@@ -209,6 +229,12 @@ const clientData = {
       </div>
     </div>
 
+    <!-- Carry on with the results without adding them again (not part of the sticky toolbar) -->
+    <div class="results__next" data-next-group hidden>
+      <button type="button" class="btn btn--ghost" data-compress-more>{t(lang, 'tool.actions.compressMore')}</button>
+      <button type="button" class="btn btn--ghost" data-make-pdf>{t(lang, 'tool.actions.makePdf')}</button>
+    </div>
+
     <p class="results__alert" role="alert" data-results-alert hidden></p>
     <ul class="results__grid" data-grid></ul>
 
@@ -221,6 +247,69 @@ const clientData = {
         </div>
       )
     }
+  </div>
+
+  <!-- Crop and rotate one picture (inside the tool, no pop-up) -->
+  <div class="editor card" data-editor hidden>
+    <h2 class="view__title" data-editor-title tabindex="-1">{t(lang, 'tool.edit.title')}</h2>
+    <p class="view__name" data-edit-name></p>
+    <p class="view__hint">{t(lang, 'tool.edit.hint')}</p>
+    <div class="editor__bar">
+      <button type="button" class="btn btn--ghost" data-rotate-left>⟲ {t(lang, 'tool.edit.rotateLeft')}</button>
+      <button type="button" class="btn btn--ghost" data-rotate-right>⟳ {t(lang, 'tool.edit.rotateRight')}</button>
+      <button type="button" class="btn btn--ghost" data-flip>⇋ {t(lang, 'tool.edit.flip')}</button>
+      <div class="field editor__shape">
+        <label for="edit-shape">{t(lang, 'tool.edit.shape')}</label>
+        <select id="edit-shape" data-shape>
+          <option value="free">{t(lang, 'tool.edit.free')}</option>
+          <option value="original">{t(lang, 'tool.edit.original')}</option>
+          <option value="1:1">{t(lang, 'tool.edit.square')} 1:1</option>
+          <option value="4:3">4:3</option>
+          <option value="3:4">3:4</option>
+          <option value="16:9">16:9</option>
+          <option value="9:16">9:16</option>
+          <option value="35:45">{t(lang, 'tool.edit.passport')} 35 × 45</option>
+        </select>
+      </div>
+    </div>
+    <div class="editor__stage" data-stage>
+      <div class="editor__frame" data-frame dir="ltr">
+        <canvas data-canvas></canvas>
+        <div class="crop" data-crop tabindex="0" role="group" aria-label={t(lang, 'tool.edit.area')}>
+          {['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].map((h) => <span class={`crop__h crop__h--${h}`} data-h={h} />)}
+        </div>
+      </div>
+    </div>
+    <p class="view__facts" data-edit-size dir="ltr"></p>
+    <div class="view__actions">
+      <button type="button" class="btn btn--big" data-apply>{t(lang, 'tool.edit.apply')}</button>
+      <button type="button" class="btn btn--ghost" data-edit-cancel>{t(lang, 'tool.actions.cancel')}</button>
+      <button type="button" class="btn btn--ghost" data-edit-reset hidden>{t(lang, 'tool.edit.reset')}</button>
+    </div>
+  </div>
+
+  <!-- Before and after for one result -->
+  <div class="compare card" data-compare hidden>
+    <h2 class="view__title" data-compare-title tabindex="-1">{t(lang, 'tool.compare.title')}</h2>
+    <p class="view__name" data-compare-name></p>
+    <div class="compare__stage" data-compare-stage>
+      <div class="compare__frame" data-compare-frame dir="ltr">
+        <canvas class="compare__after" data-compare-after></canvas>
+        <canvas class="compare__before" data-compare-before></canvas>
+        <span class="compare__line" data-compare-line aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="compare__controls" data-compare-controls dir="ltr">
+      <input type="range" min="0" max="100" value="50" aria-label={t(lang, 'tool.compare.slider')} data-compare-range />
+      <p class="view__hint">{t(lang, 'tool.compare.hint')}</p>
+    </div>
+    <dl class="compare__facts" dir="ltr">
+      <div><dt>{t(lang, 'tool.results.original')}</dt><dd data-compare-before-facts></dd></div>
+      <div><dt>{t(lang, 'tool.results.resized')}</dt><dd data-compare-after-facts></dd></div>
+    </dl>
+    <div class="view__actions">
+      <button type="button" class="btn btn--big" data-compare-close>{t(lang, 'tool.actions.close')}</button>
+    </div>
   </div>
 
   <div class="visually-hidden" aria-live="polite" data-live></div>
@@ -238,9 +327,14 @@ const clientData = {
         <p class="item__name" data-name></p>
         <p class="item__meta" data-meta></p>
       </div>
-      <button type="button" class="icon-button" data-remove>
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" /></svg>
-      </button>
+      <div class="item__buttons">
+        <button type="button" class="icon-button" data-edit>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" /></svg>
+        </button>
+        <button type="button" class="icon-button" data-remove>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" /></svg>
+        </button>
+      </div>
     </li>
   </template>
 
@@ -270,6 +364,7 @@ const clientData = {
       </div>
       <div class="rcard__actions">
         <button type="button" class="btn rcard__download" data-download hidden>{t(lang, 'tool.actions.download')}</button>
+        <button type="button" class="link-button rcard__compare" data-compare-open hidden>{t(lang, 'tool.actions.compare')}</button>
         <button type="button" class="icon-button" data-remove>
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" /></svg>
         </button>
@@ -1047,5 +1142,361 @@ const clientData = {
     background: var(--surface-2);
     border-color: var(--border-strong);
     color: var(--text-muted);
+  }
+
+  /* The main button right under the drop zone, once pictures are added */
+  .quick {
+    display: grid;
+    gap: 6px;
+    margin-top: var(--space-4);
+  }
+  .quick__summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0 var(--space-3);
+    margin: 0;
+    font-size: var(--step--1);
+    font-weight: 650;
+    color: var(--text-muted);
+    text-align: center;
+  }
+  .quick__change {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--step--1);
+  }
+  .item__buttons {
+    display: flex;
+    gap: 2px;
+  }
+
+  /* "More options" */
+  .more summary {
+    min-height: 2.75rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: var(--accent);
+    cursor: pointer;
+  }
+  .more summary::before {
+    content: '';
+    width: 0.5em;
+    height: 0.5em;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    rotate: -45deg;
+    flex: none;
+  }
+  :global([dir='rtl']) .more summary::before {
+    rotate: 135deg;
+  }
+  .more[open] summary::before {
+    rotate: 45deg;
+  }
+  .more__body {
+    display: grid;
+    gap: 18px;
+    padding-top: var(--space-3);
+  }
+
+  /* Results: carry on */
+  .results__next {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+  .results__next .btn {
+    flex: 1 1 10rem;
+    max-width: 20rem;
+    min-height: var(--control-h);
+  }
+  /* a card: Download and remove on one line, Compare on its own line under them (long translations stay tidy) */
+  .rcard__actions {
+    flex-wrap: wrap;
+  }
+  .rcard__compare {
+    order: 3;
+    flex: 1 0 100%;
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--step--1);
+  }
+  /* narrow phones: a smaller thumbnail and tighter buttons, so the name and size have room */
+  @media (max-width: 30rem) {
+    .item {
+      gap: var(--space-2) var(--space-3);
+      padding: var(--space-3);
+    }
+    .item__thumb {
+      width: 3.5rem;
+      height: 3.5rem;
+    }
+    .item__buttons {
+      gap: 0;
+    }
+    .item__buttons .icon-button {
+      width: 2.5rem;
+    }
+    .item__name {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+  }
+
+  /* Crop and rotate, and before and after */
+  .editor,
+  .compare {
+    display: grid;
+    gap: var(--space-3);
+    padding: clamp(12px, 2vh, 24px);
+    border-radius: var(--radius-lg);
+    min-width: 0;
+  }
+  .view__title {
+    margin: 0;
+    font-size: var(--step-1);
+  }
+  .view__title:focus {
+    outline: none;
+  }
+  .view__name {
+    margin: 0;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+  .view__hint {
+    margin: 0;
+    font-size: var(--step--1);
+    color: var(--text-muted);
+  }
+  .view__facts {
+    margin: 0;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+  }
+  .view__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    justify-content: center;
+  }
+  .view__actions .btn {
+    min-width: 9rem;
+  }
+  .editor__bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .editor__bar .btn {
+    min-height: 2.75rem;
+    padding-inline: var(--space-3);
+    font-size: var(--step--1);
+  }
+  .editor__shape {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .editor__shape select {
+    min-width: 10rem;
+    min-height: 2.75rem;
+    padding: 6px 12px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    font: inherit;
+  }
+  .editor__stage,
+  .compare__stage {
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+  }
+  .editor__frame {
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+    background: #ffffff;
+    touch-action: none; /* dragging the box must not scroll the page */
+    user-select: none;
+  }
+  .editor__frame canvas {
+    display: block;
+  }
+  .crop {
+    position: absolute;
+    box-sizing: border-box;
+    border: 2px solid #ffffff;
+    outline: 1px solid rgba(0, 0, 0, 0.65);
+    outline-offset: -3px;
+    box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.55);
+    cursor: move;
+    touch-action: none;
+  }
+  .crop:focus-visible {
+    border-color: var(--brand-bright);
+    border-width: 3px;
+  }
+  /* handles sit inside the box, so they are never cut off at the edge of the picture */
+  .crop__h {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    max-width: 50%;
+    max-height: 50%;
+  }
+  .crop__h::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #ffffff;
+    border: 2px solid #1b1b1b;
+    box-sizing: border-box;
+  }
+  .crop__h--nw {
+    top: 0;
+    left: 0;
+    cursor: nwse-resize;
+  }
+  .crop__h--nw::after {
+    top: 0;
+    left: 0;
+  }
+  .crop__h--n {
+    top: 0;
+    left: calc(50% - 13px);
+    cursor: ns-resize;
+  }
+  .crop__h--n::after {
+    top: 0;
+    left: 7px;
+  }
+  .crop__h--ne {
+    top: 0;
+    right: 0;
+    cursor: nesw-resize;
+  }
+  .crop__h--ne::after {
+    top: 0;
+    right: 0;
+  }
+  .crop__h--e {
+    top: calc(50% - 13px);
+    right: 0;
+    cursor: ew-resize;
+  }
+  .crop__h--e::after {
+    top: 7px;
+    right: 0;
+  }
+  .crop__h--se {
+    bottom: 0;
+    right: 0;
+    cursor: nwse-resize;
+  }
+  .crop__h--se::after {
+    bottom: 0;
+    right: 0;
+  }
+  .crop__h--s {
+    bottom: 0;
+    left: calc(50% - 13px);
+    cursor: ns-resize;
+  }
+  .crop__h--s::after {
+    bottom: 0;
+    left: 7px;
+  }
+  .crop__h--sw {
+    bottom: 0;
+    left: 0;
+    cursor: nesw-resize;
+  }
+  .crop__h--sw::after {
+    bottom: 0;
+    left: 0;
+  }
+  .crop__h--w {
+    top: calc(50% - 13px);
+    left: 0;
+    cursor: ew-resize;
+  }
+  .crop__h--w::after {
+    top: 7px;
+    left: 0;
+  }
+
+  .compare__frame {
+    position: relative;
+    max-width: 100%;
+  }
+  .compare__frame canvas {
+    display: block;
+    background: #ffffff;
+  }
+  .compare__before {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  .compare__line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    margin-left: -1px;
+    background: #ffffff;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
+    pointer-events: none;
+  }
+  .compare__frame:global(.is-split) {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+  }
+  .compare__frame:global(.is-split) .compare__before {
+    position: static;
+    order: 1;
+  }
+  .compare__frame:global(.is-split) .compare__after {
+    order: 2;
+  }
+  .compare__controls {
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    text-align: center;
+  }
+  /* compare.ts gives the slider the picture's width */
+  .compare__controls input {
+    width: 100%;
+    max-width: 100%;
+    height: 32px;
+    margin: 0;
+    accent-color: var(--brand-bright);
+  }
+  .compare__facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin: 0;
+    text-align: center;
+  }
+  .compare__facts dt {
+    font-weight: 800;
+  }
+  .compare__facts dd {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: var(--step--1);
+    font-variant-numeric: tabular-nums;
   }
 </style>

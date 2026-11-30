@@ -43,7 +43,9 @@
       "target": "Ogranicz rozmiar pliku",
       "targetValue": "Maksymalny rozmiar pliku",
       "targetNote": "Wybierzemy najlepszą jakość, która się zmieści.",
-      "pngNote": "PNG jest bezstratny. Aby plik był znacznie mniejszy, wybierz JPG lub WebP."
+      "pngNote": "PNG jest bezstratny. Aby plik był znacznie mniejszy, wybierz JPG lub WebP.",
+      "fileDpi": "Rozdzielczość druku zapisana w pliku (DPI)",
+      "fileDpiNote": "Opcjonalnie, dla JPG i PNG. Niektóre formularze i drukarnie wymagają 300."
     },
     "actions": {
       "resize": "Zmień rozmiar",
@@ -52,7 +54,13 @@
       "download": "Pobierz",
       "working": "Trwa praca...",
       "saveAs": "Pobierz jako",
-      "sameAsResized": "Tak jak po zmianie rozmiaru"
+      "sameAsResized": "Tak jak po zmianie rozmiaru",
+      "more": "Więcej opcji",
+      "compressMore": "Skompresuj mocniej",
+      "makePdf": "Utwórz PDF",
+      "compare": "Porównaj",
+      "close": "Zamknij",
+      "edit": "Przytnij lub obróć: {name}"
     },
     "status": {
       "queued": "Oczekuje",
@@ -111,7 +119,8 @@
       "resized": "Po zmianie",
       "allFailed": "Nie udało się zmienić rozmiaru żadnego obrazu. Przeczytaj komunikaty na kartach albo zmień ustawienia i spróbuj ponownie.",
       "limitNote": "PNG nie da się zmniejszyć tak, aby mieścił się w limicie rozmiaru pliku. Aby zachować limit, wybierz JPG lub WebP.",
-      "progress": "Postęp zmiany rozmiaru"
+      "progress": "Postęp zmiany rozmiaru",
+      "pdfLimit": "W jednym pliku PDF zmieszczą się tylko pierwsze obrazy. Maksymalnie: {max}."
     },
     "noscript": "Do zmiany rozmiaru obrazów w przeglądarce potrzebny jest JavaScript. Włącz go.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Odbitka zdjęcia",
         "card": "Wizytówka"
       }
+    },
+    "edit": {
+      "title": "Przycinanie i obracanie",
+      "hint": "Przeciągnij ramkę lub jej rogi, aby wybrać, co zachować.",
+      "area": "Część obrazu do zachowania",
+      "shape": "Kształt",
+      "free": "Dowolny",
+      "original": "Oryginalne proporcje",
+      "square": "Kwadrat",
+      "passport": "Zdjęcie paszportowe",
+      "rotateLeft": "Obróć w lewo",
+      "rotateRight": "Obróć w prawo",
+      "flip": "Odbij",
+      "apply": "Zastosuj",
+      "reset": "Cofnij wszystkie zmiany"
+    },
+    "compare": {
+      "title": "Przed i po",
+      "hint": "Przeciągnij suwak, aby porównać.",
+      "slider": "Jaką część oryginału pokazać"
     }
   }
 }

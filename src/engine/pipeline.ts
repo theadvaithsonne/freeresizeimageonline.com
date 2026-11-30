@@ -1,5 +1,6 @@
 import { hasTransparency } from './alpha';
 import { decodeImage } from './decode';
+import { blobWithDpi } from './dpi';
 import type { Encoder } from './encoder';
 import { planResize } from './geometry';
 import { formatFromMime, outputName } from './naming';
@@ -78,6 +79,14 @@ export async function processImage(
       finalHeight = scaled.outH;
     };
 
+    // The print resolution is written straight after encoding, so a size limit is checked against the final file.
+    const encode = async (q: number, optimise: boolean) => {
+      const out = await encoder.encode(format, q, optimise);
+      if (!options.writeDpi || format === 'webp') return out;
+      const blob = await blobWithDpi(out.blob, format, options.writeDpi);
+      return { blob, size: blob.size };
+    };
+
     const result: Omit<ProcessResult, 'name' | 'originalBytes' | 'outputBytes'> & { blob: Blob } = {
       blob: undefined as unknown as Blob,
       width: plan.outW,
@@ -102,7 +111,7 @@ export async function processImage(
         // PNG sizes are measured without the slow optimiser, then re-encoded once with it below.
         encode: async (q, s) => {
           await load(s);
-          const out = await encoder.encode(format, q, false);
+          const out = await encode(q, false);
           return { size: out.size, data: out.blob };
         },
         checkCancelled: () => throwIfCancelled(signal),
@@ -110,7 +119,7 @@ export async function processImage(
       await load(target.scale);
       let blob = target.data;
       if (format === 'png') {
-        const optimised = await encoder.encode('png', 1, true);
+        const optimised = await encode(1, true);
         if (optimised.size < blob.size) blob = optimised.blob;
       }
       result.blob = blob;
@@ -120,7 +129,7 @@ export async function processImage(
     } else {
       await load(1);
       throwIfCancelled(signal);
-      const out = await encoder.encode(format, quality, true);
+      const out = await encode(quality, true);
       result.blob = out.blob;
       result.quality = format === 'png' ? undefined : quality;
     }

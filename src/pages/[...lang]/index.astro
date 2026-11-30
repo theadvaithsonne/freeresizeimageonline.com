@@ -17,11 +17,16 @@ const steps = list<{ title: string; text: string }>(lang, 'home.how.steps');
 const features = list<{ title: string; text: string }>(lang, 'home.why.items');
 
 // "Popular tasks": a card for every other tool page (name + one line), so visitors and search engines find them at once.
-const popular = TOOL_ROUTES.filter((r) => r.key !== 'home').map((r) => ({
+const cards = TOOL_ROUTES.filter((r) => r.key !== 'home').map((r) => ({
+  key: r.key,
   href: localizedPath(lang, r.path),
   title: t(lang, `nav.${r.key}` as MessageKey),
   text: t(lang, `${r.key}.blurb` as MessageKey),
 }));
+// The page opens with the tasks most people come for; the others are one tap away (and every link stays in the page).
+const MAIN = ['compress', 'kb', 'pixels', 'imageToPdf', 'passport', 'cm', 'social', 'convert'];
+const popular = MAIN.map((key) => cards.find((c) => c.key === key)!);
+const others = cards.filter((c) => !MAIN.includes(c.key));
 const localName = t(lang, 'brand.name');
 const siteLd = {
   '@context': 'https://schema.org',
@@ -78,6 +83,21 @@ const appLd = {
         ))
       }
     </ul>
+    <details class="popular__more">
+      <summary>{t(lang, 'home.popular.all')}</summary>
+      <ul class="popular__grid">
+        {
+          others.map((p) => (
+            <li>
+              <a class="popular__card" href={p.href}>
+                <span class="popular__name">{p.title}</span>
+                <span class="popular__text">{p.text}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </details>
   </section>
 
   <Sections
@@ -130,6 +150,42 @@ const appLd = {
     display: grid;
     gap: var(--space-3);
     grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  }
+  .popular__more summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--control-h);
+    margin-top: var(--space-4);
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-full);
+    font-weight: 700;
+    color: var(--text-strong);
+    cursor: pointer;
+    list-style: none;
+  }
+  .popular__more summary::-webkit-details-marker {
+    display: none;
+  }
+  .popular__more summary:hover {
+    background: var(--surface-2);
+  }
+  /* phones: compact cards, two to a row, without the descriptions */
+  @media (max-width: 40rem) {
+    .popular__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .popular__card {
+      padding: var(--space-3);
+      padding-inline-end: var(--space-3);
+    }
+    .popular__card::after {
+      content: none;
+    }
+    .popular__text {
+      display: none;
+    }
   }
   .popular__card {
     position: relative;

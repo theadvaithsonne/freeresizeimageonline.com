@@ -43,7 +43,9 @@
       "target": "Dateigröße begrenzen",
       "targetValue": "Maximale Dateigröße",
       "targetNote": "Es wird automatisch die beste Qualität gewählt, die passt.",
-      "pngNote": "PNG ist verlustfrei. Für deutlich kleinere Dateien wählen Sie JPG oder WebP."
+      "pngNote": "PNG ist verlustfrei. Für deutlich kleinere Dateien wählen Sie JPG oder WebP.",
+      "fileDpi": "Druckauflösung in der Datei (DPI)",
+      "fileDpiNote": "Optional, für JPG und PNG. Manche Formulare und Druckereien verlangen 300."
     },
     "actions": {
       "resize": "Größe ändern",
@@ -52,7 +54,13 @@
       "download": "Herunterladen",
       "working": "Wird bearbeitet...",
       "saveAs": "Herunterladen als",
-      "sameAsResized": "Wie bearbeitet"
+      "sameAsResized": "Wie bearbeitet",
+      "more": "Mehr Optionen",
+      "compressMore": "Stärker komprimieren",
+      "makePdf": "PDF erstellen",
+      "compare": "Vergleichen",
+      "close": "Schließen",
+      "edit": "{name} zuschneiden oder drehen"
     },
     "status": {
       "queued": "Wartet",
@@ -111,7 +119,8 @@
       "resized": "Neue Größe",
       "allFailed": "Kein Bild konnte bearbeitet werden. Lesen Sie die Hinweise auf den Karten oder ändern Sie die Einstellungen und versuchen Sie es erneut.",
       "limitNote": "Bei PNG lässt sich die Datei nicht auf Ihre Größenbegrenzung verkleinern. Wählen Sie JPG oder WebP, um sie einzuhalten.",
-      "progress": "Fortschritt der Größenänderung"
+      "progress": "Fortschritt der Größenänderung",
+      "pdfLimit": "In ein PDF passen nur die ersten {max} Bilder."
     },
     "noscript": "Für die Größenänderung in Ihrem Browser wird JavaScript benötigt. Bitte schalten Sie es ein.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Fotoabzug",
         "card": "Visitenkarte"
       }
+    },
+    "edit": {
+      "title": "Zuschneiden und drehen",
+      "hint": "Ziehen Sie den Rahmen oder seine Ecken, um den Ausschnitt zu wählen.",
+      "area": "Bildbereich, der erhalten bleibt",
+      "shape": "Form",
+      "free": "Frei",
+      "original": "Originalformat",
+      "square": "Quadrat",
+      "passport": "Passfoto",
+      "rotateLeft": "Nach links drehen",
+      "rotateRight": "Nach rechts drehen",
+      "flip": "Spiegeln",
+      "apply": "Übernehmen",
+      "reset": "Alle Änderungen verwerfen"
+    },
+    "compare": {
+      "title": "Vorher und nachher",
+      "hint": "Ziehen Sie den Regler, um zu vergleichen.",
+      "slider": "Sichtbarer Anteil des Originals"
     }
   }
 }

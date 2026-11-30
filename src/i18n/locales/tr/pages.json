@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Popüler işlemler"
+      "title": "Popüler işlemler",
+      "all": "Tüm araçları göster"
     }
   },
   "kb": {

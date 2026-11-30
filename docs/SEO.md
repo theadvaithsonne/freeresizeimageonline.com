@@ -112,3 +112,10 @@ Built from it, all 20 languages: WebP to PNG, GIF to JPG, BMP to JPG, AVIF to JP
 
 Next, by demand: change DPI (write the density into the file), crop, rotate / flip, remove EXIF, HEIC to JPG (decoder licence first), upscale, India PAN /
 Aadhaar / SSC photo sizes (check the official notices first). SVG to PNG and TIFF to JPG are not possible reliably in a browser.
+
+## 2026-11-30: impressions drop, and what was (not) changed
+
+Daily impressions fell from about 400 to about 0 around 21-22 November (before the large changes of 23-24 November). A live check found no technical
+block (robots, noindex, canonical, redirects, status codes all fine). Check in Search Console: Indexing > Pages, Security and Manual actions, Crawl
+stats. Until the cause is known: no new pages (Google's scaled content abuse policy), no title churn beyond what real queries support, and consider
+hiding or merging the weakest near-duplicate pages if they turn out not to be indexed.

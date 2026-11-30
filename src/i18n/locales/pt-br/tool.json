@@ -43,7 +43,9 @@
       "target": "Limitar o tamanho do arquivo",
       "targetValue": "Tamanho máximo do arquivo",
       "targetNote": "A melhor qualidade possível dentro do limite é escolhida para você.",
-      "pngNote": "O PNG não tem perdas. Para reduzir bastante o arquivo, escolha JPG ou WebP."
+      "pngNote": "O PNG não tem perdas. Para reduzir bastante o arquivo, escolha JPG ou WebP.",
+      "fileDpi": "Resolução de impressão no arquivo (DPI)",
+      "fileDpiNote": "Opcional, para JPG e PNG. Alguns formulários e gráficas pedem 300."
     },
     "actions": {
       "resize": "Redimensionar imagens",
@@ -52,7 +54,13 @@
       "download": "Baixar",
       "working": "Trabalhando...",
       "saveAs": "Baixar como",
-      "sameAsResized": "Mesmo formato do resultado"
+      "sameAsResized": "Mesmo formato do resultado",
+      "more": "Mais opções",
+      "compressMore": "Comprimir mais",
+      "makePdf": "Criar PDF",
+      "compare": "Comparar",
+      "close": "Fechar",
+      "edit": "Cortar ou girar {name}"
     },
     "status": {
       "queued": "Aguardando",
@@ -111,7 +119,8 @@
       "resized": "Redimensionada",
       "allFailed": "Não foi possível redimensionar nenhuma imagem. Leia as mensagens nos cartões ou altere as configurações e tente novamente.",
       "limitNote": "Não é possível reduzir um PNG para caber no seu limite de tamanho. Escolha JPG ou WebP para manter o limite.",
-      "progress": "Progresso do redimensionamento"
+      "progress": "Progresso do redimensionamento",
+      "pdfLimit": "Apenas as primeiras {max} imagens cabem em um único PDF."
     },
     "noscript": "É preciso ativar o JavaScript para redimensionar imagens no navegador. Ative-o e tente de novo.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Foto impressa",
         "card": "Cartão de visita"
       }
+    },
+    "edit": {
+      "title": "Cortar e girar",
+      "hint": "Arraste a caixa ou os cantos dela para escolher o que manter.",
+      "area": "Parte da imagem que será mantida",
+      "shape": "Proporção",
+      "free": "Livre",
+      "original": "Proporção original",
+      "square": "Quadrado",
+      "passport": "Foto de passaporte",
+      "rotateLeft": "Girar à esquerda",
+      "rotateRight": "Girar à direita",
+      "flip": "Espelhar",
+      "apply": "Aplicar",
+      "reset": "Desfazer todas as alterações"
+    },
+    "compare": {
+      "title": "Antes e depois",
+      "hint": "Arraste o controle deslizante para comparar.",
+      "slider": "Quanto do original mostrar"
     }
   }
 }

@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Tareas populares"
+      "title": "Tareas populares",
+      "all": "Ver todas las herramientas"
     }
   },
   "kb": {

@@ -6,7 +6,10 @@
  */
 import {
   DEFAULT_OPTIONS,
+  baseName,
   batchProgress,
+  buildPdf,
+  clampDpi,
   convertResult,
   createEncoder,
   createItems,
@@ -35,6 +38,9 @@ import {
 } from '../../engine';
 import { findPreset } from '../../data/presets';
 import { makeThumbnail, thumbnailEdge } from './thumbnail';
+import { initCompare } from './compare';
+import { initEditor } from './editor';
+import { toPdfPicture } from './pdf-picture';
 import { formatBytes, formatNumber } from '../../i18n/format';
 
 interface ToolItem extends BatchItem<File> {
@@ -48,9 +54,17 @@ interface ToolItem extends BatchItem<File> {
   el?: HTMLElement;
   /** Card in the results grid. */
   card?: HTMLElement;
+  /** Size of the picture in pixels, known once it has been read (0 when the browser cannot read it). */
+  width?: number;
+  height?: number;
+  /** The file as it was added, kept after a crop or rotation so it can be undone. */
+  original?: File;
 }
 
 const MAX_FILES = 500;
+/** "Make a PDF" from the results holds this many pages (the same limit as the PDF maker). */
+const MAX_PDF_PAGES = 100;
+type View = 'setup' | 'results' | 'edit' | 'compare';
 
 export function initTool(root: HTMLElement): void {
   const data = JSON.parse(root.querySelector('[data-tool-data]')!.textContent || '{}') as {
@@ -132,12 +146,31 @@ export function initTool(root: HTMLElement): void {
   const downloadGroup = q('[data-download-group]');
   const downloadAllButton = q<HTMLButtonElement>('[data-download-all]');
   const saveAsSelect = q<HTMLSelectElement>('[data-saveas]');
+  const nextGroup = q('[data-next-group]');
+  const compressMoreButton = q<HTMLButtonElement>('[data-compress-more]');
+  const makePdfButton = q<HTMLButtonElement>('[data-make-pdf]');
+
+  // the main button under the drop zone, "More options", crop and rotate, before and after
+  const quick = q('[data-quick]');
+  const quickRun = q<HTMLButtonElement>('[data-quick-run]');
+  const quickSummary = q('[data-quick-summary]');
+  const fileDpiInput = q<HTMLInputElement>('[data-file-dpi]');
+  const more = q<HTMLDetailsElement>('[data-more]');
+  const editorView = q('[data-editor]');
+  const editorTitle = q('[data-editor-title]');
+  const editorReset = q<HTMLButtonElement>('[data-edit-reset]');
+  const compareView = q('[data-compare]');
+  const compareTitle = q('[data-compare-title]');
 
   // --- state --------------------------------------------------------------------------------
   const items: ToolItem[] = [];
   let nextId = 1;
   let running = false;
-  let view: 'setup' | 'results' = 'setup';
+  let view: View = 'setup';
+  let sizeAuto = true; // width and height may be filled in from the pictures (until the visitor types or picks a preset)
+  let editing: ToolItem | null = null;
+  let comparing: ToolItem | null = null;
+  let runDpi: number | undefined; // the print resolution used by the last run
   let abort: AbortController | null = null;
   let aspect: number | null = null; // height / width of the first readable image
   let aspectSource: ToolItem | null = null; // the image that aspect came from
@@ -204,15 +237,17 @@ export function initTool(root: HTMLElement): void {
   /** Wrap text that is mostly numbers and units so it keeps its order inside right-to-left sentences. */
   const ltr = (s: string) => `⁦${s}⁩`;
 
-  /** Switch between the setup view and the results view, and bring the tool into sight. */
-  function setView(next: 'setup' | 'results', focusResults = false) {
+  /** Switch between the setup, results, crop and compare views, and bring the tool into sight. */
+  function setView(next: View, focus?: HTMLElement) {
     view = next;
     root.dataset.view = next;
     setupView.hidden = next !== 'setup';
     resultsView.hidden = next !== 'results';
+    editorView.hidden = next !== 'edit';
+    compareView.hidden = next !== 'compare';
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     root.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-    if (focusResults) resultsTitle.focus({ preventScroll: true });
+    focus?.focus({ preventScroll: true });
     // Lets the page fill an ad box that has just become visible (the one under the results).
     window.dispatchEvent(new CustomEvent('frio:view', { detail: { view: next } }));
   }
@@ -246,7 +281,69 @@ export function initTool(root: HTMLElement): void {
         opts.height = Number.isFinite(h) ? h : undefined;
       }
     }
+    // Print resolution saved in the file: the one typed under "More options", else the DPI of a size given in cm, mm or inches.
+    const typedDpi = fileDpiInput.valueAsNumber;
+    if (typedDpi > 0) opts.writeDpi = clampDpi(typedDpi);
+    else if (m === 'dimensions' && opts.unit !== 'px') opts.writeDpi = clampDpi(opts.dpi);
     return opts;
+  }
+
+  // --- the size of the pictures in Width and Height ------------------------------------------
+  /** Shows a picture's own size in Width and Height (in the chosen unit), so the button works without typing anything. */
+  function fillSize(width: number, height: number) {
+    const unit = unitSelect.value as LengthUnit;
+    const dpi = Math.min(1200, Math.max(30, dpiInput.valueAsNumber || (unit === 'px' ? 96 : 300)));
+    for (const [input, px] of [[widthInput, width], [heightInput, height]] as const) {
+      input.value = String(fromPixels(px, unit, dpi));
+      input.dataset.exact = String(fromPixelsExact(px, unit, dpi));
+      input.dataset.shown = input.value;
+    }
+    lockedSide = 'w';
+  }
+
+  function emptySize() {
+    for (const input of [widthInput, heightInput]) {
+      input.value = '';
+      delete input.dataset.exact;
+    }
+  }
+
+  /**
+   * Fills Width and Height when every picture has the same size (one picture, usually). With different sizes the fields stay
+   * empty: filling in the first picture's width would stretch or shrink all the others to it.
+   */
+  function autoSize() {
+    if (!sizeAuto || mode() !== 'dimensions' || presetSelect.value) return;
+    if (items.some((item) => item.width === undefined)) return; // still reading
+    const readable = items.filter((item) => item.width! > 0);
+    const first = readable[0];
+    if (first && readable.every((item) => item.width === first.width && item.height === first.height)) fillSize(first.width!, first.height!);
+    else emptySize();
+  }
+
+  // --- the line under the main button --------------------------------------------------------
+  /** What pressing the button will do, in a few words: size, file-size limit, format. */
+  function summary(): string {
+    const m = mode();
+    const parts: string[] = [];
+    if (m === 'percent') parts.push(ltr(`${percentInput.value || '?'}%`));
+    else if (m === 'keep') parts.push(tx('options.modeKeep'));
+    else {
+      const width = widthInput.value;
+      const height = heightInput.value;
+      if (!width && !height) return tx('errors.invalid-size');
+      parts.push(ltr(`${width || '–'} × ${height || '–'} ${unitSelect.value}`));
+    }
+    if (targetToggle.checked && targetValue.value) parts.push(ltr(`≤ ${targetValue.value} ${targetUnit.value}`));
+    const format = formatSelect.value as FormatChoice;
+    parts.push(format === 'original' ? tx('options.formatOriginal') : FORMAT_LABEL[format]);
+    return parts.join(' · ');
+  }
+
+  function refreshQuick() {
+    quick.hidden = items.length === 0;
+    quickRun.disabled = items.length === 0 || running;
+    if (items.length > 0) quickSummary.textContent = summary();
   }
 
   // --- options UI ---------------------------------------------------------------------------
@@ -265,6 +362,7 @@ export function initTool(root: HTMLElement): void {
     qualityField.hidden = isPng || useTarget;
     qualityOut.textContent = String(qualityInput.valueAsNumber || 85);
     runButton.disabled = items.length === 0 || running;
+    refreshQuick();
   }
 
   /**
@@ -292,19 +390,35 @@ export function initTool(root: HTMLElement): void {
 
   widthInput.addEventListener('input', () => {
     lockedSide = 'w';
+    sizeAuto = false;
     presetSelect.value = '';
     syncLocked();
+    refreshQuick();
   });
   heightInput.addEventListener('input', () => {
     lockedSide = 'h';
+    sizeAuto = false;
     presetSelect.value = '';
     syncLocked();
+    refreshQuick();
   });
   lockInput.addEventListener('change', () => {
     syncLocked();
     refreshOptionsUI();
   });
-  modeRadios.forEach((r) => r.addEventListener('change', refreshOptionsUI));
+  modeRadios.forEach((r) =>
+    r.addEventListener('change', () => {
+      autoSize();
+      refreshOptionsUI();
+    }),
+  );
+  dpiInput.addEventListener('input', () => {
+    autoSize(); // a filled-in size in cm or inches follows the DPI
+    refreshQuick();
+  });
+  // anything that changes what the button will do is shown in the line under it
+  for (const input of [percentInput, targetValue]) input.addEventListener('input', refreshQuick);
+  targetUnit.addEventListener('change', refreshQuick);
   fitSelect.addEventListener('change', () => (presetSelect.value = ''));
   qualityInput.addEventListener('input', refreshOptionsUI);
   formatSelect.addEventListener('change', refreshOptionsUI);
@@ -327,6 +441,7 @@ export function initTool(root: HTMLElement): void {
     }
     dpiInput.value = String(dpi);
     currentUnit = next;
+    autoSize(); // a filled-in size is worked out again from the picture, in the new unit
     refreshOptionsUI();
   });
 
@@ -336,6 +451,7 @@ export function initTool(root: HTMLElement): void {
     presetSelect.value = preset ? id : '';
     presetHint.hidden = !preset || !/^(passport|visa|pan)/.test(id);
     if (!preset) return;
+    if (preset.kind === 'size') sizeAuto = false; // the preset's size stays, whatever pictures are added
 
     if (preset.kind === 'target') {
       modeRadios.forEach((r) => (r.checked = r.value === 'keep'));
@@ -391,7 +507,7 @@ export function initTool(root: HTMLElement): void {
     if (format === result.format) return { blob: result.blob, name: result.name, format };
 
     const quality = Math.min(1, Math.max(0.1, (qualityInput.valueAsNumber || 90) / 100));
-    const key = `${item.id}:${format}:${runTarget ?? 0}:${quality}`;
+    const key = `${item.id}:${format}:${runTarget ?? 0}:${quality}:${runDpi ?? 0}`;
     const cached = converted.get(key);
     if (cached) return cached;
 
@@ -399,7 +515,7 @@ export function initTool(root: HTMLElement): void {
     try {
       // The file-size limit used for this run still applies when another format is chosen (JPG and WebP:
       // the quality is searched again; PNG cannot be reduced, so say so).
-      const file = await convertResult(result, format, encoder, { quality, targetBytes: runTarget });
+      const file = await convertResult(result, format, encoder, { quality, targetBytes: runTarget, dpi: runDpi });
       if (runTarget && format === 'png') {
         showResultsAlert(tx('results.limitNote'));
         conversionNote = true;
@@ -484,8 +600,13 @@ export function initTool(root: HTMLElement): void {
     const el = item.el;
     if (!el) return;
     (el.querySelector('[data-name]') as HTMLElement).textContent = item.file.name;
-    (el.querySelector('[data-meta]') as HTMLElement).textContent = formatBytes(lang, item.file.size);
+    const dimensions = item.width ? `${ltr(`${formatNumber(lang, item.width, 0)} × ${formatNumber(lang, item.height!, 0)} px`)} · ` : '';
+    (el.querySelector('[data-meta]') as HTMLElement).textContent = dimensions + formatBytes(lang, item.file.size);
     (el.querySelector('[data-remove]') as HTMLElement).setAttribute('aria-label', tx('files.remove', { name: item.file.name }));
+    const edit = el.querySelector<HTMLButtonElement>('[data-edit]')!;
+    edit.setAttribute('aria-label', tx('actions.edit', { name: item.file.name }));
+    edit.title = tx('edit.title');
+    edit.disabled = item.width === 0; // a file the browser cannot read cannot be cropped
   }
 
   function updateCard(item: ToolItem) {
@@ -539,6 +660,8 @@ export function initTool(root: HTMLElement): void {
       if (item.thumbUrl && img.src !== item.thumbUrl) img.src = item.thumbUrl;
     }
 
+    $('[data-compare-open]').hidden = !done;
+
     const err = $('[data-error]');
     let message = '';
     if (item.status === 'error') message = tx(`errors.${item.error ?? 'encode-failed'}`);
@@ -568,6 +691,7 @@ export function initTool(root: HTMLElement): void {
       card.querySelector('[data-download]')!.addEventListener('click', (event) => {
         void downloadOne(item, event.currentTarget as HTMLButtonElement);
       });
+      card.querySelector('[data-compare-open]')!.addEventListener('click', () => void openCompare(item));
       grid.appendChild(card);
       updateCard(item);
     }
@@ -614,6 +738,7 @@ export function initTool(root: HTMLElement): void {
     startOverButton.hidden = running;
     downloadGroup.hidden = running || doneItems.length === 0;
     downloadAllButton.hidden = doneItems.length < 2;
+    nextGroup.hidden = running || doneItems.length === 0;
   }
 
   // --- the list of added images (setup view) -------------------------------------------------
@@ -627,17 +752,24 @@ export function initTool(root: HTMLElement): void {
 
   async function makeThumb(item: ToolItem) {
     try {
+      const file = item.file;
       // light backdrop so transparent images don't turn black in the thumbnail
-      const blob = await makeThumbnail(item.file, thumbnailEdge(items.length), '#f1f4f9', (width, height) => {
+      const blob = await makeThumbnail(file, thumbnailEdge(items.length), '#f1f4f9', (width, height) => {
+        if (item.file !== file || !items.includes(item)) return; // cropped or removed meanwhile
+        item.width = width;
+        item.height = height;
+        updateRow(item);
         // The first readable image defines the locked aspect ratio. If it cannot be read, makeThumbnail throws (caught below)
         // and the next image gets its turn.
-        if (item.el && aspect === null && items.includes(item)) {
+        if (item.el && aspect === null) {
           aspect = height / width;
           aspectSource = item;
           syncLocked();
         }
+        autoSize();
+        refreshQuick();
       });
-      if (blob && items.includes(item)) {
+      if (blob && items.includes(item) && item.file === file) {
         item.thumbUrl = URL.createObjectURL(blob);
         const rowImg = item.el?.querySelector('img');
         if (rowImg) rowImg.src = item.thumbUrl;
@@ -645,6 +777,12 @@ export function initTool(root: HTMLElement): void {
       }
     } catch {
       /* no thumbnail: the row still works */
+      if (item.width === undefined && items.includes(item)) {
+        item.width = 0; // unreadable: it does not hold back the size of the others
+        updateRow(item);
+        autoSize();
+        refreshQuick();
+      }
     }
   }
 
@@ -666,8 +804,11 @@ export function initTool(root: HTMLElement): void {
     if (notes.length > 0) showNotice(notes.join(' '));
     if (accepted.length === 0) return;
 
-    // Dropping new images while looking at results goes back to the setup view with the new images added.
-    if (view === 'results') setView('setup');
+    // Dropping new images while looking at results (or cropping, or comparing) goes back to the setup view with them added.
+    if (view !== 'setup') {
+      leaveViews();
+      setView('setup');
+    }
     const created = createItems(accepted, nextId) as ToolItem[];
     nextId += created.length;
     for (const item of created) {
@@ -675,6 +816,7 @@ export function initTool(root: HTMLElement): void {
       item.el = node;
       node.dataset.id = String(item.id);
       node.querySelector('[data-remove]')!.addEventListener('click', () => removeItem(item));
+      node.querySelector('[data-edit]')!.addEventListener('click', () => void openEditor(item));
       list.appendChild(node);
       items.push(item);
       updateRow(item);
@@ -702,6 +844,7 @@ export function initTool(root: HTMLElement): void {
       aspectSource = null;
       thumbChain = thumbChain.then(() => ensureAspect());
     }
+    autoSize();
     refreshList();
     if (view === 'results') refreshResults();
   }
@@ -734,6 +877,8 @@ export function initTool(root: HTMLElement): void {
     converted.clear();
     aspect = null;
     aspectSource = null;
+    if (sizeAuto) emptySize(); // the filled-in size belonged to the removed pictures (a typed one stays)
+    leaveViews();
     showNotice(null);
     showResultsAlert(null);
     clearRunError();
@@ -743,6 +888,150 @@ export function initTool(root: HTMLElement): void {
   function startOver() {
     clearAll();
     setView('setup');
+  }
+
+  /** Frees what the crop and compare views were holding. */
+  function leaveViews() {
+    editing = null;
+    comparing = null;
+    editor.close();
+    compare.close();
+  }
+
+  // --- crop and rotate -------------------------------------------------------------------------
+  async function openEditor(item: ToolItem) {
+    if (running || !items.includes(item)) return;
+    editing = item;
+    editorReset.hidden = !item.original;
+    showNotice(null);
+    setView('edit', editorTitle);
+    try {
+      await editor.open(item.file, item.file.name);
+    } catch {
+      if (editing !== item) return;
+      leaveViews();
+      setView('setup');
+      showNotice(tx('errors.decode-failed'));
+    }
+  }
+
+  function closeEditor() {
+    const item = editing;
+    leaveViews();
+    setView('setup');
+    refreshList();
+    item?.el?.querySelector<HTMLButtonElement>('[data-edit]')?.focus({ preventScroll: true });
+  }
+
+  /** Puts another file in an item's place (after a crop, an undo, or to carry on with a result) and reads it again. */
+  function replaceFile(item: ToolItem, file: File) {
+    item.file = file;
+    if (item.thumbUrl) URL.revokeObjectURL(item.thumbUrl);
+    item.thumbUrl = undefined;
+    revokePreview(item);
+    item.result = undefined;
+    item.error = undefined;
+    item.message = undefined;
+    item.status = 'queued';
+    item.width = undefined;
+    item.height = undefined;
+    item.el?.querySelector('img')?.removeAttribute('src');
+    converted.clear();
+    if (item === aspectSource || aspect === null) {
+      aspect = null;
+      aspectSource = null;
+    }
+    updateRow(item);
+    thumbChain = thumbChain.then(() => makeThumb(item));
+  }
+
+  // --- before and after ------------------------------------------------------------------------
+  async function openCompare(item: ToolItem) {
+    if (!item.result) return;
+    comparing = item;
+    showResultsAlert(null);
+    setView('compare', compareTitle);
+    try {
+      await compare.open(item.file, item.result.blob, item.file.name);
+    } catch {
+      if (comparing !== item) return;
+      closeCompare();
+      showResultsAlert(tx('errors.decode-failed'));
+    }
+  }
+
+  function closeCompare() {
+    const item = comparing;
+    leaveViews();
+    setView('results');
+    refreshResults();
+    item?.card?.querySelector<HTMLButtonElement>('[data-compare-open]')?.focus({ preventScroll: true });
+  }
+
+  // --- carrying on with the results ------------------------------------------------------------
+  const EXTENSION: Record<OutputFormat, string> = { jpeg: 'jpg', png: 'png', webp: 'webp' };
+
+  /** The results become the pictures, with a file-size limit of about half the biggest one ready to be changed. */
+  function compressMore() {
+    const finished = items.filter((i) => i.status === 'done' && i.result);
+    if (running || finished.length === 0) return;
+    const biggest = Math.max(...finished.map((i) => i.result!.outputBytes));
+    const anyPng = finished.some((i) => i.result!.format === 'png');
+    for (const item of [...items]) {
+      if (finished.includes(item)) continue;
+      items.splice(items.indexOf(item), 1);
+      if (item.thumbUrl) URL.revokeObjectURL(item.thumbUrl);
+      revokePreview(item);
+      item.el?.remove();
+    }
+    aspect = null;
+    aspectSource = null;
+    sizeAuto = true;
+    emptySize();
+    for (const item of finished) {
+      const result = item.result!;
+      item.original = undefined;
+      replaceFile(item, new File([result.blob], `${baseName(item.file.name)}.${EXTENSION[result.format]}`, { type: result.blob.type }));
+    }
+    grid.replaceChildren();
+    for (const item of items) item.card = undefined;
+    presetSelect.value = '';
+    presetHint.hidden = true;
+    modeRadios.forEach((r) => (r.checked = r.value === 'keep'));
+    targetToggle.checked = true;
+    const half = Math.max(5, Math.round(biggest / 2000));
+    targetValue.value = half >= 1000 ? String(Math.round(half / 100) / 10) : String(half);
+    targetUnit.value = half >= 1000 ? 'MB' : 'KB';
+    // a PNG cannot be made to fit a limit
+    if (formatSelect.value === 'png' || (formatSelect.value === 'original' && anyPng)) formatSelect.value = 'jpeg';
+    clearRunError();
+    showResultsAlert(null);
+    setView('setup');
+    refreshList();
+  }
+
+  /** All results in one PDF (A4, one picture per page), made here on the device. */
+  async function makePdf() {
+    const finished = items.filter((i) => i.status === 'done' && i.result);
+    if (running || finished.length === 0 || makePdfButton.disabled) return;
+    const original = makePdfButton.textContent;
+    makePdfButton.disabled = true;
+    makePdfButton.textContent = tx('actions.working');
+    showResultsAlert(null);
+    try {
+      const pages = finished.slice(0, MAX_PDF_PAGES);
+      const pictures = [];
+      for (const item of pages) pictures.push(await toPdfPicture(item.result!.blob, 0.92, 3508));
+      const bytes = buildPdf(pictures, { pageSize: 'a4', orientation: 'auto', margin: 0 });
+      const name = pages.length === 1 ? `${baseName(pages[0]!.file.name)}.pdf` : 'images.pdf';
+      downloadBlob(new Blob([bytes as BlobPart], { type: 'application/pdf' }), name);
+      if (finished.length > MAX_PDF_PAGES) showResultsAlert(tx('results.pdfLimit', { max: MAX_PDF_PAGES }));
+    } catch {
+      showResultsAlert(tx('errors.encode-failed'));
+    } finally {
+      makePdfButton.disabled = false;
+      makePdfButton.textContent = original;
+    }
   }
 
   // --- running ------------------------------------------------------------------------------
@@ -768,6 +1057,7 @@ export function initTool(root: HTMLElement): void {
 
     running = true;
     runTarget = options.targetBytes;
+    runDpi = options.writeDpi;
     abort = new AbortController();
     const encoder: Encoder = createEncoder();
     currentEncoder = encoder;
@@ -781,7 +1071,8 @@ export function initTool(root: HTMLElement): void {
       revokePreview(item);
     }
     buildCards();
-    setView('results', true);
+    setView('results', resultsTitle);
+    refreshQuick();
     refreshResults();
 
     try {
@@ -859,6 +1150,47 @@ export function initTool(root: HTMLElement): void {
   });
   q('[data-clear]').addEventListener('click', clearAll);
 
+  // the main button under the drop zone and "Change settings" beside it
+  quickRun.addEventListener('click', () => void run());
+  q('[data-quick-change]').addEventListener('click', () => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    const first = [widthInput, percentInput, targetValue].find((field) => field.offsetParent !== null);
+    (first ?? presetSelect).focus({ preventScroll: true });
+  });
+  for (const select of [formatSelect, presetSelect, fitSelect]) select.addEventListener('change', refreshQuick);
+  fileDpiInput.addEventListener('input', clearRunError);
+
+  // crop and rotate, before and after, and carrying on with the results
+  const editor = initEditor(editorView, lang, {
+    apply(file) {
+      const item = editing;
+      if (item && file && items.includes(item)) {
+        item.original ??= item.file;
+        replaceFile(item, file);
+      }
+      closeEditor();
+    },
+    failed() {
+      closeEditor();
+      showNotice(tx('errors.too-large'));
+    },
+  });
+  const compare = initCompare(compareView, lang);
+  q('[data-edit-cancel]').addEventListener('click', closeEditor);
+  editorReset.addEventListener('click', () => {
+    const item = editing;
+    if (item?.original) {
+      const original = item.original;
+      item.original = undefined;
+      replaceFile(item, original);
+    }
+    closeEditor();
+  });
+  q('[data-compare-close]').addEventListener('click', closeCompare);
+  compressMoreButton.addEventListener('click', compressMore);
+  makePdfButton.addEventListener('click', () => void makePdf());
+
   // --- adding files: picker, drag and drop (anywhere on the page), paste -------------------------
   // Mouse and touch: anywhere in the drop zone opens the picker. Keyboard and screen readers use the real button.
   chooseButton.addEventListener('click', () => fileInput.click());
@@ -915,6 +1247,7 @@ export function initTool(root: HTMLElement): void {
     if (data.initialDpi) dpiInput.value = String(data.initialDpi);
   }
   if (data.initialPreset) applyPreset(data.initialPreset);
+  if (more.open === false && data.initialMode === 'keep') more.open = true;
   resultsView.hidden = true;
   refreshOptionsUI();
   refreshList();

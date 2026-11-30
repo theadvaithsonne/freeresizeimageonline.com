@@ -43,7 +43,9 @@
       "target": "Limita il peso del file",
       "targetValue": "Peso massimo del file",
       "targetNote": "Viene scelta per te la migliore qualità possibile entro il limite.",
-      "pngNote": "Il PNG è senza perdita di qualità. Per ridurre molto il file, scegli JPG o WebP."
+      "pngNote": "Il PNG è senza perdita di qualità. Per ridurre molto il file, scegli JPG o WebP.",
+      "fileDpi": "Risoluzione di stampa nel file (DPI)",
+      "fileDpiNote": "Facoltativo, per JPG e PNG. Alcuni moduli e centri stampa richiedono 300."
     },
     "actions": {
       "resize": "Ridimensiona immagini",
@@ -52,7 +54,13 @@
       "download": "Scarica",
       "working": "Elaborazione...",
       "saveAs": "Scarica come",
-      "sameAsResized": "Come ridimensionato"
+      "sameAsResized": "Come ridimensionato",
+      "more": "Altre opzioni",
+      "compressMore": "Comprimi ancora",
+      "makePdf": "Crea PDF",
+      "compare": "Confronta",
+      "close": "Chiudi",
+      "edit": "Ritaglia o ruota {name}"
     },
     "status": {
       "queued": "In attesa",
@@ -111,7 +119,8 @@
       "resized": "Ridimensionata",
       "allFailed": "Nessuna immagine è stata ridimensionata. Leggi i messaggi sulle schede oppure cambia le impostazioni e riprova.",
       "limitNote": "Il PNG non può essere rimpicciolito per rientrare nel limite di peso del file. Scegli JPG o WebP per rispettarlo.",
-      "progress": "Avanzamento del ridimensionamento"
+      "progress": "Avanzamento del ridimensionamento",
+      "pdfLimit": "In un PDF entrano solo le prime {max} immagini."
     },
     "noscript": "Per ridimensionare le immagini nel tuo browser serve JavaScript. Attivalo, per favore.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Stampa fotografica",
         "card": "Biglietto da visita"
       }
+    },
+    "edit": {
+      "title": "Ritaglia e ruota",
+      "hint": "Trascina il riquadro o i suoi angoli per scegliere cosa tenere.",
+      "area": "Parte dell'immagine da tenere",
+      "shape": "Forma",
+      "free": "Libera",
+      "original": "Forma originale",
+      "square": "Quadrata",
+      "passport": "Foto passaporto",
+      "rotateLeft": "Ruota a sinistra",
+      "rotateRight": "Ruota a destra",
+      "flip": "Rifletti",
+      "apply": "Applica",
+      "reset": "Annulla tutte le modifiche"
+    },
+    "compare": {
+      "title": "Prima e dopo",
+      "hint": "Trascina il cursore per confrontare.",
+      "slider": "Quanta parte dell'originale mostrare"
     }
   }
 }

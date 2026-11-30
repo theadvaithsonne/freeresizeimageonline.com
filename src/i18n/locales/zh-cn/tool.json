@@ -43,7 +43,9 @@
       "target": "限制文件大小",
       "targetValue": "文件大小上限",
       "targetNote": "会自动为您选择符合限制的最佳质量。",
-      "pngNote": "PNG 是无损格式。想让文件明显变小，请选择 JPG 或 WebP。"
+      "pngNote": "PNG 是无损格式。想让文件明显变小，请选择 JPG 或 WebP。",
+      "fileDpi": "文件中的打印分辨率（DPI）",
+      "fileDpiNote": "选填，适用于 JPG 和 PNG。部分表格和打印店要求 300。"
     },
     "actions": {
       "resize": "调整图片大小",
@@ -52,7 +54,13 @@
       "download": "下载",
       "working": "处理中...",
       "saveAs": "另存为",
-      "sameAsResized": "与调整后相同"
+      "sameAsResized": "与调整后相同",
+      "more": "更多选项",
+      "compressMore": "进一步压缩",
+      "makePdf": "生成 PDF",
+      "compare": "对比",
+      "close": "关闭",
+      "edit": "裁剪或旋转 {name}"
     },
     "status": {
       "queued": "等待中",
@@ -111,7 +119,8 @@
       "resized": "调整后",
       "allFailed": "没有图片能够调整大小。请查看卡片上的提示，或更改设置后重试。",
       "limitNote": "PNG 无法缩小到符合您的文件大小限制。请改选 JPG 或 WebP，以保留该限制。",
-      "progress": "调整进度"
+      "progress": "调整进度",
+      "pdfLimit": "一个 PDF 只能放入前 {max} 张图片。"
     },
     "noscript": "需要启用 JavaScript，才能在浏览器中调整图片大小。请开启 JavaScript。",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "照片打印",
         "card": "名片"
       }
+    },
+    "edit": {
+      "title": "裁剪和旋转",
+      "hint": "拖动选框或其边角，选择要保留的部分。",
+      "area": "图片中要保留的部分",
+      "shape": "形状",
+      "free": "自由",
+      "original": "原始比例",
+      "square": "正方形",
+      "passport": "护照照片",
+      "rotateLeft": "向左旋转",
+      "rotateRight": "向右旋转",
+      "flip": "翻转",
+      "apply": "应用",
+      "reset": "撤销所有更改"
+    },
+    "compare": {
+      "title": "前后对比",
+      "hint": "拖动滑块进行对比。",
+      "slider": "原图的显示比例"
     }
   }
 }

@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Operazioni più richieste"
+      "title": "Operazioni più richieste",
+      "all": "Mostra tutti gli strumenti"
     }
   },
   "kb": {

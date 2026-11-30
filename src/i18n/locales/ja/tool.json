@@ -43,7 +43,9 @@
       "target": "ファイルサイズを制限",
       "targetValue": "最大ファイルサイズ",
       "targetNote": "制限内で最も高い画質が自動で選ばれます。",
-      "pngNote": "PNGは可逆圧縮です。ファイルを大きく小さくしたいときは、JPGまたはWebPを選んでください。"
+      "pngNote": "PNGは可逆圧縮です。ファイルを大きく小さくしたいときは、JPGまたはWebPを選んでください。",
+      "fileDpi": "ファイルに記録する印刷解像度（DPI）",
+      "fileDpiNote": "任意の項目で、JPGとPNGが対象です。申請フォームや印刷店によっては300を求められます。"
     },
     "actions": {
       "resize": "リサイズ",
@@ -52,7 +54,13 @@
       "download": "ダウンロード",
       "working": "処理中...",
       "saveAs": "形式を選んで保存",
-      "sameAsResized": "リサイズ結果と同じ"
+      "sameAsResized": "リサイズ結果と同じ",
+      "more": "その他のオプション",
+      "compressMore": "さらに圧縮",
+      "makePdf": "PDFを作成",
+      "compare": "比較",
+      "close": "閉じる",
+      "edit": "{name}を切り抜き・回転"
     },
     "status": {
       "queued": "待機中",
@@ -111,7 +119,8 @@
       "resized": "リサイズ後",
       "allFailed": "リサイズできた画像がありません。カードのメッセージを確認するか、設定を変更してもう一度お試しください。",
       "limitNote": "PNGは、ファイルサイズの制限に合わせて小さくすることができません。制限を守るには、JPGまたはWebPを選んでください。",
-      "progress": "リサイズの進行状況"
+      "progress": "リサイズの進行状況",
+      "pdfLimit": "1つのPDFに入るのは、最初の{max}枚までです。"
     },
     "noscript": "ブラウザで画像をリサイズするには、JavaScriptが必要です。JavaScriptを有効にしてください。",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "写真プリント",
         "card": "名刺"
       }
+    },
+    "edit": {
+      "title": "切り抜きと回転",
+      "hint": "枠や四隅をドラッグして、残す範囲を選びます。",
+      "area": "画像の残す範囲",
+      "shape": "形",
+      "free": "自由",
+      "original": "元の縦横比",
+      "square": "正方形",
+      "passport": "パスポート写真",
+      "rotateLeft": "左に回転",
+      "rotateRight": "右に回転",
+      "flip": "左右反転",
+      "apply": "適用",
+      "reset": "すべての変更を元に戻す"
+    },
+    "compare": {
+      "title": "変更前と変更後",
+      "hint": "スライダーをドラッグして比較します。",
+      "slider": "元の画像を表示する割合"
     }
   }
 }

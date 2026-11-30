@@ -2,7 +2,8 @@
  * Browser logic of the "images to PDF" widget: add pictures, put them in order, choose the page, create one PDF.
  * Nothing is uploaded: pictures are read with the engine, turned into JPEGs on a canvas and written into a PDF here.
  */
-import { buildPdf, decodeImage, downloadBlob, looksLikeImage, planPage, type PdfOptions, type PdfPicture } from '../../engine';
+import { buildPdf, downloadBlob, looksLikeImage, planPage, type PdfOptions, type PdfPicture } from '../../engine';
+import { toPdfPicture } from './pdf-picture';
 import { baseName } from '../../engine/naming';
 import { formatBytes, formatNumber } from '../../i18n/format';
 import { LIST_THUMBNAIL_EDGE, makeThumbnail } from './thumbnail';
@@ -178,26 +179,10 @@ export function initPdf(root: HTMLElement): void {
     refreshList();
   }
 
-  /** One picture as a JPEG for the PDF: upright, on white, no larger than the chosen quality needs. */
-  async function toPicture(file: File): Promise<PdfPicture> {
-    const { bitmap, width, height } = await decodeImage(file);
+  /** One picture as a JPEG for the PDF, as large as the chosen quality needs. */
+  function toPicture(file: File): Promise<PdfPicture> {
     const { quality: jpegQuality, side } = QUALITY[quality.value as keyof typeof QUALITY] ?? QUALITY.high;
-    const scale = Math.min(1, side / Math.max(width, height));
-    const canvas = document.createElement('canvas');
-    canvas.width = Math.max(1, Math.round(width * scale));
-    canvas.height = Math.max(1, Math.round(height * scale));
-    const c = canvas.getContext('2d')!;
-    c.fillStyle = '#ffffff'; // a JPEG has no transparency
-    c.fillRect(0, 0, canvas.width, canvas.height);
-    c.imageSmoothingQuality = 'high';
-    c.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
-    bitmap.close();
-    const blob: Blob | null = await new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', jpegQuality));
-    const pictureWidth = canvas.width;
-    const pictureHeight = canvas.height;
-    canvas.width = 0;
-    if (!blob) throw new Error('encode');
-    return { jpeg: new Uint8Array(await blob.arrayBuffer()), width: pictureWidth, height: pictureHeight };
+    return toPdfPicture(file, jpegQuality, side);
   }
 
   function setBusy(busy: boolean) {

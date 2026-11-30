@@ -134,7 +134,8 @@
       ]
     },
     "popular": {
-      "title": "Populaire taken"
+      "title": "Populaire taken",
+      "all": "Alle tools tonen"
     }
   },
   "kb": {
@@ -383,7 +384,7 @@
   },
   "compress": {
     "title": "Foto comprimeren online - Afbeelding comprimeren gratis",
-    "description": "Foto comprimeren gratis: maak een afbeelding kleiner zonder zichtbaar kwaliteitsverlies, of tot een vaste limiet in KB of MB. Zonder account, geen upload.",
+    "description": "Foto comprimeren of afbeelding verkleinen, gratis: zonder zichtbaar kwaliteitsverlies of tot een vaste limiet in KB of MB. Zonder account, geen upload.",
     "h1": "Foto comprimeren online",
     "intro": "Kleinere afbeeldingen laden sneller, passen in e-mails en besparen opslagruimte. De tool codeert je afbeeldingen opnieuw met moderne compressie en laat je een kwaliteitsniveau of een maximale bestandsgrootte instellen.",
     "steps": [

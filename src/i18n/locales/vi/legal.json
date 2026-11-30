@@ -82,7 +82,7 @@
         },
         {
           "title": "Cookie và bộ nhớ cục bộ",
-          "text": "Chúng tôi lưu các lựa chọn của bạn, chẳng hạn như giao diện và ngôn ngữ, trong bộ nhớ cục bộ của trình duyệt, còn lựa chọn ẩn gợi ý ngôn ngữ thì được lưu trong bộ nhớ phiên của trình duyệt. Dữ liệu này ở lại trên thiết bị của bạn. Các đối tác quảng cáo có thể đặt cookie như được mô tả trong phần tiếp theo."
+          "text": "Chúng tôi lưu các lựa chọn của bạn, chẳng hạn như giao diện và ngôn ngữ, trong bộ nhớ cục bộ của trình duyệt, còn lựa chọn ẩn gợi ý ngôn ngữ thì được lưu trong bộ nhớ phiên của trình duyệt. Dữ liệu này ở lại trên thiết bị của bạn. Để công cụ vẫn hoạt động khi không có kết nối, trình duyệt của bạn giữ một bản sao các trang và tệp của chính trang web này (không bao giờ gồm ảnh của bạn); việc xóa dữ liệu trang web trong trình duyệt sẽ xóa bản sao đó. Các đối tác quảng cáo có thể đặt cookie như được mô tả trong phần tiếp theo."
         },
         {
           "title": "Quảng cáo",

@@ -43,7 +43,9 @@
       "target": "Batasi ukuran file",
       "targetValue": "Ukuran file maksimum",
       "targetNote": "Kualitas terbaik yang masih muat akan dipilihkan untuk Anda.",
-      "pngNote": "PNG bersifat lossless. Untuk memperkecil file secara signifikan, pilih JPG atau WebP."
+      "pngNote": "PNG bersifat lossless. Untuk memperkecil file secara signifikan, pilih JPG atau WebP.",
+      "fileDpi": "Resolusi cetak di dalam file (DPI)",
+      "fileDpiNote": "Opsional, untuk JPG dan PNG. Sebagian formulir dan percetakan meminta 300."
     },
     "actions": {
       "resize": "Ubah ukuran gambar",
@@ -52,7 +54,13 @@
       "download": "Unduh",
       "working": "Memproses...",
       "saveAs": "Unduh sebagai",
-      "sameAsResized": "Sama seperti hasil"
+      "sameAsResized": "Sama seperti hasil",
+      "more": "Opsi lainnya",
+      "compressMore": "Kompres lagi",
+      "makePdf": "Buat PDF",
+      "compare": "Bandingkan",
+      "close": "Tutup",
+      "edit": "Pangkas atau putar {name}"
     },
     "status": {
       "queued": "Menunggu",
@@ -111,7 +119,8 @@
       "resized": "Hasil",
       "allFailed": "Tidak ada gambar yang dapat diubah ukurannya. Baca pesan pada kartu, atau ubah pengaturan lalu coba lagi.",
       "limitNote": "PNG tidak bisa diperkecil agar muat dalam batas ukuran file Anda. Pilih JPG atau WebP agar batas tersebut terpenuhi.",
-      "progress": "Kemajuan pengubahan ukuran"
+      "progress": "Kemajuan pengubahan ukuran",
+      "pdfLimit": "Hanya {max} gambar pertama yang muat dalam satu PDF."
     },
     "noscript": "JavaScript diperlukan untuk mengubah ukuran gambar di browser Anda. Silakan aktifkan.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Cetak foto",
         "card": "Kartu nama"
       }
+    },
+    "edit": {
+      "title": "Pangkas dan putar",
+      "hint": "Seret kotak atau sudutnya untuk memilih bagian yang ingin disimpan.",
+      "area": "Bagian gambar yang disimpan",
+      "shape": "Bentuk",
+      "free": "Bebas",
+      "original": "Bentuk asli",
+      "square": "Persegi",
+      "passport": "Foto paspor",
+      "rotateLeft": "Putar ke kiri",
+      "rotateRight": "Putar ke kanan",
+      "flip": "Balik",
+      "apply": "Terapkan",
+      "reset": "Batalkan semua perubahan"
+    },
+    "compare": {
+      "title": "Sebelum dan sesudah",
+      "hint": "Geser slider untuk membandingkan.",
+      "slider": "Seberapa banyak gambar asli yang ditampilkan"
     }
   }
 }

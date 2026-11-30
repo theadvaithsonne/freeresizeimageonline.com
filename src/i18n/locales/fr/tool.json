@@ -43,7 +43,9 @@
       "target": "Limiter la taille du fichier",
       "targetValue": "Taille maximale du fichier",
       "targetNote": "La meilleure qualité possible dans cette limite est choisie pour vous.",
-      "pngNote": "Le PNG est sans perte. Pour obtenir un fichier beaucoup plus léger, choisissez JPG ou WebP."
+      "pngNote": "Le PNG est sans perte. Pour obtenir un fichier beaucoup plus léger, choisissez JPG ou WebP.",
+      "fileDpi": "Résolution d'impression du fichier (DPI)",
+      "fileDpiNote": "Facultatif, pour JPG et PNG. Certains formulaires et imprimeurs demandent 300."
     },
     "actions": {
       "resize": "Redimensionner les images",
@@ -52,7 +54,13 @@
       "download": "Télécharger",
       "working": "En cours...",
       "saveAs": "Télécharger en",
-      "sameAsResized": "Identique au résultat"
+      "sameAsResized": "Identique au résultat",
+      "more": "Plus d'options",
+      "compressMore": "Compresser davantage",
+      "makePdf": "Créer un PDF",
+      "compare": "Comparer",
+      "close": "Fermer",
+      "edit": "Recadrer ou pivoter {name}"
     },
     "status": {
       "queued": "En attente",
@@ -111,7 +119,8 @@
       "resized": "Redimensionnée",
       "allFailed": "Aucune image n’a pu être redimensionnée. Lisez les messages sur les cartes ou modifiez les réglages, puis réessayez.",
       "limitNote": "Le PNG ne peut pas être allégé pour respecter votre limite de taille. Choisissez JPG ou WebP pour la conserver.",
-      "progress": "Progression du redimensionnement"
+      "progress": "Progression du redimensionnement",
+      "pdfLimit": "Seules les {max} premières images tiennent dans un PDF."
     },
     "noscript": "JavaScript est nécessaire pour redimensionner les images dans votre navigateur. Veuillez l'activer.",
     "pdf": {
@@ -190,6 +199,26 @@
         "print": "Tirage photo",
         "card": "Carte de visite"
       }
+    },
+    "edit": {
+      "title": "Recadrer et pivoter",
+      "hint": "Faites glisser le cadre ou ses coins pour choisir ce que vous gardez.",
+      "area": "Partie de l'image à conserver",
+      "shape": "Forme",
+      "free": "Libre",
+      "original": "Proportions d'origine",
+      "square": "Carré",
+      "passport": "Photo de passeport",
+      "rotateLeft": "Pivoter à gauche",
+      "rotateRight": "Pivoter à droite",
+      "flip": "Retourner",
+      "apply": "Appliquer",
+      "reset": "Annuler toutes les modifications"
+    },
+    "compare": {
+      "title": "Avant et après",
+      "hint": "Faites glisser le curseur pour comparer.",
+      "slider": "Part de l'original à afficher"
     }
   }
 }
