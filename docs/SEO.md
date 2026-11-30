@@ -119,3 +119,9 @@ Daily impressions fell from about 400 to about 0 around 21-22 November (before t
 block (robots, noindex, canonical, redirects, status codes all fine). Check in Search Console: Indexing > Pages, Security and Manual actions, Crawl
 stats. Until the cause is known: no new pages (Google's scaled content abuse policy), no title churn beyond what real queries support, and consider
 hiding or merging the weakest near-duplicate pages if they turn out not to be indexed.
+
+## 2026-11-30: wording on six page-1 pages
+
+Changed titles and/or descriptions on six pages that were on page 1 with few or no clicks (de, th, ru resize-signature; bn reduce-image-size guide;
+fr and nl photo-size-for-online-forms guides), putting "free, unlimited, no sign-up" first. Old and new wording: docs/title-changes-review.md.
+Compare their clicks and position after a few weeks; restore the old wording for any page whose position gets clearly worse.

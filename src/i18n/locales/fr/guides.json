@@ -163,8 +163,8 @@
       }
     },
     "forms": {
-      "title": "Taille photo pour formulaire en ligne : KB, pixels, format",
-      "description": "Respectez les exigences de photo et de signature : lire les limites en KB et en pixels, passer sous 20, 50 ou 200 KB et corriger les erreurs d'envoi.",
+      "title": "Taille photo pour formulaire en ligne : Ko, pixels, format",
+      "description": "Photo refusée par un formulaire ? Gratuit, illimité, sans inscription : passez sous 20, 50 ou 200 Ko et vérifiez pixels, centimètres et format.",
       "h1": "Taille de photo pour les formulaires en ligne : limites en KB, pixels et formats",
       "intro": "Les inscriptions aux examens, les portails d'emploi, les demandes de visa et les formulaires administratifs refusent souvent une photo pour l'une de ces trois raisons : le fichier est trop lourd, les dimensions sont incorrectes ou le format n'est pas accepté. Chaque exigence se règle en une minute dès que l'on sait la lire. Ce guide vous montre comment.",
       "sections": [
