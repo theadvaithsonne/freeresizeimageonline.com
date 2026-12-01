@@ -222,7 +222,7 @@
         {
           "title": "KB, MB and the 1,000 versus 1,024 question",
           "paragraphs": [
-            "One MB is 1,000 KB, so 50 KB is only 0.05 MB. Some systems count 1 KB as 1,000 bytes and some as 1,024 bytes. To be safe, this tool keeps the result under the smaller figure, so a file made for a limit of 50 KB is under 50,000 bytes and passes either way."
+            "One MB is about 1,000 KB, so 50 KB is only about 0.05 MB. Some systems count 1 KB as 1,000 bytes and some as 1,024. This tool makes the file exactly the size you ask for, counting 1,024 bytes as your computer does. If a form that counts 1,000 bytes rejects it, turn off “Make the file exactly this size” and the file stays under the smaller figure."
           ]
         },
         {

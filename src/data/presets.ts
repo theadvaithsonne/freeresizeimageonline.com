@@ -47,7 +47,7 @@ export interface SizePreset extends Base {
 
 export interface TargetPreset extends Base {
   kind: 'target';
-  /** Maximum file size in KB (1 KB = 1000 bytes, so a file that passes also passes where KB means 1024). */
+  /** File size in KB. The tool makes exactly this size (1 KB = 1,024 bytes), or stays under it counted as 1,000 with "exact" off. */
   kb: number;
 }
 

@@ -45,7 +45,11 @@
       "targetNote": "We kiezen automatisch de beste kwaliteit die past.",
       "pngNote": "PNG is verliesvrij. Kies JPG of WebP om een bestand veel kleiner te maken.",
       "fileDpi": "Afdrukresolutie in het bestand (DPI)",
-      "fileDpiNote": "Optioneel, voor JPG en PNG. Sommige formulieren en drukkerijen vragen om 300."
+      "fileDpiNote": "Optioneel, voor JPG en PNG. Sommige formulieren en drukkerijen vragen om 300.",
+      "exact": "Maak het bestand precies zo groot",
+      "exactNote": "Het bestand wordt precies zo groot als je computer het toont. Zegt een formulier toch dat het te groot is, zet dit dan uit.",
+      "sharp": "Pixels scherp houden (voor pixelart)",
+      "popular": "Veelgebruikte formaten"
     },
     "actions": {
       "resize": "Formaat wijzigen",
@@ -83,7 +87,8 @@
       "too-large": "Dit formaat is te groot voor je apparaat. Probeer een kleiner formaat.",
       "encode-failed": "De afbeelding opslaan is mislukt. Probeer een andere indeling.",
       "cancelled": "Geannuleerd.",
-      "invalid-limit": "Voer een maximale bestandsgrootte in of schakel de limiet voor de bestandsgrootte uit."
+      "invalid-limit": "Voer een maximale bestandsgrootte in of schakel de limiet voor de bestandsgrootte uit.",
+      "heic": "Deze browser kan geen HEIC-foto’s openen. Stel op je iPhone de Camera-indelingen in op Meest compatibel, of deel de foto als JPG."
     },
     "presets": {
       "groups": {

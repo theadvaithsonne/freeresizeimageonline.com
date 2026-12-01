@@ -45,7 +45,11 @@
       "targetNote": "会自动为您选择符合限制的最佳质量。",
       "pngNote": "PNG 是无损格式。想让文件明显变小，请选择 JPG 或 WebP。",
       "fileDpi": "文件中的打印分辨率（DPI）",
-      "fileDpiNote": "选填，适用于 JPG 和 PNG。部分表格和打印店要求 300。"
+      "fileDpiNote": "选填，适用于 JPG 和 PNG。部分表格和打印店要求 300。",
+      "exact": "让文件正好是这个大小",
+      "exactNote": "文件将与电脑显示的大小完全一致。如果表单仍提示文件过大，请关闭此项。",
+      "sharp": "保持像素锐利（适用于像素画）",
+      "popular": "常用尺寸"
     },
     "actions": {
       "resize": "调整图片大小",
@@ -83,7 +87,8 @@
       "too-large": "此尺寸对您的设备来说太大了。请尝试更小的尺寸。",
       "encode-failed": "保存图片失败。请尝试其他格式。",
       "cancelled": "已取消。",
-      "invalid-limit": "请输入文件大小上限，或关闭“限制文件大小”。"
+      "invalid-limit": "请输入文件大小上限，或关闭“限制文件大小”。",
+      "heic": "此浏览器无法打开 HEIC 照片。请在 iPhone 上把“相机格式”设为“兼容性最佳”，或把照片以 JPG 分享。"
     },
     "presets": {
       "groups": {

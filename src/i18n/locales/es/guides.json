@@ -183,7 +183,7 @@
         {
           "title": "KB, MB y la duda de 1000 frente a 1024",
           "paragraphs": [
-            "Un MB son 1000 KB, así que 50 KB son solo 0,05 MB. Algunos sistemas cuentan 1 KB como 1000 bytes y otros como 1024 bytes. Para estar seguros, esta herramienta deja el resultado por debajo de la cifra menor, de modo que un archivo hecho para un límite de 50 KB pesa menos de 50000 bytes y pasa en ambos casos."
+            "Un MB son unos 1.000 KB, así que 50 KB son solo unos 0,05 MB. Algunos sistemas cuentan 1 KB como 1.000 bytes y otros como 1.024. La herramienta crea el archivo exactamente del tamaño que pides, contando 1.024 bytes como tu ordenador. Si un formulario que cuenta 1.000 lo rechaza, desactiva «Que el archivo tenga exactamente este tamaño» y quedará por debajo de la cifra menor."
           ]
         },
         {

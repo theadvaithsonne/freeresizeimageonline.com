@@ -45,7 +45,11 @@
       "targetNote": "Viene scelta per te la migliore qualità possibile entro il limite.",
       "pngNote": "Il PNG è senza perdita di qualità. Per ridurre molto il file, scegli JPG o WebP.",
       "fileDpi": "Risoluzione di stampa nel file (DPI)",
-      "fileDpiNote": "Facoltativo, per JPG e PNG. Alcuni moduli e centri stampa richiedono 300."
+      "fileDpiNote": "Facoltativo, per JPG e PNG. Alcuni moduli e centri stampa richiedono 300.",
+      "exact": "Rendi il file esattamente di questa dimensione",
+      "exactNote": "Il file avrà esattamente questa dimensione, come la mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva l’opzione.",
+      "sharp": "Mantieni i pixel nitidi (per la pixel art)",
+      "popular": "Dimensioni frequenti"
     },
     "actions": {
       "resize": "Ridimensiona immagini",
@@ -83,7 +87,8 @@
       "too-large": "Questa dimensione è troppo grande per il tuo dispositivo. Prova con una dimensione più piccola.",
       "encode-failed": "Salvataggio dell'immagine non riuscito. Prova con un altro formato.",
       "cancelled": "Annullato.",
-      "invalid-limit": "Inserisci un peso massimo del file oppure disattiva il limite di peso."
+      "invalid-limit": "Inserisci un peso massimo del file oppure disattiva il limite di peso.",
+      "heic": "Questo browser non apre le foto HEIC. Su iPhone imposta i formati della fotocamera su Più compatibile, oppure condividi la foto come JPG."
     },
     "presets": {
       "groups": {

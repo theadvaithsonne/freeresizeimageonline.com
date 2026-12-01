@@ -161,7 +161,7 @@
     "tips": [
       "Używaj JPG. Przy tych samych wymiarach kompresuje zdjęcia znacznie lepiej niż PNG.",
       "Jeśli wynik jest nieostry, podnieś trochę limit albo przed zmianą rozmiaru przytnij puste krawędzie.",
-      "Niektóre portale liczą 1 KB jako 1000 bajtów, a inne jako 1024. To narzędzie mieści się w mniejszej liczbie, więc plik przejdzie w obu przypadkach.",
+      "Niektóre portale liczą 1 KB jako 1000 bajtów, inne jako 1024. Opcja dokładnego rozmiaru liczy 1024, tak jak komputer; wyłącz ją, aby zmieścić się poniżej mniejszej liczby.",
       "Sprawdź też wymagane wymiary. Niektóre portale wymagają zarówno rozmiaru w pikselach, jak i limitu w KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Zmniejsz zdjęcie do 20 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 20 KB online za darmo: zmniejsz rozmiar zdjęcia lub podpisu do 20 KB albo mniej. Bez rejestracji, obraz nie opuszcza urządzenia.",
     "h1": "Zmniejsz zdjęcie do 20 KB",
-    "intro": "Limit 20 KB często pojawia się przy małych zdjęciach paszportowych i podpisach w formularzach egzaminacyjnych, rekrutacyjnych i urzędowych. Dodaj obraz, a narzędzie krok po kroku obniża jakość, a wymiary zmniejsza tylko wtedy, gdy musi, aż plik będzie mniejszy niż 20 KB (20 000 bajtów).",
+    "intro": "Limit 20 KB często pojawia się przy małych zdjęciach paszportowych i podpisach w formularzach egzaminacyjnych, rekrutacyjnych i urzędowych. Dodaj obraz, a narzędzie krok po kroku obniża jakość, a wymiary zmniejsza tylko wtedy, gdy musi, aż plik będzie mniejszy niż 20 KB.",
     "blurb": "Zmniejsz zdjęcie lub podpis poniżej 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "Czy 20 KB to to samo co 20 000 bajtów?",
-          "a": "W tym narzędziu tak. Niektóre systemy liczą 1 KB jako 1024 bajty, więc plik mniejszy niż 20 000 bajtów mieści się w limicie w obu przypadkach."
+          "a": "Komputer liczy 1 KB jako 1024 bajty, więc narzędzie tworzy plik 20 KB o wielkości 20 480 bajtów. Niektóre strony liczą 20 000 bajtów; jeśli Twoja odrzuci plik, wyłącz dokładny rozmiar, a plik zostanie poniżej 20 000 bajtów."
         },
         {
           "q": "Czy mogę użyć tego do podpisu?",
@@ -489,7 +489,7 @@
     "title": "Zmniejsz zdjęcie do 50 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 50 KB online za darmo: zmniejsz rozmiar zdjęcia do formularzy egzaminacyjnych, portali pracy i dokumentów. Bez rejestracji, prywatnie.",
     "h1": "Zmniejsz zdjęcie do 50 KB",
-    "intro": "50 KB to jeden z najczęściej wymaganych limitów dla zdjęć paszportowych w formularzach online. Ta strona ustawia limit za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 50 KB (50 000 bajtów), który nadal wygląda ostro.",
+    "intro": "50 KB to jeden z najczęściej wymaganych limitów dla zdjęć paszportowych w formularzach online. Ta strona ustawia limit za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 50 KB, który nadal wygląda ostro.",
     "blurb": "Zdjęcie poniżej 50 KB do formularzy i portali.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Zmniejsz zdjęcie do 100 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 100 KB online za darmo: zmniejsz rozmiar zdjęcia do 100 KB lub mniej do podań o pracę, KYC i dokumentów. Bez rejestracji, w pełni prywatnie.",
     "h1": "Zmniejsz zdjęcie do 100 KB",
-    "intro": "100 KB to częsty limit dla zdjęć do podań, skanów dokumentów tożsamości i zdjęć profilowych. Dodaj obraz i pobierz plik JPG mniejszy niż 100 KB (100 000 bajtów) w najwyższej jakości, jaka się zmieści.",
+    "intro": "100 KB to częsty limit dla zdjęć do podań, skanów dokumentów tożsamości i zdjęć profilowych. Dodaj obraz i pobierz plik JPG mniejszy niż 100 KB w najwyższej jakości, jaka się zmieści.",
     "blurb": "Obraz poniżej 100 KB do podań i weryfikacji KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Zmniejsz zdjęcie do 200 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 200 KB online za darmo: zmniejsz rozmiar zdjęcia do 200 KB lub mniej do wniosków wizowych i KYC. Bez rejestracji, w przeglądarce.",
     "h1": "Zmniejsz zdjęcie do 200 KB",
-    "intro": "200 KB to typowy górny limit dla zdjęć wizowych, dokumentów KYC i plików wysyłanych do urzędów. Dodaj obraz i pobierz plik JPG mniejszy niż 200 KB (200 000 bajtów), który zachowuje jak najwięcej szczegółów.",
+    "intro": "200 KB to typowy górny limit dla zdjęć wizowych, dokumentów KYC i plików wysyłanych do urzędów. Dodaj obraz i pobierz plik JPG mniejszy niż 200 KB, który zachowuje jak najwięcej szczegółów.",
     "blurb": "Obraz poniżej 200 KB do wiz i wniosków urzędowych.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Zmniejsz zdjęcie do 10 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 10 KB online za darmo: zmniejsz rozmiar zdjęcia lub podpisu do 10 KB albo mniej, w przeglądarce. Bez rejestracji, bez wysyłania, prywatnie.",
     "h1": "Zmniejsz zdjęcie do 10 KB",
-    "intro": "10 KB to bardzo mały limit, spotykany przy podpisach, miniaturach i małych polach na zdjęcie w formularzach zgłoszeniowych. Ta strona ustawia limit 10 KB za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 10 KB (10 000 bajtów).",
+    "intro": "10 KB to bardzo mały limit, spotykany przy podpisach, miniaturach i małych polach na zdjęcie w formularzach zgłoszeniowych. Ta strona ustawia limit 10 KB za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 10 KB.",
     "blurb": "Zmniejsz podpis lub małe zdjęcie poniżej 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Zmniejsz zdjęcie do 30 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 30 KB online za darmo: zmniejsz rozmiar zdjęcia lub podpisu do 30 KB do formularzy i portali egzaminacyjnych. Bez rejestracji, prywatnie.",
     "h1": "Zmniejsz zdjęcie do 30 KB",
-    "intro": "Limit 30 KB często pojawia się w formularzach egzaminacyjnych, rekrutacyjnych i urzędowych, gdzie zdjęcie i podpis wysyła się w osobnych polach. Ta strona ustawia limit za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 30 KB (30 000 bajtów).",
+    "intro": "Limit 30 KB często pojawia się w formularzach egzaminacyjnych, rekrutacyjnych i urzędowych, gdzie zdjęcie i podpis wysyła się w osobnych polach. Ta strona ustawia limit za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 30 KB.",
     "blurb": "Zdjęcie poniżej 30 KB do formularzy zgłoszeniowych.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Zmniejsz zdjęcie do 500 KB online - za darmo",
     "description": "Zmniejsz zdjęcie do 500 KB online za darmo: zmniejsz rozmiar zdjęcia do e-maila, podań o pracę i wysyłania, z zachowaniem ostrości. Bez rejestracji, prywatnie.",
     "h1": "Zmniejsz zdjęcie do 500 KB",
-    "intro": "500 KB to częsty limit dla załączników e-mail, podań o pracę i formularzy, w których zdjęcie nadal ma dobrze wyglądać. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 500 KB (500 000 bajtów), który zachowuje ostrość.",
+    "intro": "500 KB to częsty limit dla załączników e-mail, podań o pracę i formularzy, w których zdjęcie nadal ma dobrze wyglądać. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 500 KB, który zachowuje ostrość.",
     "blurb": "Obraz poniżej 500 KB, który zachowuje ostrość.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Zmniejsz zdjęcie do 1 MB online - za darmo",
     "description": "Zmniejsz zdjęcie do 1 MB online za darmo: zmniejsz rozmiar zdjęcia do e-maila, formularzy i wysyłania. Bez rejestracji, zdjęcie zostaje na Twoim urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 1 MB",
-    "intro": "Limit 1 MB jest częsty w serwisach e-mail, formularzach zgłoszeniowych i na stronach, które przyjmują zdjęcia. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 1 MB (1 000 000 bajtów), który nadal wygląda ostro.",
+    "intro": "Limit 1 MB jest częsty w serwisach e-mail, formularzach zgłoszeniowych i na stronach, które przyjmują zdjęcia. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 1 MB, który nadal wygląda ostro.",
     "blurb": "Obraz poniżej 1 MB do e-maila i wysyłania.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Zostaw limit 1 MB",
-        "text": "Limit 1 MB jest już wybrany. Narzędzie liczy go jako 1 000 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 1000 KB, jak i w tych, które liczą 1024 KB."
+        "text": "1 MB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 1 MB (1 048 576 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Co oznacza 1 MB dla zdjęcia",
     "details": [
-      "Jeden megabajt to 1000 kilobajtów. JPG o rozmiarze 1 MB może zawierać zdjęcie o wymiarach około 2000 na 1500 pikseli z dobrą ilością szczegółów, czyli więcej, niż pokazuje większość ekranów. Dlatego 1 MB to popularny limit: wystarczająco mały do wysłania i wystarczająco duży, by dobrze wyglądać.",
+      "Jeden megabajt to 1024 kilobajtów. JPG o rozmiarze 1 MB może zawierać zdjęcie o wymiarach około 2000 na 1500 pikseli z dobrą ilością szczegółów, czyli więcej, niż pokazuje większość ekranów. Dlatego 1 MB to popularny limit: wystarczająco mały do wysłania i wystarczająco duży, by dobrze wyglądać.",
       "Narzędzie wybiera najwyższą jakość, która się mieści, i pokazuje dokładny rozmiar wyniku przed pobraniem. Jeśli formularz wymaga mniejszego pliku, wybierz niższy limit i uruchom ponownie."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "Czy 1 MB to to samo co 1024 KB?",
-          "a": "W niektórych systemach megabajt to 1024 kilobajty, w innych 1000. Narzędzie używa mniejszej wartości (1000 KB, czyli 1 000 000 bajtów), więc plik przejdzie w obu przypadkach."
+          "a": "Komputery zwykle liczą 1 MB jako 1024 KB, tak samo opcja dokładnego rozmiaru, więc komputer pokazuje 1 MB. Niektóre strony liczą 1000 KB; jeśli Twoja odrzuci plik, wyłącz tę opcję, a zostanie poniżej 1 000 000 bajtów."
         },
         {
           "q": "Czy obraz zmniejszy się w pikselach?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Zostaw limit 300 KB",
-        "text": "Limit 300 KB jest już wybrany. Narzędzie liczy go jako 300 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 1 KB jako 1000 bajtów, jak i w tych, które liczą 1024."
+        "text": "300 KB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 300 KB (307 200 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",
@@ -1344,7 +1344,7 @@
     "title": "Zmniejsz zdjęcie do 2 MB online - za darmo",
     "description": "Zmniejsz zdjęcie do 2 MB online za darmo: zmniejsz rozmiar zdjęcia do 2 MB lub mniej do e-maila, formularzy i wysyłania. Bez rejestracji, w przeglądarce.",
     "h1": "Zmniejsz zdjęcie do 2 MB",
-    "intro": "Serwisy e-mail, formularze zgłoszeniowe i strony z wysyłaniem plików często przyjmują obrazy do 2 MB, a zdjęcia z telefonu są zwykle większe. Dodaj obraz i pobierz plik mniejszy niż 2 MB (2 000 000 bajtów), który nadal wygląda ostro.",
+    "intro": "Serwisy e-mail, formularze zgłoszeniowe i strony z wysyłaniem plików często przyjmują obrazy do 2 MB, a zdjęcia z telefonu są zwykle większe. Dodaj obraz i pobierz plik mniejszy niż 2 MB, który nadal wygląda ostro.",
     "blurb": "Obraz poniżej 2 MB do e-maila i wysyłania.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Zostaw limit 2 MB",
-        "text": "Limit 2 MB jest już wybrany. Narzędzie liczy go jako 2 000 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 2000 KB, jak i w tych, które liczą 2048 KB."
+        "text": "2 MB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 2 MB (2 097 152 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Co oznacza 2 MB dla zdjęcia",
     "details": [
-      "Dwa megabajty to 2000 kilobajtów. JPG o takim rozmiarze może zawierać zdjęcie o wymiarach około 3000 na 2000 pikseli z bardzo dobrą ilością szczegółów, zależnie od obrazu, czyli więcej, niż pokazuje większość ekranów.",
+      "Dwa megabajty to 2048 kilobajtów. JPG o takim rozmiarze może zawierać zdjęcie o wymiarach około 3000 na 2000 pikseli z bardzo dobrą ilością szczegółów, zależnie od obrazu, czyli więcej, niż pokazuje większość ekranów.",
       "Narzędzie wybiera najwyższą jakość, która się mieści, i pokazuje dokładny rozmiar wyniku przed pobraniem. Zmniejsza wymiary w pikselach tylko wtedy, gdy limitu nie da się osiągnąć samą jakością."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "Czy 2 MB to to samo co 2048 KB?",
-          "a": "W niektórych systemach megabajt to 1024 kilobajty, w innych 1000. Narzędzie używa mniejszej wartości (2000 KB, czyli 2 000 000 bajtów), więc plik przejdzie w obu przypadkach."
+          "a": "Komputery zwykle liczą 1 MB jako 1024 KB, tak samo opcja dokładnego rozmiaru, więc komputer pokazuje 2 MB. Niektóre strony liczą 1000 KB; jeśli Twoja odrzuci plik, wyłącz tę opcję, a zostanie poniżej 2 000 000 bajtów."
         },
         {
           "q": "Czy obraz zmniejszy się w pikselach?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Zostaw limit 150 KB",
-        "text": "Limit 150 KB jest już wybrany. Narzędzie liczy go jako 150 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 1 KB jako 1000 bajtów, jak i w tych, które liczą 1024."
+        "text": "150 KB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 150 KB (153 600 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",
@@ -2099,7 +2099,7 @@
     "title": "Zmniejsz zdjęcie do 5 MB online - za darmo",
     "description": "Zmniejsz zdjęcie do 5 MB online za darmo: zmniejsz duże zdjęcie do 5 MB lub mniej do e-maila, formularzy i wysyłania, prawie bez straty. Bez rejestracji.",
     "h1": "Zmniejsz zdjęcie do 5 MB",
-    "intro": "Serwisy e-mail, formularze zgłoszeniowe i strony z wysyłaniem plików często przyjmują pliki do 5 MB, a zdjęcia z nowego telefonu lub aparatu mogą być większe. Dodaj obraz i pobierz plik mniejszy niż 5 MB (5 000 000 bajtów), który nadal wygląda ostro.",
+    "intro": "Serwisy e-mail, formularze zgłoszeniowe i strony z wysyłaniem plików często przyjmują pliki do 5 MB, a zdjęcia z nowego telefonu lub aparatu mogą być większe. Dodaj obraz i pobierz plik mniejszy niż 5 MB, który nadal wygląda ostro.",
     "blurb": "Obraz poniżej 5 MB do e-maila i wysyłania.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Zostaw limit 5 MB",
-        "text": "Limit 5 MB jest już wybrany. Narzędzie liczy go jako 5 000 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 5000 KB, jak i w tych, które liczą 5120 KB."
+        "text": "5 MB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 5 MB (5 242 880 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Co oznacza 5 MB dla zdjęcia",
     "details": [
-      "Pięć megabajtów to 5000 kilobajtów. JPG o takim rozmiarze może zawierać zdjęcie o wymiarach 4000 na 3000 pikseli z bardzo dobrą ilością szczegółów, zależnie od obrazu, czyli więcej, niż pokazuje prawie każdy ekran.",
+      "Pięć megabajtów to 5120 kilobajtów. JPG o takim rozmiarze może zawierać zdjęcie o wymiarach 4000 na 3000 pikseli z bardzo dobrą ilością szczegółów, zależnie od obrazu, czyli więcej, niż pokazuje prawie każdy ekran.",
       "Narzędzie wybiera najwyższą jakość, która się mieści, i pokazuje dokładny rozmiar wyniku przed pobraniem. Zmniejsza wymiary w pikselach tylko wtedy, gdy limitu nie da się osiągnąć samą jakością."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "Czy 5 MB to to samo co 5120 KB?",
-          "a": "W niektórych systemach megabajt to 1024 kilobajty, w innych 1000. Narzędzie używa mniejszej wartości (5000 KB, czyli 5 000 000 bajtów), więc plik przejdzie w obu przypadkach."
+          "a": "Komputery zwykle liczą 1 MB jako 1024 KB, tak samo opcja dokładnego rozmiaru, więc komputer pokazuje 5 MB. Niektóre strony liczą 1000 KB; jeśli Twoja odrzuci plik, wyłącz tę opcję, a zostanie poniżej 5 000 000 bajtów."
         },
         {
           "q": "Czy obraz zmniejszy się w pikselach?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Zostaw limit 15 KB",
-        "text": "Limit 15 KB jest już wybrany. Narzędzie liczy go jako 15 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 1 KB jako 1000 bajtów, jak i w tych, które liczą 1024."
+        "text": "15 KB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 15 KB (15 360 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Zostaw limit 25 KB",
-        "text": "Limit 25 KB jest już wybrany. Narzędzie liczy go jako 25 000 bajtów, więc plik przejdzie zarówno w systemach, które liczą 1 KB jako 1000 bajtów, jak i w tych, które liczą 1024."
+        "text": "25 KB jest już wybrane. Otrzymasz plik o rozmiarze dokładnie 25 KB (25 600 bajtów) – taki, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz „Ustaw dokładnie taki rozmiar pliku”."
       },
       {
         "title": "Zmień rozmiar i pobierz",

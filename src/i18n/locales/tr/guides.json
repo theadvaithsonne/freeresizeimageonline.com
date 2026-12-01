@@ -195,7 +195,7 @@
         {
           "title": "KB, MB ve 1.000 ile 1.024 meselesi",
           "paragraphs": [
-            "1 MB, 1.000 KB'tır; yani 50 KB yalnızca 0,05 MB eder. Bazı sistemler 1 KB'ı 1.000 bayt, bazıları 1.024 bayt sayar. Güvenli tarafta kalmak için bu araç sonucu küçük olan sayının altında tutar; böylece 50 KB sınırı için hazırlanan dosya 50.000 bayttan küçüktür ve her iki durumda da kabul edilir."
+            "Bir MB yaklaşık 1.000 KB'dır; yani 50 KB yalnızca yaklaşık 0,05 MB eder. Bazı sistemler 1 KB'ı 1.000 bayt, bazıları 1.024 bayt sayar. Araç dosyayı tam istediğiniz boyutta yapar ve bilgisayarınız gibi 1.024 bayt sayar. 1.000 sayan bir form reddederse “Dosyayı tam bu boyutta yap” seçeneğini kapatın; dosya küçük sayının altında kalır."
           ]
         },
         {

@@ -1,0 +1,120 @@
+{
+  "kb10": {
+    "src": "/examples/resize-to-10kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 77532,
+    "sizeAfter": "10 KB",
+    "dims": "654 × 436 px"
+  },
+  "kb15": {
+    "src": "/examples/resize-to-15kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 86818,
+    "sizeAfter": "15 KB",
+    "dims": "801 × 534 px"
+  },
+  "kb20": {
+    "src": "/examples/resize-to-20kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 95542,
+    "sizeAfter": "20 KB",
+    "dims": "925 × 617 px"
+  },
+  "kb25": {
+    "src": "/examples/resize-to-25kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 101282,
+    "sizeAfter": "25 KB",
+    "dims": "1,034 × 689 px"
+  },
+  "kb30": {
+    "src": "/examples/resize-to-30kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 105260,
+    "sizeAfter": "30 KB",
+    "dims": "1,133 × 755 px"
+  },
+  "kb50": {
+    "src": "/examples/resize-to-50kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 118484,
+    "sizeAfter": "50 KB",
+    "dims": "1,462 × 975 px"
+  },
+  "kb100": {
+    "src": "/examples/resize-to-100kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 127100,
+    "sizeAfter": "100 KB",
+    "dims": "2,068 × 1,379 px"
+  },
+  "kb150": {
+    "src": "/examples/resize-to-150kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 127040,
+    "sizeAfter": "150 KB",
+    "dims": "2,400 × 1,600 px"
+  },
+  "kb200": {
+    "src": "/examples/resize-to-200kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 129920,
+    "sizeAfter": "200 KB",
+    "dims": "2,400 × 1,600 px"
+  },
+  "kb300": {
+    "src": "/examples/resize-to-300kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 131834,
+    "sizeAfter": "300 KB",
+    "dims": "2,400 × 1,600 px"
+  },
+  "kb500": {
+    "src": "/examples/resize-to-500kb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 133114,
+    "sizeAfter": "500 KB",
+    "dims": "2,400 × 1,600 px"
+  },
+  "mb1": {
+    "src": "/examples/resize-to-1mb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 133200,
+    "sizeAfter": "1 MB",
+    "dims": "2,400 × 1,600 px"
+  },
+  "mb2": {
+    "src": "/examples/resize-to-2mb-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 133242,
+    "sizeAfter": "2 MB",
+    "dims": "2,400 × 1,600 px"
+  },
+  "pixels": {
+    "src": "/examples/resize-to-600x600-pixels-result.webp",
+    "width": 418,
+    "height": 628,
+    "bytes": 120842,
+    "dims": "600 × 600 px"
+  },
+  "compare": {
+    "src": "/examples/before-and-after-50kb.webp",
+    "width": 1023,
+    "height": 813,
+    "bytes": 254276,
+    "facts": "1,462 × 975 px · 50 KB"
+  }
+}

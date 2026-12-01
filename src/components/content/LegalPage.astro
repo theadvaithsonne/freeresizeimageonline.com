@@ -2,6 +2,8 @@
 /** Legal / info pages: About, Contact, Privacy, Terms. Text comes from the "legal.*" locale entries. */
 import Layout from '../../layouts/Layout.astro';
 import { COUNTERS, SITE } from '../../config/site';
+import Extras from './Extras.astro';
+import { extraSections } from '../../content/extras';
 import { fill, list, localizedPath, t, type MessageKey } from '../../i18n';
 import { formatDate } from '../../i18n/format';
 
@@ -93,6 +95,8 @@ const numbered = showDate;
         </section>
       )
     }
+
+    <Extras lang={lang} sections={extraSections(lang, pageKey)} />
 
     <p class="legal__back"><a href={localizedPath(lang, '/')}>{t(lang, 'nav.home')}</a></p>
   </article>

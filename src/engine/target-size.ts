@@ -74,6 +74,7 @@ export async function fitToTargetSize<T>(opts: TargetSizeOptions<T>): Promise<Ta
   if (!qualityAdjustable) {
     const first = track(await run(maxQuality, 1));
     if (first.size <= targetBytes) return { ...first, reachedTarget: true };
+    if (minScale >= 1) return { ...first, reachedTarget: false }; // the size in pixels is fixed: nothing to try
     let hi = 1;
     let lo = minScale;
     let best: ReturnType<typeof track> | undefined;

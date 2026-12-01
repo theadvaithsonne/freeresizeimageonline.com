@@ -161,7 +161,7 @@
     "tips": [
       "Verwenden Sie JPG. Es komprimiert Fotos bei gleichen Abmessungen viel besser als PNG.",
       "Wirkt das Ergebnis unscharf, erhöhen Sie das Limit etwas oder schneiden Sie leere Ränder vor dem Verkleinern ab.",
-      "Manche Portale zählen 1 KB als 1.000 Byte, andere als 1.024. Dieses Tool bleibt unter dem kleineren Wert, sodass Ihre Datei in beiden Fällen angenommen wird.",
+      "Manche Portale rechnen 1 KB als 1.000 Byte, andere als 1.024. Die Option für die genaue Größe rechnet wie Ihr Computer mit 1.024; schalten Sie sie aus, um unter der kleineren Zahl zu bleiben.",
       "Prüfen Sie auch die geforderten Abmessungen. Manche Portale verlangen sowohl eine Größe in Pixeln als auch ein Limit in KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Bild auf 20 KB verkleinern - Foto kostenlos online",
     "description": "Bild auf 20 KB online kostenlos verkleinern: Foto oder Unterschrift im Browser auf 20 KB oder weniger bringen. Ohne Anmeldung, Ihr Bild verlässt nie Ihr Gerät.",
     "h1": "Bild auf 20 KB verkleinern",
-    "intro": "Ein Limit von 20 KB ist bei kleinen Passfotos und Unterschriften in Formularen für Prüfungen, Bewerbungen und Behörden üblich. Fügen Sie Ihr Bild hinzu: Das Tool senkt die Qualität Schritt für Schritt und verkleinert das Bild nur dann, wenn es nötig ist, bis die Datei unter 20 KB (20.000 Byte) liegt.",
+    "intro": "Ein Limit von 20 KB ist bei kleinen Passfotos und Unterschriften in Formularen für Prüfungen, Bewerbungen und Behörden üblich. Fügen Sie Ihr Bild hinzu: Das Tool senkt die Qualität Schritt für Schritt und verkleinert das Bild nur dann, wenn es nötig ist, bis die Datei unter 20 KB liegt.",
     "blurb": "Foto oder Unterschrift unter 20 KB bringen.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "Sind 20 KB dasselbe wie 20.000 Byte?",
-          "a": "Hier schon. Manche Systeme zählen 1 KB als 1.024 Byte, daher liegt eine Datei unter 20.000 Byte in beiden Fällen unter dem Limit."
+          "a": "Ihr Computer rechnet 1 KB als 1.024 Byte, daher erzeugt das Tool eine 20-KB-Datei mit 20.480 Byte. Manche Websites rechnen mit 20.000 Byte; wird die Datei abgelehnt, schalten Sie die genaue Größe aus, dann bleibt sie unter 20.000 Byte."
         },
         {
           "q": "Kann ich das für eine Unterschrift verwenden?",
@@ -489,7 +489,7 @@
     "title": "Bild auf 50 KB verkleinern - Foto kostenlos online",
     "description": "Bild auf 50 KB online kostenlos verkleinern: Foto auf 50 KB oder weniger bringen, für Prüfungsformulare, Jobportale und Ausweis-Uploads. Ohne Anmeldung, privat.",
     "h1": "Bild auf 50 KB verkleinern",
-    "intro": "50 KB gehört zu den am häufigsten verlangten Limits für Passfotos in Online-Anträgen. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Foto hinzu und laden Sie ein JPG unter 50 KB (50.000 Byte) herunter, das trotzdem scharf aussieht.",
+    "intro": "50 KB gehört zu den am häufigsten verlangten Limits für Passfotos in Online-Anträgen. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Foto hinzu und laden Sie ein JPG unter 50 KB herunter, das trotzdem scharf aussieht.",
     "blurb": "Foto für Formulare und Portale unter 50 KB bringen.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Bild auf 100 KB verkleinern - Foto kostenlos online",
     "description": "Bild auf 100 KB online kostenlos verkleinern oder komprimieren: auf 100 KB oder weniger, für Bewerbungen, KYC und Dokument-Uploads. Ohne Anmeldung, privat.",
     "h1": "Bild auf 100 KB verkleinern",
-    "intro": "100 KB ist ein gängiges Limit für Bewerbungsfotos, gescannte Ausweise und Profilbilder. Fügen Sie Ihr Bild hinzu und erhalten Sie ein JPG unter 100 KB (100.000 Byte) in der höchsten Qualität, die passt.",
+    "intro": "100 KB ist ein gängiges Limit für Bewerbungsfotos, gescannte Ausweise und Profilbilder. Fügen Sie Ihr Bild hinzu und erhalten Sie ein JPG unter 100 KB in der höchsten Qualität, die passt.",
     "blurb": "Bild für Bewerbungen und KYC unter 100 KB bringen.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Bild auf 200 KB verkleinern - Foto kostenlos online",
     "description": "Bild auf 200 KB online kostenlos verkleinern: auf 200 KB oder weniger komprimieren, für Visum, KYC und Behörden-Uploads. Ohne Anmeldung, läuft in Ihrem Browser.",
     "h1": "Bild auf 200 KB verkleinern",
-    "intro": "200 KB ist eine typische Obergrenze für Visumfotos, KYC-Dokumente und Uploads bei Behörden. Fügen Sie Ihr Bild hinzu und laden Sie ein JPG unter 200 KB (200.000 Byte) herunter, das so viele Details wie möglich behält.",
+    "intro": "200 KB ist eine typische Obergrenze für Visumfotos, KYC-Dokumente und Uploads bei Behörden. Fügen Sie Ihr Bild hinzu und laden Sie ein JPG unter 200 KB herunter, das so viele Details wie möglich behält.",
     "blurb": "Bild für Visum und Behörden unter 200 KB bringen.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Bild auf 10 KB verkleinern - Foto kostenlos online",
     "description": "Bild auf 10 KB online kostenlos verkleinern: Foto oder Unterschrift im Browser auf 10 KB oder weniger bringen. Ohne Anmeldung, ohne Upload, Bild bleibt privat.",
     "h1": "Bild auf 10 KB verkleinern",
-    "intro": "10 KB ist ein sehr kleines Limit, das bei Unterschriften, Vorschaubildern und kleinen Fotofeldern in Antragsformularen üblich ist. Diese Seite stellt das Limit von 10 KB für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie ein JPG unter 10 KB (10.000 Byte) herunter.",
+    "intro": "10 KB ist ein sehr kleines Limit, das bei Unterschriften, Vorschaubildern und kleinen Fotofeldern in Antragsformularen üblich ist. Diese Seite stellt das Limit von 10 KB für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie ein JPG unter 10 KB herunter.",
     "blurb": "Unterschrift oder kleines Foto unter 10 KB bringen.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Bild auf 30 KB verkleinern - Foto kostenlos online",
     "description": "Bild auf 30 KB online kostenlos verkleinern: Foto oder Unterschrift auf 30 KB oder weniger bringen, für Formulare und Prüfungsportale. Ohne Anmeldung.",
     "h1": "Bild auf 30 KB verkleinern",
-    "intro": "Ein Limit von 30 KB ist bei Formularen für Prüfungen, Bewerbungen und Behörden üblich, wo Foto und Unterschrift in getrennten Feldern hochgeladen werden. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie ein JPG unter 30 KB (30.000 Byte) herunter.",
+    "intro": "Ein Limit von 30 KB ist bei Formularen für Prüfungen, Bewerbungen und Behörden üblich, wo Foto und Unterschrift in getrennten Feldern hochgeladen werden. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie ein JPG unter 30 KB herunter.",
     "blurb": "Foto für Antragsformulare unter 30 KB bringen.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Bild auf 500 KB verkleinern - kostenlos online",
     "description": "Bild auf 500 KB online kostenlos verkleinern: Foto für E-Mail, Bewerbungen und Uploads auf 500 KB oder weniger komprimieren, scharf. Ohne Anmeldung, privat.",
     "h1": "Bild auf 500 KB verkleinern",
-    "intro": "500 KB ist ein gängiges Limit für E-Mail-Anhänge, Bewerbungen und Upload-Formulare, die trotzdem ein gutes Bild wollen. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie eine scharfe Datei unter 500 KB (500.000 Byte) herunter.",
+    "intro": "500 KB ist ein gängiges Limit für E-Mail-Anhänge, Bewerbungen und Upload-Formulare, die trotzdem ein gutes Bild wollen. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie eine scharfe Datei unter 500 KB herunter.",
     "blurb": "Bild unter 500 KB bringen und scharf halten.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Bild auf 1 MB verkleinern - kostenlos online",
     "description": "Bild auf 1 MB online kostenlos verkleinern: Foto für E-Mail, Formulare und Uploads auf 1 MB oder weniger bringen, ohne sichtbaren Verlust. Ohne Anmeldung.",
     "h1": "Bild auf 1 MB verkleinern",
-    "intro": "Ein Limit von 1 MB ist bei E-Mail-Diensten, Antragsformularen und Websites mit Foto-Upload üblich. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie eine Datei unter 1 MB (1.000.000 Byte) herunter, die weiterhin scharf aussieht.",
+    "intro": "Ein Limit von 1 MB ist bei E-Mail-Diensten, Antragsformularen und Websites mit Foto-Upload üblich. Diese Seite stellt das Limit für Sie ein: Fügen Sie Ihr Bild hinzu und laden Sie eine Datei unter 1 MB herunter, die weiterhin scharf aussieht.",
     "blurb": "Bild für E-Mail und Uploads unter 1 MB bringen.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "1-MB-Limit beibehalten",
-        "text": "1 MB ist bereits voreingestellt. Das Tool rechnet 1 MB als 1.000.000 Byte, sodass die Datei auf Systemen durchgeht, die 1.000 KB zählen, und auf solchen, die 1.024 KB zählen."
+        "text": "1 MB ist bereits voreingestellt. Sie erhalten eine Datei von genau 1 MB (1.048.576 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Was 1 MB für ein Foto bedeutet",
     "details": [
-      "Ein Megabyte sind 1.000 Kilobyte. Ein JPG mit 1 MB fasst ein Foto mit etwa 2000 x 1500 Pixeln und guten Details, mehr als die meisten Bildschirme anzeigen. Deshalb ist 1 MB ein beliebtes Limit: klein genug zum Versenden, groß genug für ein gutes Bild.",
+      "Ein Megabyte sind 1.024 Kilobyte. Ein JPG mit 1 MB fasst ein Foto mit etwa 2000 x 1500 Pixeln und guten Details, mehr als die meisten Bildschirme anzeigen. Deshalb ist 1 MB ein beliebtes Limit: klein genug zum Versenden, groß genug für ein gutes Bild.",
       "Das Tool sucht die höchste Qualität, die passt, und zeigt Ihnen vor dem Herunterladen die genaue Größe des Ergebnisses. Verlangt ein Formular eine kleinere Datei, wählen Sie ein niedrigeres Limit und starten Sie erneut."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "Sind 1 MB dasselbe wie 1.024 KB?",
-          "a": "Auf manchen Systemen zählt ein Megabyte 1.024 Kilobyte, auf anderen 1.000. Das Tool verwendet den kleineren Wert (1.000 KB oder 1.000.000 Byte), sodass die Datei in beiden Fällen durchgeht."
+          "a": "Computer rechnen 1 MB meist als 1.024 KB, die Option für die genaue Größe auch, daher zeigt Ihr Computer 1 MB an. Manche Websites rechnen mit 1.000 KB; wird die Datei abgelehnt, schalten Sie die Option aus, dann bleibt sie unter 1.000.000 Byte."
         },
         {
           "q": "Wird das Bild auch in Pixeln kleiner?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "300-KB-Limit beibehalten",
-        "text": "300 KB ist bereits voreingestellt. Das Tool rechnet 300 KB als 300.000 Byte, sodass die Datei auf Systemen durchgeht, die 1 KB als 1.000 Byte zählen, und auf solchen, die 1.024 zählen."
+        "text": "300 KB ist bereits voreingestellt. Sie erhalten eine Datei von genau 300 KB (307.200 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",
@@ -1344,7 +1344,7 @@
     "title": "Bild auf 2 MB verkleinern - kostenlos online",
     "description": "Bild auf 2 MB online kostenlos verkleinern: Foto für E-Mail, Formulare und Uploads auf 2 MB oder weniger bringen, ohne sichtbaren Verlust. Ohne Anmeldung.",
     "h1": "Bild auf 2 MB verkleinern",
-    "intro": "E-Mail-Dienste, Antragsformulare und Upload-Seiten akzeptieren oft Bilder bis 2 MB, Smartphone-Fotos sind meist größer. Fügen Sie Ihr Bild hinzu und laden Sie eine Datei unter 2 MB (2.000.000 Byte) herunter, die weiterhin scharf aussieht.",
+    "intro": "E-Mail-Dienste, Antragsformulare und Upload-Seiten akzeptieren oft Bilder bis 2 MB, Smartphone-Fotos sind meist größer. Fügen Sie Ihr Bild hinzu und laden Sie eine Datei unter 2 MB herunter, die weiterhin scharf aussieht.",
     "blurb": "Bild für E-Mail und Uploads unter 2 MB bringen.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "2-MB-Limit beibehalten",
-        "text": "2 MB ist bereits voreingestellt. Das Tool rechnet 2 MB als 2.000.000 Byte, sodass die Datei auf Systemen durchgeht, die 2.000 KB zählen, und auf solchen, die 2.048 KB zählen."
+        "text": "2 MB ist bereits voreingestellt. Sie erhalten eine Datei von genau 2 MB (2.097.152 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Was 2 MB für ein Foto bedeutet",
     "details": [
-      "Zwei Megabyte sind 2.000 Kilobyte. Ein JPG dieser Größe fasst je nach Bild ein Foto mit etwa 3000 × 2000 Pixeln und sehr guten Details, mehr als die meisten Bildschirme anzeigen.",
+      "Zwei Megabyte sind 2.048 Kilobyte. Ein JPG dieser Größe fasst je nach Bild ein Foto mit etwa 3000 × 2000 Pixeln und sehr guten Details, mehr als die meisten Bildschirme anzeigen.",
       "Das Tool sucht die höchste Qualität, die passt, und zeigt Ihnen vor dem Herunterladen die genaue Größe des Ergebnisses. Die Pixelgröße verringert es nur, wenn sich das Limit allein mit der Qualität nicht erreichen lässt."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "Sind 2 MB dasselbe wie 2.048 KB?",
-          "a": "Auf manchen Systemen zählt ein Megabyte 1.024 Kilobyte, auf anderen 1.000. Das Tool verwendet den kleineren Wert (2.000 KB oder 2.000.000 Byte), sodass die Datei in beiden Fällen durchgeht."
+          "a": "Computer rechnen 1 MB meist als 1.024 KB, die Option für die genaue Größe auch, daher zeigt Ihr Computer 2 MB an. Manche Websites rechnen mit 1.000 KB; wird die Datei abgelehnt, schalten Sie die Option aus, dann bleibt sie unter 2.000.000 Byte."
         },
         {
           "q": "Wird das Bild auch in Pixeln kleiner?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "150-KB-Limit beibehalten",
-        "text": "150 KB ist bereits voreingestellt. Das Tool rechnet 150 KB als 150.000 Byte, sodass die Datei auf Systemen durchgeht, die 1 KB als 1.000 Byte zählen, und auf solchen, die 1.024 zählen."
+        "text": "150 KB ist bereits voreingestellt. Sie erhalten eine Datei von genau 150 KB (153.600 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",
@@ -2099,7 +2099,7 @@
     "title": "Bild auf 5 MB verkleinern - kostenlos online",
     "description": "Bild auf 5 MB online kostenlos verkleinern: Foto für E-Mail, Formulare und Uploads auf 5 MB oder weniger bringen, ohne sichtbaren Verlust. Ohne Anmeldung.",
     "h1": "Bild auf 5 MB verkleinern",
-    "intro": "E-Mail-Dienste, Antragsformulare und Upload-Seiten akzeptieren oft Dateien bis 5 MB, Fotos von einem aktuellen Smartphone oder einer Kamera können größer sein. Fügen Sie Ihr Bild hinzu und laden Sie eine Datei unter 5 MB (5.000.000 Byte) herunter, die weiterhin scharf aussieht.",
+    "intro": "E-Mail-Dienste, Antragsformulare und Upload-Seiten akzeptieren oft Dateien bis 5 MB, Fotos von einem aktuellen Smartphone oder einer Kamera können größer sein. Fügen Sie Ihr Bild hinzu und laden Sie eine Datei unter 5 MB herunter, die weiterhin scharf aussieht.",
     "blurb": "Bild für E-Mail und Uploads unter 5 MB bringen.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "5-MB-Limit beibehalten",
-        "text": "5 MB ist bereits voreingestellt. Das Tool rechnet 5 MB als 5.000.000 Byte, sodass die Datei auf Systemen durchgeht, die 5.000 KB zählen, und auf solchen, die 5.120 KB zählen."
+        "text": "5 MB ist bereits voreingestellt. Sie erhalten eine Datei von genau 5 MB (5.242.880 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Was 5 MB für ein Foto bedeutet",
     "details": [
-      "Fünf Megabyte sind 5.000 Kilobyte. Ein JPG dieser Größe fasst je nach Bild ein Foto mit etwa 4000 × 3000 Pixeln und sehr guten Details, mehr als fast jeder Bildschirm anzeigt.",
+      "Fünf Megabyte sind 5.120 Kilobyte. Ein JPG dieser Größe fasst je nach Bild ein Foto mit etwa 4000 × 3000 Pixeln und sehr guten Details, mehr als fast jeder Bildschirm anzeigt.",
       "Das Tool sucht die höchste Qualität, die passt, und zeigt Ihnen vor dem Herunterladen die genaue Größe des Ergebnisses. Die Pixelgröße verringert es nur, wenn sich das Limit allein mit der Qualität nicht erreichen lässt."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "Sind 5 MB dasselbe wie 5.120 KB?",
-          "a": "Auf manchen Systemen zählt ein Megabyte 1.024 Kilobyte, auf anderen 1.000. Das Tool verwendet den kleineren Wert (5.000 KB oder 5.000.000 Byte), sodass die Datei in beiden Fällen durchgeht."
+          "a": "Computer rechnen 1 MB meist als 1.024 KB, die Option für die genaue Größe auch, daher zeigt Ihr Computer 5 MB an. Manche Websites rechnen mit 1.000 KB; wird die Datei abgelehnt, schalten Sie die Option aus, dann bleibt sie unter 5.000.000 Byte."
         },
         {
           "q": "Wird das Bild auch in Pixeln kleiner?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "15-KB-Limit beibehalten",
-        "text": "15 KB ist bereits voreingestellt. Das Tool rechnet 15 KB als 15.000 Byte, sodass die Datei auf Systemen durchgeht, die 1 KB als 1.000 Byte zählen, und auf solchen, die 1.024 zählen."
+        "text": "15 KB ist bereits voreingestellt. Sie erhalten eine Datei von genau 15 KB (15.360 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "25-KB-Limit beibehalten",
-        "text": "25 KB ist bereits voreingestellt. Das Tool rechnet 25 KB als 25.000 Byte, sodass die Datei auf Systemen durchgeht, die 1 KB als 1.000 Byte zählen, und auf solchen, die 1.024 zählen."
+        "text": "25 KB ist bereits voreingestellt. Sie erhalten eine Datei von genau 25 KB (25.600 Byte) – die Größe, die Ihr Computer anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie „Datei genau auf diese Größe bringen“ aus."
       },
       {
         "title": "Verkleinern und herunterladen",

@@ -195,7 +195,7 @@
         {
           "title": "KB, MB và chuyện 1.000 hay 1.024",
           "paragraphs": [
-            "Một MB là 1.000 KB, nên 50 KB chỉ bằng 0,05 MB. Một số hệ thống tính 1 KB là 1.000 byte, một số khác tính là 1.024 byte. Để an toàn, công cụ này giữ kết quả dưới con số nhỏ hơn, nên một tệp được tạo cho giới hạn 50 KB sẽ nhỏ hơn 50.000 byte và đạt yêu cầu ở cả hai cách tính."
+            "Một MB khoảng 1.000 KB, nên 50 KB chỉ khoảng 0,05 MB. Một số hệ thống tính 1 KB là 1.000 byte, số khác là 1.024. Công cụ tạo tệp đúng dung lượng bạn yêu cầu, tính 1.024 byte như máy tính. Nếu biểu mẫu tính 1.000 từ chối, hãy tắt “Tạo tệp đúng bằng dung lượng này”, tệp sẽ thấp hơn con số nhỏ hơn."
           ]
         },
         {

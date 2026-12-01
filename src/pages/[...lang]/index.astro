@@ -2,10 +2,12 @@
 import Layout from '../../layouts/Layout.astro';
 import ResizerTool from '../../components/tool/ResizerTool.astro';
 import Sections from '../../components/content/Sections.astro';
+import Extras from '../../components/content/Extras.astro';
+import { extraSections } from '../../content/extras';
 import { getLanguage, languageStaticPaths, list, localizedPath, t } from '../../i18n';
 import { safeJson } from '../../i18n/safe-json';
 import { SITE } from '../../config/site';
-import { TOOL_ROUTES } from '../../data/routes';
+import { NAV_GROUPS, TOOL_ROUTES } from '../../data/routes';
 import type { MessageKey } from '../../i18n';
 
 export function getStaticPaths() {
@@ -19,6 +21,7 @@ const features = list<{ title: string; text: string }>(lang, 'home.why.items');
 // "Popular tasks": a card for every other tool page (name + one line), so visitors and search engines find them at once.
 const cards = TOOL_ROUTES.filter((r) => r.key !== 'home').map((r) => ({
   key: r.key,
+  group: r.group,
   href: localizedPath(lang, r.path),
   title: t(lang, `nav.${r.key}` as MessageKey),
   text: t(lang, `${r.key}.blurb` as MessageKey),
@@ -26,7 +29,11 @@ const cards = TOOL_ROUTES.filter((r) => r.key !== 'home').map((r) => ({
 // The page opens with the tasks most people come for; the others are one tap away (and every link stays in the page).
 const MAIN = ['compress', 'kb', 'pixels', 'imageToPdf', 'passport', 'cm', 'social', 'convert'];
 const popular = MAIN.map((key) => cards.find((c) => c.key === key)!);
-const others = cards.filter((c) => !MAIN.includes(c.key));
+// the rest sorted the same way as the menu: tools, file sizes, converters
+const others = NAV_GROUPS.map((group) => ({
+  title: t(lang, `navGroups.${group}` as MessageKey),
+  cards: cards.filter((c) => c.group === group && !MAIN.includes(c.key)),
+})).filter((g) => g.cards.length > 0);
 const localName = t(lang, 'brand.name');
 const siteLd = {
   '@context': 'https://schema.org',
@@ -85,18 +92,23 @@ const appLd = {
     </ul>
     <details class="popular__more">
       <summary>{t(lang, 'home.popular.all')}</summary>
-      <ul class="popular__grid">
-        {
-          others.map((p) => (
-            <li>
-              <a class="popular__card" href={p.href}>
-                <span class="popular__name">{p.title}</span>
-                <span class="popular__text">{p.text}</span>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
+      {
+        others.map((group) => (
+          <>
+            <h3 class="popular__group">{group.title}</h3>
+            <ul class="popular__grid">
+              {group.cards.map((p) => (
+                <li>
+                  <a class="popular__card" href={p.href}>
+                    <span class="popular__name">{p.title}</span>
+                    <span class="popular__text">{p.text}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
+        ))
+      }
     </details>
   </section>
 
@@ -120,6 +132,7 @@ const appLd = {
         }
       </div>
     </section>
+    <Extras lang={lang} sections={extraSections(lang, 'home')} />
   </Sections>
 </Layout>
 
@@ -150,6 +163,10 @@ const appLd = {
     display: grid;
     gap: var(--space-3);
     grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  }
+  .popular__group {
+    margin: var(--space-6) 0 0;
+    font-size: var(--step-1);
   }
   .popular__more summary {
     display: flex;

@@ -183,7 +183,7 @@
         {
           "title": "KB, MB et la question 1 000 contre 1 024",
           "paragraphs": [
-            "Un MB vaut 1 000 KB : 50 KB ne font donc que 0,05 MB. Certains systèmes comptent 1 KB pour 1 000 octets et d'autres pour 1 024 octets. Par prudence, cet outil garde le résultat sous le plus petit chiffre : un fichier créé pour une limite de 50 KB fait moins de 50 000 octets et passe dans les deux cas."
+            "Un Mo vaut environ 1 000 Ko : 50 Ko ne font donc qu’environ 0,05 Mo. Certains systèmes comptent 1 Ko comme 1 000 octets, d’autres comme 1 024. L’outil crée un fichier exactement du poids demandé, en comptant 1 024 octets comme votre ordinateur. Si un formulaire qui compte 1 000 le refuse, désactivez « Donner au fichier exactement ce poids » et le fichier reste sous le plus petit chiffre."
           ]
         },
         {

@@ -183,7 +183,7 @@
         {
           "title": "KB, MB und die Frage 1.000 oder 1.024",
           "paragraphs": [
-            "Ein MB sind 1.000 KB, 50 KB sind also nur 0,05 MB. Manche Systeme zählen 1 KB als 1.000 Byte, andere als 1.024 Byte. Zur Sicherheit bleibt dieses Tool unter dem kleineren Wert: Eine Datei für ein Limit von 50 KB ist kleiner als 50.000 Byte und wird in beiden Fällen akzeptiert."
+            "Ein MB sind etwa 1.000 KB, 50 KB also nur rund 0,05 MB. Manche Systeme rechnen 1 KB als 1.000 Byte, andere als 1.024. Das Tool erzeugt die Datei genau in der gewünschten Größe und rechnet wie Ihr Computer mit 1.024 Byte. Lehnt ein Formular, das mit 1.000 rechnet, sie ab, schalten Sie „Datei genau auf diese Größe bringen“ aus; dann bleibt sie unter der kleineren Zahl."
           ]
         },
         {

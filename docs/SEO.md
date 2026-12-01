@@ -125,3 +125,14 @@ hiding or merging the weakest near-duplicate pages if they turn out not to be in
 Changed titles and/or descriptions on six pages that were on page 1 with few or no clicks (de, th, ru resize-signature; bn reduce-image-size guide;
 fr and nl photo-size-for-online-forms guides), putting "free, unlimited, no sign-up" first. Old and new wording: docs/title-changes-review.md.
 Compare their clicks and position after a few weeks; restore the old wording for any page whose position gets clearly worse.
+
+## 2026-12-02: exact sizes and the audit
+
+Done: exact file sizes (N KB = N × 1,024 bytes; "exact" off keeps the old at-most, 1,000-based behaviour); pixel sizes the visitor chose
+are never changed; home title/H1/description; "Show all tools" grouped; pixels page and every size page got their own writing and a real
+screenshot (English); official upload rules in the forms guide (English); byline and update date on guides; "How resizing works" on About;
+translation note in translated footers; iPhone HEIC message. Technical audit of all 1,141 pages: canonical, hreflang, lang, titles,
+structured data, links and sitemap clean. Lab speed on a slowed phone: LCP 0.6-1.2 s, no layout shift.
+
+Not done on purpose: new landing pages from the audit (they would duplicate existing pages); a bundled HEIC decoder (codec licence
+question: ask the owner); US visa / UPSC / PAN rules (could not be confirmed or the official documents disagree).

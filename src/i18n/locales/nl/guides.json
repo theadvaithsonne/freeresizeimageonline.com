@@ -222,7 +222,7 @@
         {
           "title": "KB, MB en de vraag 1.000 of 1.024",
           "paragraphs": [
-            "Eén MB is 1.000 KB, dus 50 KB is slechts 0,05 MB. Sommige systemen rekenen 1 KB als 1.000 bytes en andere als 1.024 bytes. Voor de zekerheid houdt deze tool het resultaat onder het kleinere getal, zodat een bestand dat voor een limiet van 50 KB is gemaakt onder 50.000 bytes blijft en in beide gevallen wordt geaccepteerd."
+            "Eén MB is ongeveer 1.000 KB, dus 50 KB is maar zo’n 0,05 MB. Sommige systemen rekenen 1 KB als 1.000 bytes, andere als 1.024. De tool maakt het bestand precies zo groot als je vraagt en rekent met 1.024 bytes, net als je computer. Weigert een formulier dat met 1.000 rekent het bestand, zet dan “Maak het bestand precies zo groot” uit; dan blijft het onder het kleinere getal."
           ]
         },
         {

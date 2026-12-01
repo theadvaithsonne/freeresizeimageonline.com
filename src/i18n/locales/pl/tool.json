@@ -45,7 +45,11 @@
       "targetNote": "Wybierzemy najlepszą jakość, która się zmieści.",
       "pngNote": "PNG jest bezstratny. Aby plik był znacznie mniejszy, wybierz JPG lub WebP.",
       "fileDpi": "Rozdzielczość druku zapisana w pliku (DPI)",
-      "fileDpiNote": "Opcjonalnie, dla JPG i PNG. Niektóre formularze i drukarnie wymagają 300."
+      "fileDpiNote": "Opcjonalnie, dla JPG i PNG. Niektóre formularze i drukarnie wymagają 300.",
+      "exact": "Ustaw dokładnie taki rozmiar pliku",
+      "exactNote": "Plik będzie miał dokładnie taki rozmiar, jaki pokazuje komputer. Jeśli formularz nadal uzna go za zbyt duży, wyłącz tę opcję.",
+      "sharp": "Zachowaj ostre piksele (dla pixel artu)",
+      "popular": "Popularne rozmiary"
     },
     "actions": {
       "resize": "Zmień rozmiar",
@@ -83,7 +87,8 @@
       "too-large": "Ten rozmiar jest zbyt duży dla Twojego urządzenia. Spróbuj mniejszego.",
       "encode-failed": "Nie udało się zapisać obrazu. Spróbuj innego formatu.",
       "cancelled": "Anulowano.",
-      "invalid-limit": "Wpisz maksymalny rozmiar pliku albo wyłącz opcję Ogranicz rozmiar pliku."
+      "invalid-limit": "Wpisz maksymalny rozmiar pliku albo wyłącz opcję Ogranicz rozmiar pliku.",
+      "heic": "Ta przeglądarka nie otwiera zdjęć HEIC. Na iPhonie ustaw formaty aparatu na Największa zgodność albo udostępnij zdjęcie jako JPG."
     },
     "presets": {
       "groups": {

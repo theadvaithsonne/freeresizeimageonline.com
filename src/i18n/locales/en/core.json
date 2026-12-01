@@ -24,9 +24,9 @@
     "private": "Private: stays on your device"
   },
   "home": {
-    "title": "Resize Image Online Free - Photo Resizer, No Signup",
-    "description": "Free image resizer: resize photos online, reduce image size to KB, compress in bulk and convert JPG, PNG and WebP. No signup, and nothing leaves your device.",
-    "h1": "Resize images online, free"
+    "title": "Free Image Resizer Online – Resize & Compress Photos",
+    "description": "Free, unlimited image resizer, no signup: compress photos to an exact KB size, resize in pixels, convert JPG, PNG and WebP. Images never leave your device.",
+    "h1": "Free Image Resizer Online – Resize, Compress & Convert Images"
   },
   "counters": {
     "label": "Live statistics",
@@ -39,7 +39,9 @@
     "contact": "Contact",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
-    "cookies": "Privacy and cookie settings"
+    "cookies": "Privacy and cookie settings",
+    "aiNote": "This page was translated with AI.",
+    "aiReport": "Found a mistake? Tell us."
   },
   "brand": {
     "name": "FreeResizeImageOnline",

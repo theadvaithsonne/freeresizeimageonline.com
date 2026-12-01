@@ -6,8 +6,8 @@
 import { formatBytes, formatNumber } from '../../i18n/format';
 
 export interface Compare {
-  /** Shows the two pictures; rejects when the browser cannot read one of them. */
-  open(original: Blob, result: Blob, name: string): Promise<void>;
+  /** Shows the two pictures; rejects when the browser cannot read one of them. `sharp`: do not smooth (pixel art). */
+  open(original: Blob, result: Blob, name: string, sharp?: boolean): Promise<void>;
   close(): void;
 }
 
@@ -26,6 +26,7 @@ export function initCompare(root: HTMLElement, lang: string): Compare {
 
   let pictures: { original: ImageBitmap; result: ImageBitmap } | null = null;
   let token = 0;
+  let keepSharp = false;
 
   const sameShape = () => {
     const { original, result } = pictures!;
@@ -39,7 +40,7 @@ export function initCompare(root: HTMLElement, lang: string): Compare {
     const ctx = canvas.getContext('2d')!;
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingEnabled = !keepSharp;
     ctx.imageSmoothingQuality = 'high';
     ctx.drawImage(picture, 0, 0, canvas.width, canvas.height);
     canvas.style.width = `${cssWidth}px`;
@@ -107,8 +108,9 @@ export function initCompare(root: HTMLElement, lang: string): Compare {
   }
 
   return {
-    async open(originalBlob, resultBlob, name) {
+    async open(originalBlob, resultBlob, name, sharp = false) {
       close();
+      keepSharp = sharp;
       const mine = token;
       nameLabel.textContent = name;
       beforeFacts.textContent = '';

@@ -84,3 +84,24 @@ Checked on the deployed build and the live site:
 - Ad boxes: label "Advertisement" (translated) only; the right column is sticky only within Google's rules for sticky ads (see above); no arrows or "support us" wording anywhere; no ad above the tool; right column 85 px from the nearest tappable element, in-page boxes 125 px or more from the Download buttons (about 108 px from the last link on guide and FAQ pages after this check); at most two ad boxes visible at once; ad code only created inside visible boxes.
 - Technical: 0 broken internal links, every page has one H1, title, description and canonical; ads.txt correct (google.com, pub-5152758693265080, DIRECT); robots.txt allows everything; HTTP and www redirect to https; 404 returns a real 404.
 - Not an AdSense requirement but still missing: the HSTS header (Cloudflare > SSL/TLS > Edge Certificates > HSTS).
+
+## Release check 2026-12-02 (exact file sizes, page writing, SEO audit items)
+
+Rule from the owner: check Google's policies before anything goes live. Checked on the final local build against the live site.
+
+AdSense program policies
+- Ad code, ad units, ads.txt and ad placement: unchanged (no change to AdSlot, Layout or site config).
+- Nothing new close to an ad: the side column keeps the same distance to the content (81-192 px at 1280-1536 px); in-page boxes on
+  phones and tablets stay at least 480 px from the nearest button on size pages and are no closer anywhere; the results box is 157 px
+  from the nearest button. New controls (exact size, popular sizes) sit inside the tool.
+- No wording that asks for ad clicks. No new ad pages.
+
+Google Search spam policies
+- No new URLs (1,140 sitemap addresses before and after): no doorway or mass pages.
+- Size pages made more distinct in English (closest pair 41% shared phrases, was 60%).
+- Extra writing is hand-written per page; official numbers were read in the issuing bodies' own documents and carry the check date.
+- Structured data matches the visible page (FAQ, author and date on guides); no ratings or reviews markup.
+- No hidden or keyword-stuffed text; same HTML for visitors and crawlers; outside links only to official sources.
+- Claims are tested in a real browser: exact file sizes (checked byte for byte with a second decoder), exact pixel sizes, pixel art,
+  nothing uploads the picture (only the "images resized" number is sent).
+- AI translation is stated in the footer of every translated page.

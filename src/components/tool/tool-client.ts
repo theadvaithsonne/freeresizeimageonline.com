@@ -127,6 +127,10 @@ export function initTool(root: HTMLElement): void {
   const targetValue = q<HTMLInputElement>('[data-target-value]');
   const targetUnit = q<HTMLSelectElement>('[data-target-unit]');
   const targetNote = q('[data-target-note]');
+  const exactRow = q('[data-exact-row]');
+  const exactToggle = q<HTMLInputElement>('[data-exact]');
+  const exactNote = q('[data-exact-note]');
+  const sharpToggle = q<HTMLInputElement>('[data-sharp]');
   const runButton = q<HTMLButtonElement>('[data-run]');
   const runError = q('[data-run-error]');
   const chooseButton = q<HTMLButtonElement>('[data-choose]');
@@ -176,6 +180,8 @@ export function initTool(root: HTMLElement): void {
   let aspectSource: ToolItem | null = null; // the image that aspect came from
   let currentEncoder: Encoder | null = null; // lets Cancel stop an encode that is already running
   let runTarget: number | undefined; // the file-size limit used by the last run
+  let runExact = false; // that run made files of exactly that size
+  let runSharp = false; // that run kept sharp pixels (the previews must not smooth them either)
   let lockedSide: 'w' | 'h' = 'w';
   let currentUnit: LengthUnit = 'px';
   let thumbChain: Promise<void> = Promise.resolve();
@@ -202,14 +208,18 @@ export function initTool(root: HTMLElement): void {
   }
 
   /**
-   * The file-size limit in bytes. KB and MB are counted the strict way (1 KB = 1,000 bytes) so a file made for
-   * "50 KB" is under 50,000 bytes and passes on portals that count 1,000 as well as those that count 1,024.
+   * The file size in bytes. "Exactly this size" counts the way the visitor's computer and most upload forms do
+   * (1 KB = 1,024 bytes), so a 20 KB file reads 20 KB. With the box off the file stays under the size counted the strict
+   * way (1 KB = 1,000 bytes), which also passes forms that count that way.
    */
   function targetBytes(): number | undefined {
     if (!targetToggle.checked) return undefined;
     const v = targetValue.valueAsNumber;
     if (!Number.isFinite(v) || v <= 0) return undefined;
-    return Math.round(v * (targetUnit.value === 'MB' ? 1_000_000 : 1_000));
+    const kilo = exactToggle.checked ? 1024 : 1000;
+    const bytes = v * (targetUnit.value === 'MB' ? kilo * kilo : kilo);
+    // an even number: a WebP file cannot have an odd length
+    return exactToggle.checked ? Math.round(bytes / 2) * 2 : Math.round(bytes);
   }
 
   // --- messages next to the Resize button ---------------------------------------------------
@@ -263,6 +273,10 @@ export function initTool(root: HTMLElement): void {
       format: formatSelect.value as FormatChoice,
       quality: qualityInput.valueAsNumber || 85,
       targetBytes: targetBytes(),
+      exactSize: targetToggle.checked && exactToggle.checked,
+      // a size the visitor chose is kept to the pixel; a filled-in one may shrink to meet a file size
+      keepDimensions: m === 'percent' || (m === 'dimensions' && !sizeAuto),
+      sharpPixels: sharpToggle.checked,
     };
     if (m === 'percent') opts.percent = percentInput.valueAsNumber;
     if (m === 'dimensions') {
@@ -334,7 +348,7 @@ export function initTool(root: HTMLElement): void {
       if (!width && !height) return tx('errors.invalid-size');
       parts.push(ltr(`${width || '–'} × ${height || '–'} ${unitSelect.value}`));
     }
-    if (targetToggle.checked && targetValue.value) parts.push(ltr(`≤ ${targetValue.value} ${targetUnit.value}`));
+    if (targetToggle.checked && targetValue.value) parts.push(ltr(`${exactToggle.checked ? '=' : '≤'} ${targetValue.value} ${targetUnit.value}`));
     const format = formatSelect.value as FormatChoice;
     parts.push(format === 'original' ? tx('options.formatOriginal') : FORMAT_LABEL[format]);
     return parts.join(' · ');
@@ -358,7 +372,9 @@ export function initTool(root: HTMLElement): void {
     pngNote.hidden = !(isPng && targetToggle.checked);
     const useTarget = targetToggle.checked;
     targetRow.hidden = !useTarget;
-    targetNote.hidden = !useTarget || isPng;
+    exactRow.hidden = !useTarget;
+    exactNote.hidden = !useTarget || !exactToggle.checked;
+    targetNote.hidden = !useTarget || isPng || exactToggle.checked;
     qualityField.hidden = isPng || useTarget;
     qualityOut.textContent = String(qualityInput.valueAsNumber || 85);
     runButton.disabled = items.length === 0 || running;
@@ -423,6 +439,28 @@ export function initTool(root: HTMLElement): void {
   qualityInput.addEventListener('input', refreshOptionsUI);
   formatSelect.addEventListener('change', refreshOptionsUI);
   targetToggle.addEventListener('change', refreshOptionsUI);
+  exactToggle.addEventListener('change', refreshOptionsUI);
+
+  // a popular size: exactly that many pixels (crop to fill, so nothing is stretched)
+  qa<HTMLButtonElement>('[data-popular]').forEach((chip) =>
+    chip.addEventListener('click', () => {
+      const [width, height] = chip.dataset.popular!.split('x');
+      modeRadios.forEach((r) => (r.checked = r.value === 'dimensions'));
+      unitSelect.value = 'px';
+      currentUnit = 'px';
+      delete widthInput.dataset.exact;
+      delete heightInput.dataset.exact;
+      widthInput.value = width!;
+      heightInput.value = height!;
+      lockInput.checked = false;
+      fitSelect.value = 'crop';
+      sizeAuto = false;
+      presetSelect.value = '';
+      presetHint.hidden = true;
+      clearRunError();
+      refreshOptionsUI();
+    }),
+  );
 
   unitSelect.addEventListener('change', () => {
     const next = unitSelect.value as LengthUnit;
@@ -507,7 +545,7 @@ export function initTool(root: HTMLElement): void {
     if (format === result.format) return { blob: result.blob, name: result.name, format };
 
     const quality = Math.min(1, Math.max(0.1, (qualityInput.valueAsNumber || 90) / 100));
-    const key = `${item.id}:${format}:${runTarget ?? 0}:${quality}:${runDpi ?? 0}`;
+    const key = `${item.id}:${format}:${runTarget ?? 0}:${runExact}:${quality}:${runDpi ?? 0}`;
     const cached = converted.get(key);
     if (cached) return cached;
 
@@ -515,7 +553,7 @@ export function initTool(root: HTMLElement): void {
     try {
       // The file-size limit used for this run still applies when another format is chosen (JPG and WebP:
       // the quality is searched again; PNG cannot be reduced, so say so).
-      const file = await convertResult(result, format, encoder, { quality, targetBytes: runTarget, dpi: runDpi });
+      const file = await convertResult(result, format, encoder, { quality, targetBytes: runTarget, exactSize: runExact, dpi: runDpi });
       if (runTarget && format === 'png') {
         showResultsAlert(tx('results.limitNote'));
         conversionNote = true;
@@ -650,6 +688,7 @@ export function initTool(root: HTMLElement): void {
       }
       const source = item.previewUrl ?? item.thumbUrl;
       if (source && img.src !== source) img.src = source;
+      img.style.imageRendering = runSharp ? 'pixelated' : '';
     } else {
       dims.textContent = '';
       sizes.hidden = true;
@@ -666,7 +705,7 @@ export function initTool(root: HTMLElement): void {
     let message = '';
     if (item.status === 'error') message = tx(`errors.${item.error ?? 'encode-failed'}`);
     else if (done && item.result!.reachedTarget === false) {
-      const target = targetBytes();
+      const target = runTarget;
       message = tx('result.targetMissed', {
         target: target ? formatBytes(lang, target) : '',
         size: formatBytes(lang, item.result!.outputBytes),
@@ -952,7 +991,7 @@ export function initTool(root: HTMLElement): void {
     showResultsAlert(null);
     setView('compare', compareTitle);
     try {
-      await compare.open(item.file, item.result.blob, item.file.name);
+      await compare.open(item.file, item.result.blob, item.file.name, runSharp);
     } catch {
       if (comparing !== item) return;
       closeCompare();
@@ -1057,6 +1096,8 @@ export function initTool(root: HTMLElement): void {
 
     running = true;
     runTarget = options.targetBytes;
+    runExact = !!options.exactSize;
+    runSharp = !!options.sharpPixels;
     runDpi = options.writeDpi;
     abort = new AbortController();
     const encoder: Encoder = createEncoder();

@@ -161,7 +161,7 @@
     "tips": [
       "Gebruik JPG. Het comprimeert foto’s veel beter dan PNG bij dezelfde afmetingen.",
       "Ziet het resultaat er wazig uit? Verhoog de limiet een beetje of snijd lege randen weg voordat je het formaat wijzigt.",
-      "Sommige portalen rekenen 1 KB als 1.000 bytes en andere als 1.024. Deze tool blijft onder het kleinere getal, zodat je bestand in beide gevallen wordt geaccepteerd.",
+      "Sommige portalen rekenen 1 KB als 1.000 bytes, andere als 1.024. De optie voor de exacte grootte rekent met 1.024, net als je computer; zet die uit om onder het kleinere getal te blijven.",
       "Controleer ook de vereiste afmetingen. Sommige portalen willen zowel een formaat in pixels als een limiet in KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Foto verkleinen naar 20 KB - Gratis online tool",
     "description": "Foto verkleinen naar 20 KB gratis: maak een foto of afbeelding 20 KB of kleiner, ook een handtekening. Zonder account, en je bestand blijft op je apparaat.",
     "h1": "Foto verkleinen naar 20 KB",
-    "intro": "Een limiet van 20 KB is gebruikelijk voor kleine pasfoto’s en handtekeningen bij examen-, sollicitatie- en overheidsformulieren. Voeg je afbeelding toe en de tool verlaagt stap voor stap de kwaliteit, en maakt de afbeelding alleen kleiner als het niet anders kan, totdat het bestand onder 20 KB (20.000 bytes) blijft.",
+    "intro": "Een limiet van 20 KB is gebruikelijk voor kleine pasfoto’s en handtekeningen bij examen-, sollicitatie- en overheidsformulieren. Voeg je afbeelding toe en de tool verlaagt stap voor stap de kwaliteit, en maakt de afbeelding alleen kleiner als het niet anders kan, totdat het bestand onder 20 KB blijft.",
     "blurb": "Breng een foto of handtekening onder 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "Is 20 KB hetzelfde als 20.000 bytes?",
-          "a": "Hier wel. Sommige systemen rekenen 1 KB als 1.024 bytes, dus een bestand onder 20.000 bytes blijft in beide gevallen onder de limiet."
+          "a": "Je computer rekent 1 KB als 1.024 bytes, dus de tool maakt een bestand van 20 KB met 20.480 bytes. Sommige websites rekenen met 20.000 bytes; weigert de jouwe het bestand, zet dan de exacte grootte uit en het blijft onder 20.000 bytes."
         },
         {
           "q": "Kan ik dit voor een handtekening gebruiken?",
@@ -489,7 +489,7 @@
     "title": "Foto verkleinen naar 50 KB - Gratis online tool",
     "description": "Foto verkleinen naar 50 KB gratis: comprimeer een foto of afbeelding tot max. 50 KB voor examenformulieren, sollicitaties en ID-uploads. Zonder account, privé.",
     "h1": "Foto verkleinen naar 50 KB",
-    "intro": "50 KB is een van de meest gevraagde limieten voor pasfoto’s op online aanmeldformulieren. Deze pagina stelt de limiet voor je in: voeg je foto toe en download een JPG onder 50 KB (50.000 bytes) die er nog scherp uitziet.",
+    "intro": "50 KB is een van de meest gevraagde limieten voor pasfoto’s op online aanmeldformulieren. Deze pagina stelt de limiet voor je in: voeg je foto toe en download een JPG onder 50 KB die er nog scherp uitziet.",
     "blurb": "Breng een foto onder 50 KB voor formulieren en portalen.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Foto verkleinen naar 100 KB - Gratis comprimeren",
     "description": "Foto verkleinen naar 100 KB gratis: maak een foto of afbeelding 100 KB of kleiner voor sollicitaties, KYC en documentuploads. Zonder account en volledig privé.",
     "h1": "Foto verkleinen naar 100 KB",
-    "intro": "100 KB is een gangbare limiet voor foto’s bij aanvragen, gescande ID’s en profielfoto’s. Voeg je afbeelding toe en krijg een JPG onder 100 KB (100.000 bytes) met de hoogste kwaliteit die past.",
+    "intro": "100 KB is een gangbare limiet voor foto’s bij aanvragen, gescande ID’s en profielfoto’s. Voeg je afbeelding toe en krijg een JPG onder 100 KB met de hoogste kwaliteit die past.",
     "blurb": "Breng een afbeelding onder 100 KB voor aanvragen en KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Foto verkleinen naar 200 KB - Gratis comprimeren",
     "description": "Foto verkleinen naar 200 KB gratis: maak een foto of afbeelding 200 KB of kleiner voor visum-, KYC- en overheidsuploads. Zonder account, werkt in je browser.",
     "h1": "Foto verkleinen naar 200 KB",
-    "intro": "200 KB is een gebruikelijke bovengrens voor visumfoto’s, KYC-documenten en overheidsuploads. Voeg je afbeelding toe en download een JPG onder 200 KB (200.000 bytes) die zoveel mogelijk details behoudt.",
+    "intro": "200 KB is een gebruikelijke bovengrens voor visumfoto’s, KYC-documenten en overheidsuploads. Voeg je afbeelding toe en download een JPG onder 200 KB die zoveel mogelijk details behoudt.",
     "blurb": "Breng een afbeelding onder 200 KB voor visum en overheid.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Foto verkleinen naar 10 KB - Gratis online tool",
     "description": "Foto verkleinen naar 10 KB gratis: maak een foto of afbeelding 10 KB of kleiner, ook een handtekening. Zonder account, zonder upload, alles blijft privé.",
     "h1": "Foto verkleinen naar 10 KB",
-    "intro": "10 KB is een zeer kleine limiet, gangbaar voor handtekeningen, thumbnails en kleine fotovelden op aanmeldformulieren. Deze pagina stelt de limiet van 10 KB voor je in: voeg je afbeelding toe en download een JPG onder 10 KB (10.000 bytes).",
+    "intro": "10 KB is een zeer kleine limiet, gangbaar voor handtekeningen, thumbnails en kleine fotovelden op aanmeldformulieren. Deze pagina stelt de limiet van 10 KB voor je in: voeg je afbeelding toe en download een JPG onder 10 KB.",
     "blurb": "Breng een handtekening of kleine foto onder 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Foto verkleinen naar 30 KB - Gratis online tool",
     "description": "Foto verkleinen naar 30 KB gratis: comprimeer een foto of afbeelding tot 30 KB of minder voor formulieren en examenportalen. Zonder account, privé.",
     "h1": "Foto verkleinen naar 30 KB",
-    "intro": "Een limiet van 30 KB is gangbaar op aanmeldformulieren voor examens, banen en overheidsdiensten, waar de foto en de handtekening in aparte velden worden geüpload. Deze pagina stelt de limiet voor je in: voeg je afbeelding toe en download een JPG onder 30 KB (30.000 bytes).",
+    "intro": "Een limiet van 30 KB is gangbaar op aanmeldformulieren voor examens, banen en overheidsdiensten, waar de foto en de handtekening in aparte velden worden geüpload. Deze pagina stelt de limiet voor je in: voeg je afbeelding toe en download een JPG onder 30 KB.",
     "blurb": "Breng een foto onder 30 KB voor aanmeldformulieren.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Foto verkleinen naar 500 KB - Gratis comprimeren",
     "description": "Foto verkleinen naar 500 KB gratis: comprimeer een foto of afbeelding tot 500 KB voor e-mail en uploads en houd hem scherp. Zonder account, privé.",
     "h1": "Foto verkleinen naar 500 KB",
-    "intro": "500 KB is een gangbare limiet voor e-mailbijlagen, sollicitaties en uploadformulieren die nog steeds een mooie afbeelding willen. Deze pagina stelt de limiet voor je in: voeg je afbeelding toe en download een bestand onder 500 KB (500.000 bytes) dat scherp blijft.",
+    "intro": "500 KB is een gangbare limiet voor e-mailbijlagen, sollicitaties en uploadformulieren die nog steeds een mooie afbeelding willen. Deze pagina stelt de limiet voor je in: voeg je afbeelding toe en download een bestand onder 500 KB dat scherp blijft.",
     "blurb": "Breng een afbeelding onder 500 KB en houd hem scherp.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Foto verkleinen naar 1 MB - Gratis comprimeren",
     "description": "Foto verkleinen naar 1 MB gratis: maak een foto of afbeelding kleiner dan 1 MB voor e-mail en uploads, zonder zichtbaar verlies. Zonder account, privé.",
     "h1": "Foto verkleinen naar 1 MB",
-    "intro": "Een limiet van 1 MB is gangbaar bij e-maildiensten, aanvraagformulieren en websites waar je foto’s kunt uploaden. Deze pagina stelt de limiet voor je in: voeg je afbeelding toe en download een bestand onder 1 MB (1.000.000 bytes) dat er nog scherp uitziet.",
+    "intro": "Een limiet van 1 MB is gangbaar bij e-maildiensten, aanvraagformulieren en websites waar je foto’s kunt uploaden. Deze pagina stelt de limiet voor je in: voeg je afbeelding toe en download een bestand onder 1 MB dat er nog scherp uitziet.",
     "blurb": "Breng een afbeelding onder 1 MB voor e-mail en uploads.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Houd de limiet van 1 MB aan",
-        "text": "1 MB is al ingesteld. De tool rekent dit als 1.000.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 1.000 KB rekenen en op systemen die 1.024 KB rekenen."
+        "text": "1 MB is al ingesteld. Je krijgt een bestand van precies 1 MB (1.048.576 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Wat 1 MB betekent voor een foto",
     "details": [
-      "Eén megabyte is 1.000 kilobyte. Een JPG van 1 MB kan een foto van ongeveer 2000 bij 1500 pixels met goede details bevatten, en dat is meer dan de meeste schermen tonen. Daarom is 1 MB een populaire limiet: klein genoeg om te versturen, groot genoeg om er goed uit te zien.",
+      "Eén megabyte is 1.024 kilobyte. Een JPG van 1 MB kan een foto van ongeveer 2000 bij 1500 pixels met goede details bevatten, en dat is meer dan de meeste schermen tonen. Daarom is 1 MB een populaire limiet: klein genoeg om te versturen, groot genoeg om er goed uit te zien.",
       "De tool probeert de hoogste kwaliteit die past en toont de exacte grootte van het resultaat voordat je downloadt. Wil een formulier een kleiner bestand, kies dan een lagere limiet en probeer het opnieuw."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "Is 1 MB hetzelfde als 1.024 KB?",
-          "a": "Op sommige systemen is een megabyte 1.024 kilobyte, op andere 1.000. De tool gebruikt de kleinere waarde (1.000 KB, oftewel 1.000.000 bytes), zodat het bestand op beide wordt geaccepteerd."
+          "a": "Computers rekenen 1 MB meestal als 1.024 KB, net als de optie voor de exacte grootte, dus je computer toont 1 MB. Sommige websites rekenen met 1.000 KB; weigert de jouwe het bestand, zet de optie dan uit en het blijft onder 1.000.000 bytes."
         },
         {
           "q": "Wordt de afbeelding ook kleiner in pixels?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Houd de limiet van 300 KB aan",
-        "text": "300 KB is al ingesteld. De tool rekent dit als 300.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 1 KB als 1.000 bytes rekenen en op systemen die 1.024 rekenen."
+        "text": "300 KB is al ingesteld. Je krijgt een bestand van precies 300 KB (307.200 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",
@@ -1344,7 +1344,7 @@
     "title": "Foto verkleinen naar 2 MB - Gratis comprimeren",
     "description": "Foto verkleinen naar 2 MB gratis: maak een foto of afbeelding kleiner dan 2 MB voor e-mail en uploads, zonder zichtbaar verlies. Zonder account, privé.",
     "h1": "Foto verkleinen naar 2 MB",
-    "intro": "E-maildiensten, aanvraagformulieren en uploadpagina’s accepteren vaak afbeeldingen tot 2 MB, en telefoonfoto’s zijn meestal groter. Voeg je afbeelding toe en download een bestand onder 2 MB (2.000.000 bytes) dat er nog scherp uitziet.",
+    "intro": "E-maildiensten, aanvraagformulieren en uploadpagina’s accepteren vaak afbeeldingen tot 2 MB, en telefoonfoto’s zijn meestal groter. Voeg je afbeelding toe en download een bestand onder 2 MB dat er nog scherp uitziet.",
     "blurb": "Breng een afbeelding onder 2 MB voor e-mail en uploads.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Houd de limiet van 2 MB aan",
-        "text": "2 MB is al ingesteld. De tool rekent dit als 2.000.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 2.000 KB rekenen en op systemen die 2.048 KB rekenen."
+        "text": "2 MB is al ingesteld. Je krijgt een bestand van precies 2 MB (2.097.152 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Wat 2 MB betekent voor een foto",
     "details": [
-      "Twee megabyte is 2.000 kilobyte. Een JPG van die grootte kan een foto van ongeveer 3000 bij 2000 pixels met zeer goede details bevatten, afhankelijk van de afbeelding, en dat is meer dan de meeste schermen tonen.",
+      "Twee megabyte is 2.048 kilobyte. Een JPG van die grootte kan een foto van ongeveer 3000 bij 2000 pixels met zeer goede details bevatten, afhankelijk van de afbeelding, en dat is meer dan de meeste schermen tonen.",
       "De tool probeert de hoogste kwaliteit die past en toont de exacte grootte van het resultaat voordat je downloadt. Het formaat in pixels wordt alleen verkleind als de limiet met de kwaliteit alleen niet haalbaar is."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "Is 2 MB hetzelfde als 2.048 KB?",
-          "a": "Op sommige systemen is een megabyte 1.024 kilobyte, op andere 1.000. De tool gebruikt de kleinere waarde (2.000 KB, oftewel 2.000.000 bytes), zodat het bestand op beide wordt geaccepteerd."
+          "a": "Computers rekenen 1 MB meestal als 1.024 KB, net als de optie voor de exacte grootte, dus je computer toont 2 MB. Sommige websites rekenen met 1.000 KB; weigert de jouwe het bestand, zet de optie dan uit en het blijft onder 2.000.000 bytes."
         },
         {
           "q": "Wordt de afbeelding ook kleiner in pixels?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Houd de limiet van 150 KB aan",
-        "text": "150 KB is al ingesteld. De tool rekent dit als 150.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 1 KB als 1.000 bytes rekenen en op systemen die 1.024 rekenen."
+        "text": "150 KB is al ingesteld. Je krijgt een bestand van precies 150 KB (153.600 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",
@@ -2099,7 +2099,7 @@
     "title": "Foto verkleinen naar 5 MB - Gratis comprimeren",
     "description": "Foto verkleinen naar 5 MB gratis: maak een foto kleiner dan 5 MB voor e-mail, formulieren en uploads, met nauwelijks zichtbaar verlies. Zonder account, privé.",
     "h1": "Foto verkleinen naar 5 MB",
-    "intro": "E-maildiensten, aanvraagformulieren en uploadpagina’s accepteren vaak bestanden tot 5 MB, en foto’s van een recente telefoon of camera kunnen groter zijn. Voeg je afbeelding toe en download een bestand onder 5 MB (5.000.000 bytes) dat er nog scherp uitziet.",
+    "intro": "E-maildiensten, aanvraagformulieren en uploadpagina’s accepteren vaak bestanden tot 5 MB, en foto’s van een recente telefoon of camera kunnen groter zijn. Voeg je afbeelding toe en download een bestand onder 5 MB dat er nog scherp uitziet.",
     "blurb": "Breng een afbeelding onder 5 MB voor e-mail en uploads.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Houd de limiet van 5 MB aan",
-        "text": "5 MB is al ingesteld. De tool rekent dit als 5.000.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 5.000 KB rekenen en op systemen die 5.120 KB rekenen."
+        "text": "5 MB is al ingesteld. Je krijgt een bestand van precies 5 MB (5.242.880 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Wat 5 MB betekent voor een foto",
     "details": [
-      "Vijf megabyte is 5.000 kilobyte. Een JPG van die grootte kan, afhankelijk van de afbeelding, een foto van 4000 bij 3000 pixels met zeer goede details bevatten, en dat is meer dan vrijwel elk scherm toont.",
+      "Vijf megabyte is 5.120 kilobyte. Een JPG van die grootte kan, afhankelijk van de afbeelding, een foto van 4000 bij 3000 pixels met zeer goede details bevatten, en dat is meer dan vrijwel elk scherm toont.",
       "De tool probeert de hoogste kwaliteit die past en toont de exacte grootte van het resultaat voordat je downloadt. Hij verkleint het aantal pixels alleen als de limiet met kwaliteit alleen niet te halen is."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "Is 5 MB hetzelfde als 5.120 KB?",
-          "a": "Op sommige systemen is een megabyte 1.024 kilobyte, op andere 1.000. De tool gebruikt de kleinere waarde (5.000 KB, oftewel 5.000.000 bytes), zodat het bestand op beide wordt geaccepteerd."
+          "a": "Computers rekenen 1 MB meestal als 1.024 KB, net als de optie voor de exacte grootte, dus je computer toont 5 MB. Sommige websites rekenen met 1.000 KB; weigert de jouwe het bestand, zet de optie dan uit en het blijft onder 5.000.000 bytes."
         },
         {
           "q": "Wordt de afbeelding ook kleiner in pixels?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Houd de limiet van 15 KB aan",
-        "text": "15 KB is al ingesteld. De tool rekent dit als 15.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 1 KB als 1.000 bytes rekenen en op systemen die 1.024 rekenen."
+        "text": "15 KB is al ingesteld. Je krijgt een bestand van precies 15 KB (15.360 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Houd de limiet van 25 KB aan",
-        "text": "25 KB is al ingesteld. De tool rekent dit als 25.000 bytes, zodat het bestand wordt geaccepteerd op systemen die 1 KB als 1.000 bytes rekenen en op systemen die 1.024 rekenen."
+        "text": "25 KB is al ingesteld. Je krijgt een bestand van precies 25 KB (25.600 bytes), de grootte die je computer toont. Zegt een formulier toch dat het te groot is, zet dan “Maak het bestand precies zo groot” uit."
       },
       {
         "title": "Formaat wijzigen en downloaden",

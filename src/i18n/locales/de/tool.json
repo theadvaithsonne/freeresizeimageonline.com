@@ -45,7 +45,11 @@
       "targetNote": "Es wird automatisch die beste Qualität gewählt, die passt.",
       "pngNote": "PNG ist verlustfrei. Für deutlich kleinere Dateien wählen Sie JPG oder WebP.",
       "fileDpi": "Druckauflösung in der Datei (DPI)",
-      "fileDpiNote": "Optional, für JPG und PNG. Manche Formulare und Druckereien verlangen 300."
+      "fileDpiNote": "Optional, für JPG und PNG. Manche Formulare und Druckereien verlangen 300.",
+      "exact": "Datei genau auf diese Größe bringen",
+      "exactNote": "Die Datei ist genau so groß, wie Ihr Computer es anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie dies aus.",
+      "sharp": "Pixel scharf lassen (für Pixel-Art)",
+      "popular": "Häufige Größen"
     },
     "actions": {
       "resize": "Größe ändern",
@@ -83,7 +87,8 @@
       "too-large": "Diese Größe ist für Ihr Gerät zu groß. Versuchen Sie eine kleinere Größe.",
       "encode-failed": "Das Bild konnte nicht gespeichert werden. Bitte versuchen Sie ein anderes Format.",
       "cancelled": "Abgebrochen.",
-      "invalid-limit": "Bitte geben Sie eine maximale Dateigröße ein oder schalten Sie „Dateigröße begrenzen“ aus."
+      "invalid-limit": "Bitte geben Sie eine maximale Dateigröße ein oder schalten Sie „Dateigröße begrenzen“ aus.",
+      "heic": "Dieser Browser kann keine HEIC-Fotos öffnen. Stellen Sie auf dem iPhone die Kameraformate auf „Maximale Kompatibilität“ oder teilen Sie das Foto als JPG."
     },
     "presets": {
       "groups": {

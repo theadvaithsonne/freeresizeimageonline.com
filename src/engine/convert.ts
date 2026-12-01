@@ -1,6 +1,7 @@
 import { blobWithDpi } from './dpi';
 import type { Encoder } from './encoder';
 import { baseName, extensionFor } from './naming';
+import { PAD_OVERHEAD, padBlobToSize } from './pad';
 import { fitToTargetSize } from './target-size';
 import { EngineError, type OutputFormat, type ProcessResult } from './types';
 
@@ -26,6 +27,8 @@ export async function convertResult(
     background?: string;
     /** Keep the converted file under this many bytes (JPG and WebP: the quality is searched; PNG cannot be reduced). */
     targetBytes?: number;
+    /** With targetBytes: the converted file is exactly that size. */
+    exactSize?: boolean;
     /** Print resolution to write into a JPG or PNG (the one the resized result was made with). */
     dpi?: number;
   } = {},
@@ -54,18 +57,25 @@ export async function convertResult(
 
     if (options.targetBytes && format !== 'png') {
       // A size limit is active: find the best quality that still fits (the picture keeps its pixel size).
+      const limit = options.exactSize ? Math.max(1, options.targetBytes - PAD_OVERHEAD[format]) : options.targetBytes;
       const fit = await fitToTargetSize({
-        targetBytes: options.targetBytes,
+        targetBytes: limit,
         qualityAdjustable: true,
         startScale: 1,
         minScale: 1,
+        minQuality: 0.02,
+        ...(options.exactSize ? { maxQuality: 1 } : {}),
         encode: async (quality) => {
           const out = await encoder.encode(format, quality, false);
           const blob = await blobWithDpi(out.blob, format, options.dpi);
           return { size: blob.size, data: blob };
         },
       });
-      return { blob: fit.data, name, format, reachedTarget: fit.reachedTarget };
+      let blob = fit.data;
+      if (options.exactSize && fit.reachedTarget) {
+        blob = (await padBlobToSize(blob, format, options.targetBytes, bitmap.width, bitmap.height)) ?? blob;
+      }
+      return { blob, name, format, reachedTarget: fit.reachedTarget };
     }
 
     const encoded = await encoder.encode(format, options.quality ?? 0.92, true);

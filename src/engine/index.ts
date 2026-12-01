@@ -21,6 +21,7 @@ export { downloadBlob } from './download';
 export { decodeImage, looksLikeImage } from './decode';
 export { outputName, formatFromMime, baseName } from './naming';
 export { setDpi, blobWithDpi, clampDpi } from './dpi';
+export { padToSize, padBlobToSize, PAD_OVERHEAD } from './pad';
 export { centeredCrop, mirrorCrop, moveCrop, orientedSize, resizeCrop, turnCrop, wholeCrop, type CropHandle, type CropRect, type Quarter } from './crop';
 export { LIMITS, maxOutputPixelsForDevice } from './types';
 export { buildPdf, planPage, type PdfOptions, type PdfPicture, type PdfPageSize, type PdfOrientation } from './pdf';

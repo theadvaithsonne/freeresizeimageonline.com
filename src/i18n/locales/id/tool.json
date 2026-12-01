@@ -45,7 +45,11 @@
       "targetNote": "Kualitas terbaik yang masih muat akan dipilihkan untuk Anda.",
       "pngNote": "PNG bersifat lossless. Untuk memperkecil file secara signifikan, pilih JPG atau WebP.",
       "fileDpi": "Resolusi cetak di dalam file (DPI)",
-      "fileDpiNote": "Opsional, untuk JPG dan PNG. Sebagian formulir dan percetakan meminta 300."
+      "fileDpiNote": "Opsional, untuk JPG dan PNG. Sebagian formulir dan percetakan meminta 300.",
+      "exact": "Buat file tepat seukuran ini",
+      "exactNote": "File akan tepat seukuran ini, seperti yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan opsi ini.",
+      "sharp": "Jaga piksel tetap tajam (untuk pixel art)",
+      "popular": "Ukuran populer"
     },
     "actions": {
       "resize": "Ubah ukuran gambar",
@@ -83,7 +87,8 @@
       "too-large": "Ukuran ini terlalu besar untuk perangkat Anda. Coba ukuran yang lebih kecil.",
       "encode-failed": "Gagal menyimpan gambar. Coba format lain.",
       "cancelled": "Dibatalkan.",
-      "invalid-limit": "Masukkan ukuran file maksimum, atau matikan Batasi ukuran file."
+      "invalid-limit": "Masukkan ukuran file maksimum, atau matikan Batasi ukuran file.",
+      "heic": "Browser ini tidak bisa membuka foto HEIC. Di iPhone, atur Format Kamera ke Paling Kompatibel, atau bagikan foto sebagai JPG."
     },
     "presets": {
       "groups": {

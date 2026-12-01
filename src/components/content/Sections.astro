@@ -96,6 +96,9 @@ const related = relatedRoutes(currentKey ?? '', 6);
     )
   }
 
+  <!-- longer page-specific writing: after the tips, well away from the ad box that follows the steps -->
+  <slot name="after" />
+
   {
     faq.length > 0 && (
       <section class="block" aria-labelledby="faq-title">

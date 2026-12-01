@@ -161,7 +161,7 @@
     "tips": [
       "Gunakan JPG. Format ini mengompresi foto jauh lebih baik daripada PNG pada dimensi yang sama.",
       "Jika hasilnya buram, naikkan batasnya sedikit atau pangkas tepi yang kosong sebelum mengubah ukuran.",
-      "Sebagian portal menghitung 1 KB sebagai 1.000 byte dan sebagian lagi 1.024. Alat ini selalu berada di bawah angka yang lebih kecil, jadi file Anda lolos dalam kedua kasus.",
+      "Sebagian portal menghitung 1 KB sebagai 1.000 byte, sebagian lagi 1.024. Opsi ukuran tepat menghitung 1.024 seperti komputer Anda; matikan agar tetap di bawah angka yang lebih kecil.",
       "Periksa juga dimensi yang diminta. Beberapa portal membutuhkan ukuran dalam piksel sekaligus batas dalam KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Resize Foto 20KB Online - Kecilkan Foto ke 20 KB Gratis",
     "description": "Resize foto 20KB online gratis: kecilkan foto atau tanda tangan ke 20 KB atau kurang di browser. Tanpa daftar, tanpa unggah, dan gambar Anda tetap privat.",
     "h1": "Resize foto ke 20 KB",
-    "intro": "Batas 20 KB umum dipakai untuk pas foto kecil dan tanda tangan pada formulir ujian, lowongan kerja, dan layanan pemerintah. Tambahkan gambar Anda, lalu alat ini menurunkan kualitas langkah demi langkah dan memperkecil dimensi hanya jika perlu, sampai file di bawah 20 KB (20.000 byte).",
+    "intro": "Batas 20 KB umum dipakai untuk pas foto kecil dan tanda tangan pada formulir ujian, lowongan kerja, dan layanan pemerintah. Tambahkan gambar Anda, lalu alat ini menurunkan kualitas langkah demi langkah dan memperkecil dimensi hanya jika perlu, sampai file di bawah 20 KB.",
     "blurb": "Foto atau tanda tangan di bawah 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "Apakah 20 KB sama dengan 20.000 byte?",
-          "a": "Di sini, ya. Sebagian sistem menghitung 1 KB sebagai 1.024 byte, jadi file di bawah 20.000 byte tetap di bawah batas pada kedua cara hitung."
+          "a": "Komputer Anda menghitung 1 KB sebagai 1.024 byte, jadi alat ini membuat file 20 KB sebesar 20.480 byte. Sebagian situs menghitung 20.000 byte; jika ditolak, matikan opsi ukuran tepat dan file tetap di bawah 20.000 byte."
         },
         {
           "q": "Bisakah dipakai untuk tanda tangan?",
@@ -489,7 +489,7 @@
     "title": "Kompres Foto 50KB Online - Resize Foto ke 50 KB Gratis",
     "description": "Kompres foto 50KB online gratis: resize foto ke 50 KB atau kurang untuk formulir pendaftaran, lamaran kerja, dan unggahan KTP. Tanpa daftar, tetap privat.",
     "h1": "Kompres foto ke 50 KB",
-    "intro": "50 KB adalah salah satu batas yang paling sering diminta untuk pas foto pada formulir pendaftaran online. Halaman ini menetapkan batasnya untuk Anda: tambahkan foto, lalu unduh JPG di bawah 50 KB (50.000 byte) yang tetap tajam.",
+    "intro": "50 KB adalah salah satu batas yang paling sering diminta untuk pas foto pada formulir pendaftaran online. Halaman ini menetapkan batasnya untuk Anda: tambahkan foto, lalu unduh JPG di bawah 50 KB yang tetap tajam.",
     "blurb": "Foto di bawah 50 KB untuk formulir dan portal.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Kecilkan Foto 100KB Online - Resize Foto ke 100 KB Gratis",
     "description": "Kecilkan foto 100KB online gratis: resize foto ke 100 KB atau kurang untuk lamaran kerja, KYC, dan unggah dokumen. Tanpa daftar, dan sepenuhnya privat.",
     "h1": "Kecilkan foto ke 100 KB",
-    "intro": "100 KB adalah batas umum untuk foto lamaran, hasil pindai KTP, dan foto profil. Tambahkan gambar Anda dan dapatkan JPG di bawah 100 KB (100.000 byte) dengan kualitas tertinggi yang masih muat.",
+    "intro": "100 KB adalah batas umum untuk foto lamaran, hasil pindai KTP, dan foto profil. Tambahkan gambar Anda dan dapatkan JPG di bawah 100 KB dengan kualitas tertinggi yang masih muat.",
     "blurb": "Gambar di bawah 100 KB untuk lamaran dan KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Resize Foto 200KB Online - Kompres Foto ke 200 KB Gratis",
     "description": "Resize foto 200KB online gratis: kompres foto ke 200 KB atau kurang untuk pendaftaran CPNS, visa, KYC, dan unggahan dokumen. Tanpa daftar, dan privat.",
     "h1": "Resize foto ke 200 KB",
-    "intro": "200 KB adalah batas atas yang umum untuk foto visa, dokumen KYC, dan unggahan layanan pemerintah. Tambahkan gambar Anda dan unduh JPG di bawah 200 KB (200.000 byte) yang menyimpan sebanyak mungkin detail.",
+    "intro": "200 KB adalah batas atas yang umum untuk foto visa, dokumen KYC, dan unggahan layanan pemerintah. Tambahkan gambar Anda dan unduh JPG di bawah 200 KB yang menyimpan sebanyak mungkin detail.",
     "blurb": "Gambar di bawah 200 KB untuk visa dan layanan pemerintah.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Resize Foto 10KB Online - Kecilkan Foto ke 10 KB Gratis",
     "description": "Resize foto 10KB online gratis: kecilkan foto atau tanda tangan ke 10 KB atau kurang di browser. Tanpa daftar, tanpa unggah, dan gambar Anda tetap privat.",
     "h1": "Resize foto ke 10 KB",
-    "intro": "10 KB adalah batas yang sangat kecil, umum untuk tanda tangan, thumbnail, dan kolom foto kecil pada formulir pendaftaran. Halaman ini menetapkan batas 10 KB untuk Anda: tambahkan gambar, lalu unduh JPG di bawah 10 KB (10.000 byte).",
+    "intro": "10 KB adalah batas yang sangat kecil, umum untuk tanda tangan, thumbnail, dan kolom foto kecil pada formulir pendaftaran. Halaman ini menetapkan batas 10 KB untuk Anda: tambahkan gambar, lalu unduh JPG di bawah 10 KB.",
     "blurb": "Tanda tangan atau foto kecil di bawah 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Kompres Foto 30KB Online - Resize Foto ke 30 KB Gratis",
     "description": "Kompres foto 30KB online gratis: resize foto atau tanda tangan ke 30 KB atau kurang untuk formulir dan portal ujian. Tanpa daftar, tetap di perangkat Anda.",
     "h1": "Kompres foto ke 30 KB",
-    "intro": "Batas 30 KB umum pada formulir pendaftaran ujian, lowongan kerja, dan instansi pemerintah, tempat foto dan tanda tangan diunggah di kolom terpisah. Halaman ini menetapkan batasnya untuk Anda: tambahkan foto, lalu unduh JPG di bawah 30 KB (30.000 byte).",
+    "intro": "Batas 30 KB umum pada formulir pendaftaran ujian, lowongan kerja, dan instansi pemerintah, tempat foto dan tanda tangan diunggah di kolom terpisah. Halaman ini menetapkan batasnya untuk Anda: tambahkan foto, lalu unduh JPG di bawah 30 KB.",
     "blurb": "Foto di bawah 30 KB untuk formulir pendaftaran.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Resize Foto 500KB Online - Kompres Foto ke 500 KB Gratis",
     "description": "Resize foto 500KB online gratis: kompres foto ke 500 KB atau kurang untuk email, lamaran kerja, dan unggahan, tetap tajam. Tanpa daftar, tanpa unggah, privat.",
     "h1": "Resize foto ke 500 KB",
-    "intro": "500 KB adalah batas yang umum untuk lampiran email, lamaran kerja, dan formulir unggah yang tetap menginginkan gambar yang bagus. Halaman ini menetapkan batasnya untuk Anda: tambahkan gambar, lalu unduh file di bawah 500 KB (500.000 byte) yang tetap tajam.",
+    "intro": "500 KB adalah batas yang umum untuk lampiran email, lamaran kerja, dan formulir unggah yang tetap menginginkan gambar yang bagus. Halaman ini menetapkan batasnya untuk Anda: tambahkan gambar, lalu unduh file di bawah 500 KB yang tetap tajam.",
     "blurb": "Gambar di bawah 500 KB yang tetap tajam.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Resize Foto 1 MB Online - Kompres Foto ke 1MB Gratis",
     "description": "Resize foto 1 MB online gratis: kecilkan foto ke 1MB atau kurang untuk email, formulir, dan unggahan tanpa penurunan kualitas terlihat. Tanpa daftar, privat.",
     "h1": "Resize foto ke 1 MB",
-    "intro": "Batas 1 MB umum pada layanan email, formulir pendaftaran, dan situs yang menerima unggahan foto. Halaman ini menetapkan batasnya untuk Anda: tambahkan gambar, lalu unduh file di bawah 1 MB (1.000.000 byte) yang tetap terlihat tajam.",
+    "intro": "Batas 1 MB umum pada layanan email, formulir pendaftaran, dan situs yang menerima unggahan foto. Halaman ini menetapkan batasnya untuk Anda: tambahkan gambar, lalu unduh file di bawah 1 MB yang tetap terlihat tajam.",
     "blurb": "Gambar di bawah 1 MB untuk email dan unggahan.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Pertahankan batas 1 MB",
-        "text": "1 MB sudah terpilih. Alat ini menghitungnya sebagai 1.000.000 byte, jadi file lolos di sistem yang menghitung 1.000 KB maupun yang menghitung 1.024 KB."
+        "text": "1 MB sudah dipilih. Anda mendapat file tepat 1 MB (1.048.576 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Arti 1 MB untuk sebuah foto",
     "details": [
-      "Satu megabyte adalah 1.000 kilobyte. JPG 1 MB dapat memuat foto sekitar 2000 x 1500 piksel dengan detail yang bagus, lebih dari yang ditampilkan kebanyakan layar. Itu sebabnya 1 MB menjadi batas yang populer: cukup kecil untuk dikirim, cukup besar untuk terlihat bagus.",
+      "Satu megabyte adalah 1.024 kilobyte. JPG 1 MB dapat memuat foto sekitar 2000 x 1500 piksel dengan detail yang bagus, lebih dari yang ditampilkan kebanyakan layar. Itu sebabnya 1 MB menjadi batas yang populer: cukup kecil untuk dikirim, cukup besar untuk terlihat bagus.",
       "Alat ini mencoba kualitas tertinggi yang masih muat dan menampilkan ukuran hasil yang persis sebelum Anda mengunduh. Jika formulir meminta file yang lebih kecil, pilih batas yang lebih rendah lalu jalankan lagi."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "Apakah 1 MB sama dengan 1.024 KB?",
-          "a": "Pada sebagian sistem, satu megabyte dihitung 1.024 kilobyte, pada yang lain 1.000. Alat ini memakai nilai yang lebih kecil (1.000 KB, atau 1.000.000 byte), sehingga file lolos di keduanya."
+          "a": "Komputer biasanya menghitung 1 MB sebagai 1.024 KB, begitu juga opsi ukuran tepat, jadi komputer Anda menampilkan 1 MB. Sebagian situs menghitung 1.000 KB; jika situs Anda menolak file, matikan opsi itu dan file tetap di bawah 1.000.000 byte."
         },
         {
           "q": "Apakah ukuran pikselnya ikut mengecil?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Pertahankan batas 300 KB",
-        "text": "300 KB sudah terpilih. Alat ini menghitungnya sebagai 300.000 byte, jadi file lolos di sistem yang menghitung 1 KB sebagai 1.000 byte maupun yang menghitung 1.024 byte."
+        "text": "300 KB sudah dipilih. Anda mendapat file tepat 300 KB (307.200 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",
@@ -1344,7 +1344,7 @@
     "title": "Resize Foto 2 MB Online - Kompres Foto ke 2MB Gratis",
     "description": "Resize foto 2 MB online gratis: kecilkan foto ke 2MB atau kurang untuk email, formulir, dan unggahan tanpa penurunan kualitas terlihat. Tanpa daftar, privat.",
     "h1": "Resize foto ke 2 MB",
-    "intro": "Layanan email, formulir pendaftaran, dan halaman unggah sering menerima gambar hingga 2 MB, sedangkan foto ponsel biasanya lebih besar. Tambahkan gambar, lalu unduh file di bawah 2 MB (2.000.000 byte) yang tetap terlihat tajam.",
+    "intro": "Layanan email, formulir pendaftaran, dan halaman unggah sering menerima gambar hingga 2 MB, sedangkan foto ponsel biasanya lebih besar. Tambahkan gambar, lalu unduh file di bawah 2 MB yang tetap terlihat tajam.",
     "blurb": "Gambar di bawah 2 MB untuk email dan unggahan.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Pertahankan batas 2 MB",
-        "text": "2 MB sudah terpilih. Alat ini menghitungnya sebagai 2.000.000 byte, jadi file lolos di sistem yang menghitung 2.000 KB maupun yang menghitung 2.048 KB."
+        "text": "2 MB sudah dipilih. Anda mendapat file tepat 2 MB (2.097.152 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Arti 2 MB untuk sebuah foto",
     "details": [
-      "Dua megabyte adalah 2.000 kilobyte. JPG sebesar itu dapat memuat foto sekitar 3000 x 2000 piksel dengan detail yang sangat bagus, tergantung gambarnya, dan itu lebih dari yang ditampilkan kebanyakan layar.",
+      "Dua megabyte adalah 2.048 kilobyte. JPG sebesar itu dapat memuat foto sekitar 3000 x 2000 piksel dengan detail yang sangat bagus, tergantung gambarnya, dan itu lebih dari yang ditampilkan kebanyakan layar.",
       "Alat ini mencoba kualitas tertinggi yang masih muat dan menampilkan ukuran hasil yang persis sebelum Anda mengunduh. Ukuran piksel baru diturunkan jika batas tidak bisa dicapai hanya dengan kualitas."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "Apakah 2 MB sama dengan 2.048 KB?",
-          "a": "Pada sebagian sistem, satu megabyte dihitung 1.024 kilobyte, pada yang lain 1.000. Alat ini memakai nilai yang lebih kecil (2.000 KB, atau 2.000.000 byte), sehingga file lolos di keduanya."
+          "a": "Komputer biasanya menghitung 1 MB sebagai 1.024 KB, begitu juga opsi ukuran tepat, jadi komputer Anda menampilkan 2 MB. Sebagian situs menghitung 1.000 KB; jika situs Anda menolak file, matikan opsi itu dan file tetap di bawah 2.000.000 byte."
         },
         {
           "q": "Apakah ukuran pikselnya ikut mengecil?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Pertahankan batas 150 KB",
-        "text": "150 KB sudah terpilih. Alat ini menghitungnya sebagai 150.000 byte, jadi file lolos di sistem yang menghitung 1 KB sebagai 1.000 byte maupun yang menghitung 1.024."
+        "text": "150 KB sudah dipilih. Anda mendapat file tepat 150 KB (153.600 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",
@@ -2099,7 +2099,7 @@
     "title": "Resize Foto 5 MB Online - Kompres Foto ke 5MB Gratis",
     "description": "Resize foto 5 MB online gratis: kecilkan foto ke 5MB atau kurang untuk email, formulir, dan unggahan tanpa penurunan kualitas terlihat. Tanpa daftar, privat.",
     "h1": "Resize foto ke 5 MB",
-    "intro": "Layanan email, formulir pendaftaran, dan halaman unggah sering menerima file hingga 5 MB, sedangkan foto dari ponsel atau kamera terbaru bisa lebih besar. Tambahkan gambar, lalu unduh file di bawah 5 MB (5.000.000 byte) yang tetap terlihat tajam.",
+    "intro": "Layanan email, formulir pendaftaran, dan halaman unggah sering menerima file hingga 5 MB, sedangkan foto dari ponsel atau kamera terbaru bisa lebih besar. Tambahkan gambar, lalu unduh file di bawah 5 MB yang tetap terlihat tajam.",
     "blurb": "Gambar di bawah 5 MB untuk email dan unggahan.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Pertahankan batas 5 MB",
-        "text": "5 MB sudah terpilih. Alat ini menghitungnya sebagai 5.000.000 byte, jadi file lolos di sistem yang menghitung 5.000 KB maupun yang menghitung 5.120 KB."
+        "text": "5 MB sudah dipilih. Anda mendapat file tepat 5 MB (5.242.880 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Arti 5 MB untuk sebuah foto",
     "details": [
-      "Lima megabyte adalah 5.000 kilobyte. JPG sebesar itu dapat memuat foto sekitar 4000 x 3000 piksel dengan detail yang sangat bagus, tergantung gambarnya, dan itu lebih dari yang ditampilkan hampir semua layar.",
+      "Lima megabyte adalah 5.120 kilobyte. JPG sebesar itu dapat memuat foto sekitar 4000 x 3000 piksel dengan detail yang sangat bagus, tergantung gambarnya, dan itu lebih dari yang ditampilkan hampir semua layar.",
       "Alat ini mencoba kualitas tertinggi yang masih muat dan menampilkan ukuran hasil yang persis sebelum Anda mengunduh. Ukuran piksel baru diturunkan jika batas tidak bisa dicapai hanya dengan kualitas."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "Apakah 5 MB sama dengan 5.120 KB?",
-          "a": "Pada sebagian sistem, satu megabyte dihitung 1.024 kilobyte, pada yang lain 1.000. Alat ini memakai nilai yang lebih kecil (5.000 KB, atau 5.000.000 byte), sehingga file lolos di keduanya."
+          "a": "Komputer biasanya menghitung 1 MB sebagai 1.024 KB, begitu juga opsi ukuran tepat, jadi komputer Anda menampilkan 5 MB. Sebagian situs menghitung 1.000 KB; jika situs Anda menolak file, matikan opsi itu dan file tetap di bawah 5.000.000 byte."
         },
         {
           "q": "Apakah ukuran pikselnya ikut mengecil?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Pertahankan batas 15 KB",
-        "text": "15 KB sudah terpilih. Alat ini menghitungnya sebagai 15.000 byte, jadi file lolos di sistem yang menghitung 1 KB sebagai 1.000 byte maupun yang menghitung 1.024."
+        "text": "15 KB sudah dipilih. Anda mendapat file tepat 15 KB (15.360 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Pertahankan batas 25 KB",
-        "text": "25 KB sudah terpilih. Alat ini menghitungnya sebagai 25.000 byte, jadi file lolos di sistem yang menghitung 1 KB sebagai 1.000 byte maupun yang menghitung 1.024."
+        "text": "25 KB sudah dipilih. Anda mendapat file tepat 25 KB (25.600 byte), ukuran yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan “Buat file tepat seukuran ini”."
       },
       {
         "title": "Ubah ukuran dan unduh",

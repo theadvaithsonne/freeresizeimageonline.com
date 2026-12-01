@@ -7,6 +7,9 @@ import Layout from '../../layouts/Layout.astro';
 import { SITE } from '../../config/site';
 import { GUIDES_DATE, GUIDES_INDEX_PATH, GUIDE_ROUTES } from '../../data/routes';
 import { getLanguage, list, localizedPath, t, type MessageKey } from '../../i18n';
+import { formatDate } from '../../i18n/format';
+import Extras from './Extras.astro';
+import { extraSections } from '../../content/extras';
 import { safeJson } from '../../i18n/safe-json';
 
 interface Section {
@@ -59,7 +62,7 @@ const articleLd =
         inLanguage: getLanguage(lang).htmlLang,
         mainEntityOfPage: url,
         datePublished: GUIDES_DATE,
-        dateModified: GUIDES_DATE,
+        dateModified: route!.updated,
         author: { '@type': 'Person', name: SITE.owner },
         publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
       };
@@ -81,6 +84,7 @@ const faqLd = faq.length
   <article class="guide">
     <h1>{p('h1')}</h1>
     <p class="lead">{p('intro')}</p>
+    {route && <p class="guide__byline">{SITE.owner} · {t(lang, 'legal.updated', { date: formatDate(lang, route.updated) })}</p>}
 
     {
       guideKey === 'index' ? (
@@ -134,6 +138,8 @@ const faqLd = faq.length
             </section>
           ))}
 
+          <Extras lang={lang} sections={extraSections(lang, guideKey)} />
+
           <aside class="guide__cta card" aria-label={t(lang, 'guides.common.openTool')}>
             <p>{t(lang, 'guides.common.toolHint')}</p>
             <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'guides.common.openTool')}</a>
@@ -182,7 +188,12 @@ const faqLd = faq.length
     font-size: var(--step-1);
     color: var(--text-muted);
   }
-  .guide__section {
+  .guide__byline {
+    font-size: var(--step--1);
+    color: var(--text-muted);
+  }
+  .guide__section,
+  .guide :global(.extra) {
     margin-top: var(--space-7);
   }
   .guide__section h2 {

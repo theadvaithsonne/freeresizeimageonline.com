@@ -183,7 +183,7 @@
         {
           "title": "KB, MB i pytanie: 1000 czy 1024",
           "paragraphs": [
-            "Jeden MB to 1000 KB, więc 50 KB to zaledwie 0,05 MB. Niektóre systemy liczą 1 KB jako 1000 bajtów, a inne jako 1024. Dla pewności to narzędzie mieści wynik w mniejszej liczbie, więc plik przygotowany na limit 50 KB ma poniżej 50 000 bajtów i przejdzie w obu przypadkach."
+            "Jeden MB to około 1000 KB, więc 50 KB to tylko około 0,05 MB. Niektóre systemy liczą 1 KB jako 1000 bajtów, inne jako 1024. Narzędzie tworzy plik dokładnie o żądanym rozmiarze, licząc 1024 bajty jak komputer. Jeśli formularz liczący 1000 go odrzuci, wyłącz „Ustaw dokładnie taki rozmiar pliku”, a plik zostanie poniżej mniejszej liczby."
           ]
         },
         {

@@ -195,7 +195,7 @@
         {
           "title": "KB, MB, dan soal 1.000 atau 1.024",
           "paragraphs": [
-            "Satu MB adalah 1.000 KB, jadi 50 KB hanyalah 0,05 MB. Sebagian sistem menghitung 1 KB sebagai 1.000 byte dan sebagian lagi sebagai 1.024 byte. Agar aman, alat ini menjaga hasilnya di bawah angka yang lebih kecil, sehingga file yang dibuat untuk batas 50 KB berukuran di bawah 50.000 byte dan lolos dalam kedua kasus."
+            "Satu MB kira-kira 1.000 KB, jadi 50 KB hanya sekitar 0,05 MB. Sebagian sistem menghitung 1 KB sebagai 1.000 byte, sebagian 1.024. Alat ini membuat file tepat sesuai ukuran yang Anda minta, menghitung 1.024 byte seperti komputer Anda. Jika formulir yang menghitung 1.000 menolaknya, matikan “Buat file tepat seukuran ini” dan file tetap di bawah angka yang lebih kecil."
           ]
         },
         {

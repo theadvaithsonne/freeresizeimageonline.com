@@ -30,6 +30,12 @@ export interface ResizeOptions {
   quality: number;
   /** Aim for the largest quality that stays at or below this many bytes. */
   targetBytes?: number;
+  /** With targetBytes: the file is exactly that many bytes (see pad.ts), not just at most. */
+  exactSize?: boolean;
+  /** The visitor chose the pixel size: a file-size limit may lower the quality but never changes width or height. */
+  keepDimensions?: boolean;
+  /** Pixel art: copy the nearest pixel instead of smoothing, so edges stay sharp. */
+  sharpPixels?: boolean;
   /** CSS color used to replace transparency when the output is JPEG. */
   background: string;
   /** Print resolution written into a JPG or PNG result (the pixels do not change). Left out when not wanted. */
@@ -66,6 +72,7 @@ export interface ProcessResult {
 export type EngineErrorCode =
   | 'decode-failed'
   | 'unsupported-type'
+  | 'heic'
   | 'invalid-size'
   | 'too-large'
   | 'encode-failed'

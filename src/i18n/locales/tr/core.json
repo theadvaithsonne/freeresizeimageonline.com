@@ -39,7 +39,9 @@
     "contact": "İletişim",
     "privacy": "Gizlilik Politikası",
     "terms": "Hizmet Şartları",
-    "cookies": "Gizlilik ve çerez ayarları"
+    "cookies": "Gizlilik ve çerez ayarları",
+    "aiNote": "Bu sayfa yapay zekâ ile çevrildi.",
+    "aiReport": "Hata mı gördünüz? Bize bildirin."
   },
   "brand": {
     "name": "FreeResizeImageOnline",

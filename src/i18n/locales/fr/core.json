@@ -39,7 +39,9 @@
     "contact": "Contact",
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d'utilisation",
-    "cookies": "Paramètres de confidentialité et de cookies"
+    "cookies": "Paramètres de confidentialité et de cookies",
+    "aiNote": "Cette page a été traduite par IA.",
+    "aiReport": "Une erreur ? Signalez-la."
   },
   "brand": {
     "name": "FreeResizeImageOnline",

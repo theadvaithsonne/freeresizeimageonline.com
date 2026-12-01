@@ -161,7 +161,7 @@
     "tips": [
       "Utilisez le JPG. Il compresse beaucoup mieux les photos que le PNG à dimensions égales.",
       "Si le résultat est flou, augmentez un peu la limite ou rognez les bords vides avant de redimensionner.",
-      "Certains portails comptent 1 KB pour 1 000 octets, d'autres pour 1 024. Cet outil reste sous le plus petit nombre : votre fichier passe donc dans les deux cas.",
+      "Certains portails comptent 1 Ko comme 1 000 octets, d’autres comme 1 024. L’option de poids exact compte 1 024, comme votre ordinateur ; désactivez-la pour rester sous le plus petit chiffre.",
       "Vérifiez aussi les dimensions demandées. Certains portails exigent à la fois une taille en pixels et une limite en KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Compresser une image à 20 Ko en ligne - Gratuit",
     "description": "Compressez une image à 20 Ko ou moins gratuitement : réduisez une photo ou une signature dans votre navigateur. Sans inscription, l'image reste privée.",
     "h1": "Compresser une image à 20 Ko",
-    "intro": "Une limite de 20 KB est courante pour les petites photos d'identité et les signatures sur les formulaires d'examen, d'emploi et d'administration. Ajoutez votre image : l'outil baisse la qualité par étapes, et ne réduit les dimensions que si c'est nécessaire, jusqu'à ce que le fichier pèse moins de 20 KB (20 000 octets).",
+    "intro": "Une limite de 20 KB est courante pour les petites photos d'identité et les signatures sur les formulaires d'examen, d'emploi et d'administration. Ajoutez votre image : l'outil baisse la qualité par étapes, et ne réduit les dimensions que si c'est nécessaire, jusqu'à ce que le fichier pèse moins de 20 KB.",
     "blurb": "Une photo ou une signature de moins de 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "20 KB, est-ce la même chose que 20 000 octets ?",
-          "a": "Ici, oui. Certains systèmes comptent 1 KB pour 1 024 octets : un fichier de moins de 20 000 octets est donc sous la limite dans les deux cas."
+          "a": "Votre ordinateur compte 1 Ko comme 1 024 octets : l’outil crée donc un fichier de 20 Ko de 20 480 octets. Certains sites comptent 20 000 octets ; si le vôtre refuse le fichier, désactivez l’option de poids exact et il reste sous 20 000 octets."
         },
         {
           "q": "Puis-je l'utiliser pour une signature ?",
@@ -489,7 +489,7 @@
     "title": "Compresser une image à 50 Ko en ligne - Gratuit",
     "description": "Compressez une image à 50 Ko ou moins (JPG, JPEG, PNG) pour les formulaires d'examen, les portails d'emploi et les pièces d'identité. Gratuit, sans inscription.",
     "h1": "Compresser une image à 50 Ko",
-    "intro": "50 KB est l'une des limites les plus demandées pour les photos d'identité sur les formulaires de candidature en ligne. Cette page règle la limite à votre place : ajoutez votre photo et téléchargez un JPG de moins de 50 KB (50 000 octets) qui reste net.",
+    "intro": "50 KB est l'une des limites les plus demandées pour les photos d'identité sur les formulaires de candidature en ligne. Cette page règle la limite à votre place : ajoutez votre photo et téléchargez un JPG de moins de 50 KB qui reste net.",
     "blurb": "Une photo de moins de 50 KB pour formulaires et portails.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Compresser une image à 100 Ko en ligne - Gratuit",
     "description": "Compressez une image à 100 Ko ou moins gratuitement : candidatures, dossiers KYC et envois de documents. Réduire une photo JPG, sans inscription, sans envoi.",
     "h1": "Compresser une image à 100 Ko",
-    "intro": "100 KB est une limite courante pour les photos de candidature, les pièces d'identité scannées et les photos de profil. Ajoutez votre image et obtenez un JPG de moins de 100 KB (100 000 octets) avec la meilleure qualité possible.",
+    "intro": "100 KB est une limite courante pour les photos de candidature, les pièces d'identité scannées et les photos de profil. Ajoutez votre image et obtenez un JPG de moins de 100 KB avec la meilleure qualité possible.",
     "blurb": "Une image de moins de 100 KB pour candidatures et KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Compresser une image à 200 Ko en ligne - Gratuit",
     "description": "Compressez une image ou une photo à moins de 200 Ko pour vos visas, dossiers KYC et démarches administratives. Gratuit, sans inscription, dans le navigateur.",
     "h1": "Compresser une image à 200 Ko",
-    "intro": "200 KB est une limite maximale typique pour les photos de visa, les documents KYC et les envois administratifs. Ajoutez votre image et téléchargez un JPG de moins de 200 KB (200 000 octets) qui garde un maximum de détails.",
+    "intro": "200 KB est une limite maximale typique pour les photos de visa, les documents KYC et les envois administratifs. Ajoutez votre image et téléchargez un JPG de moins de 200 KB qui garde un maximum de détails.",
     "blurb": "Une image de moins de 200 KB pour visas et démarches officielles.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Compresser une image à 10 Ko en ligne - Gratuit",
     "description": "Compressez une photo ou une signature à 10 Ko ou moins, ou réduisez une image à 10 Ko. Gratuit, sans inscription, sans envoi : l'image reste privée.",
     "h1": "Compresser une image à 10 Ko",
-    "intro": "10 KB est une limite très basse, courante pour les signatures, les miniatures et les petites photos des formulaires de candidature. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un JPG de moins de 10 KB (10 000 octets).",
+    "intro": "10 KB est une limite très basse, courante pour les signatures, les miniatures et les petites photos des formulaires de candidature. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un JPG de moins de 10 KB.",
     "blurb": "Une signature ou une petite photo de moins de 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Compresser une image à 30 Ko en ligne - Gratuit",
     "description": "Compressez une photo ou une signature à 30 Ko ou moins pour vos formulaires et portails d'examen. Réduire une image à 30 Ko : gratuit, sans inscription.",
     "h1": "Compresser une image à 30 Ko",
-    "intro": "Une limite de 30 KB est courante sur les formulaires d'examen, d'emploi et d'administration, où la photo et la signature sont envoyées dans des champs séparés. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un JPG de moins de 30 KB (30 000 octets).",
+    "intro": "Une limite de 30 KB est courante sur les formulaires d'examen, d'emploi et d'administration, où la photo et la signature sont envoyées dans des champs séparés. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un JPG de moins de 30 KB.",
     "blurb": "Une photo de moins de 30 KB pour les formulaires de candidature.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Compresser une image à 500 Ko en ligne - Gratuit",
     "description": "Compressez une photo à 500 Ko ou moins pour vos e-mails, candidatures et envois, en la gardant nette. Réduire une image : gratuit, sans inscription, privé.",
     "h1": "Compresser une image à 500 Ko",
-    "intro": "500 KB est une limite courante pour les pièces jointes d'e-mail, les candidatures et les formulaires d'envoi qui veulent encore une belle image. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 500 KB (500 000 octets) qui reste net.",
+    "intro": "500 KB est une limite courante pour les pièces jointes d'e-mail, les candidatures et les formulaires d'envoi qui veulent encore une belle image. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 500 KB qui reste net.",
     "blurb": "Une image de moins de 500 KB, tout en restant nette.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Compresser une image à 1 Mo en ligne - Gratuit",
     "description": "Compressez une image à 1 Mo ou moins pour vos e-mails, formulaires et envois, sans perte visible. Réduire une photo JPG : gratuit, sans inscription, privé.",
     "h1": "Compresser une image à 1 Mo",
-    "intro": "Une limite de 1 MB est courante sur les messageries, les formulaires de candidature et les sites qui acceptent des photos. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 1 MB (1 000 000 octets) qui reste net.",
+    "intro": "Une limite de 1 MB est courante sur les messageries, les formulaires de candidature et les sites qui acceptent des photos. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 1 MB qui reste net.",
     "blurb": "Une image de moins de 1 MB pour e-mails et envois.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Gardez la limite de 1 MB",
-        "text": "La limite de 1 MB est présélectionnée. L'outil la compte comme 1 000 000 octets : le fichier passe donc sur les systèmes qui comptent 1 000 KB comme sur ceux qui comptent 1 024 KB."
+        "text": "La limite de 1 Mo est présélectionnée. Vous obtenez un fichier d’exactement 1 Mo (1 048 576 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Ce que représente 1 MB pour une photo",
     "details": [
-      "Un mégaoctet (MB) fait 1 000 kilooctets (KB). Un JPG de 1 MB peut contenir une photo d'environ 2000 x 1500 pixels avec de bons détails, ce qui dépasse ce qu'affichent la plupart des écrans. C'est pourquoi 1 MB est une limite populaire : assez léger pour s'envoyer, assez gros pour rester beau.",
+      "Un mégaoctet (MB) fait 1 024 kilooctets (KB). Un JPG de 1 MB peut contenir une photo d'environ 2000 x 1500 pixels avec de bons détails, ce qui dépasse ce qu'affichent la plupart des écrans. C'est pourquoi 1 MB est une limite populaire : assez léger pour s'envoyer, assez gros pour rester beau.",
       "L'outil cherche la meilleure qualité qui rentre dans la limite et affiche la taille exacte du résultat avant le téléchargement. Si un formulaire veut un fichier plus léger, choisissez une limite plus basse et relancez."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "1 MB, est-ce la même chose que 1 024 KB ?",
-          "a": "Sur certains systèmes, un mégaoctet vaut 1 024 kilooctets, sur d'autres 1 000. L'outil utilise la plus petite valeur (1 000 KB, soit 1 000 000 octets) : le fichier passe donc dans les deux cas."
+          "a": "Les ordinateurs comptent généralement 1 Mo comme 1 024 Ko, tout comme l’option de poids exact : votre ordinateur affiche donc 1 Mo. Certains sites comptent 1 000 Ko ; si le vôtre refuse le fichier, désactivez l’option et il reste sous 1 000 000 octets."
         },
         {
           "q": "L'image est-elle réduite en pixels ?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Gardez la limite de 300 Ko",
-        "text": "La limite de 300 Ko est présélectionnée. L'outil la compte comme 300 000 octets : le fichier passe donc sur les systèmes qui comptent 1 Ko comme 1 000 octets comme sur ceux qui en comptent 1 024."
+        "text": "La limite de 300 Ko est présélectionnée. Vous obtenez un fichier d’exactement 300 Ko (307 200 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",
@@ -1344,7 +1344,7 @@
     "title": "Compresser une image à 2 Mo en ligne - Gratuit",
     "description": "Compressez une image à 2 Mo ou moins pour vos e-mails, formulaires et envois, presque sans perte visible. Gratuit, sans inscription, reste sur votre appareil.",
     "h1": "Compresser une image à 2 Mo",
-    "intro": "Les messageries, les formulaires de candidature et les pages d'envoi acceptent souvent des images jusqu'à 2 Mo, alors que les photos de téléphone sont généralement plus lourdes. Ajoutez votre image et téléchargez un fichier de moins de 2 Mo (2 000 000 octets) qui reste net.",
+    "intro": "Les messageries, les formulaires de candidature et les pages d'envoi acceptent souvent des images jusqu'à 2 Mo, alors que les photos de téléphone sont généralement plus lourdes. Ajoutez votre image et téléchargez un fichier de moins de 2 Mo qui reste net.",
     "blurb": "Une image de moins de 2 Mo pour e-mails et envois.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Gardez la limite de 2 Mo",
-        "text": "La limite de 2 Mo est présélectionnée. L'outil la compte comme 2 000 000 octets : le fichier passe donc sur les systèmes qui comptent 2 000 Ko comme sur ceux qui comptent 2 048 Ko."
+        "text": "La limite de 2 Mo est présélectionnée. Vous obtenez un fichier d’exactement 2 Mo (2 097 152 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Ce que représentent 2 Mo pour une photo",
     "details": [
-      "Deux mégaoctets font 2 000 kilooctets. Un JPG de cette taille peut contenir une photo d'environ 3000 × 2000 pixels avec de très bons détails, selon l'image, ce qui dépasse ce qu'affichent la plupart des écrans.",
+      "Deux mégaoctets font 2 048 kilooctets. Un JPG de cette taille peut contenir une photo d'environ 3000 × 2000 pixels avec de très bons détails, selon l'image, ce qui dépasse ce qu'affichent la plupart des écrans.",
       "L'outil cherche la meilleure qualité qui rentre dans la limite et affiche la taille exacte du résultat avant le téléchargement. Il ne réduit les dimensions que si la limite ne peut pas être atteinte par la qualité seule."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "2 Mo, est-ce la même chose que 2 048 Ko ?",
-          "a": "Sur certains systèmes, un mégaoctet vaut 1 024 kilooctets, sur d'autres 1 000. L'outil utilise la plus petite valeur (2 000 Ko, soit 2 000 000 octets) : le fichier passe donc dans les deux cas."
+          "a": "Les ordinateurs comptent généralement 1 Mo comme 1 024 Ko, tout comme l’option de poids exact : votre ordinateur affiche donc 2 Mo. Certains sites comptent 1 000 Ko ; si le vôtre refuse le fichier, désactivez l’option et il reste sous 2 000 000 octets."
         },
         {
           "q": "L'image est-elle réduite en pixels ?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Gardez la limite de 150 Ko",
-        "text": "La limite de 150 Ko est présélectionnée. L'outil la compte comme 150 000 octets : le fichier passe donc sur les systèmes qui comptent 1 Ko comme 1 000 octets comme sur ceux qui en comptent 1 024."
+        "text": "La limite de 150 Ko est présélectionnée. Vous obtenez un fichier d’exactement 150 Ko (153 600 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",
@@ -2099,7 +2099,7 @@
     "title": "Compresser une image à 5 Mo en ligne - Gratuit",
     "description": "Compressez une image à 5 Mo ou moins pour vos e-mails, formulaires et envois, presque sans perte visible. Gratuit, sans inscription, reste sur votre appareil.",
     "h1": "Compresser une image à 5 Mo",
-    "intro": "Les messageries, les formulaires de candidature et les pages d'envoi acceptent souvent des fichiers jusqu'à 5 Mo, alors que les photos d'un téléphone ou d'un appareil photo récent peuvent être plus lourdes. Ajoutez votre image et téléchargez un fichier de moins de 5 Mo (5 000 000 octets) qui reste net.",
+    "intro": "Les messageries, les formulaires de candidature et les pages d'envoi acceptent souvent des fichiers jusqu'à 5 Mo, alors que les photos d'un téléphone ou d'un appareil photo récent peuvent être plus lourdes. Ajoutez votre image et téléchargez un fichier de moins de 5 Mo qui reste net.",
     "blurb": "Une image de moins de 5 Mo pour e-mails et envois.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Gardez la limite de 5 Mo",
-        "text": "La limite de 5 Mo est présélectionnée. L'outil la compte comme 5 000 000 octets : le fichier passe donc sur les systèmes qui comptent 5 000 Ko comme sur ceux qui comptent 5 120 Ko."
+        "text": "La limite de 5 Mo est présélectionnée. Vous obtenez un fichier d’exactement 5 Mo (5 242 880 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Ce que représentent 5 Mo pour une photo",
     "details": [
-      "Cinq mégaoctets font 5 000 kilooctets. Un JPG de cette taille peut contenir une photo d'environ 4000 × 3000 pixels avec de très bons détails, selon l'image, ce qui dépasse ce qu'affiche presque n'importe quel écran.",
+      "Cinq mégaoctets font 5 120 kilooctets. Un JPG de cette taille peut contenir une photo d'environ 4000 × 3000 pixels avec de très bons détails, selon l'image, ce qui dépasse ce qu'affiche presque n'importe quel écran.",
       "L'outil cherche la meilleure qualité qui rentre dans la limite et affiche la taille exacte du résultat avant le téléchargement. Il ne réduit les dimensions que si la limite ne peut pas être atteinte par la qualité seule."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "5 Mo, est-ce la même chose que 5 120 Ko ?",
-          "a": "Sur certains systèmes, un mégaoctet vaut 1 024 kilooctets, sur d'autres 1 000. L'outil utilise la plus petite valeur (5 000 Ko, soit 5 000 000 octets) : le fichier passe donc dans les deux cas."
+          "a": "Les ordinateurs comptent généralement 1 Mo comme 1 024 Ko, tout comme l’option de poids exact : votre ordinateur affiche donc 5 Mo. Certains sites comptent 1 000 Ko ; si le vôtre refuse le fichier, désactivez l’option et il reste sous 5 000 000 octets."
         },
         {
           "q": "L'image est-elle réduite en pixels ?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Gardez la limite de 15 Ko",
-        "text": "La limite de 15 Ko est présélectionnée. L'outil la compte comme 15 000 octets : le fichier passe donc sur les systèmes qui comptent 1 Ko comme 1 000 octets comme sur ceux qui en comptent 1 024."
+        "text": "La limite de 15 Ko est présélectionnée. Vous obtenez un fichier d’exactement 15 Ko (15 360 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Gardez la limite de 25 Ko",
-        "text": "La limite de 25 Ko est présélectionnée. L'outil la compte comme 25 000 octets : le fichier passe donc sur les systèmes qui comptent 1 Ko comme 1 000 octets comme sur ceux qui en comptent 1 024."
+        "text": "La limite de 25 Ko est présélectionnée. Vous obtenez un fichier d’exactement 25 Ko (25 600 octets), le poids qu’affiche votre ordinateur. Si un formulaire le juge encore trop lourd, désactivez « Donner au fichier exactement ce poids »."
       },
       {
         "title": "Redimensionnez et téléchargez",

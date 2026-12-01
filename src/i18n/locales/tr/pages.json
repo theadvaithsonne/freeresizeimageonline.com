@@ -161,7 +161,7 @@
     "tips": [
       "JPG kullanın. Aynı ölçülerde fotoğrafları PNG'den çok daha iyi sıkıştırır.",
       "Sonuç bulanık görünüyorsa sınırı biraz yükseltin veya boyutlandırmadan önce boş kenarları kırpın.",
-      "Bazı siteler 1 KB'ı 1.000 bayt, bazıları 1.024 bayt sayar. Bu araç küçük olan sayının altında kalır, böylece dosyanız her iki durumda da kabul edilir.",
+      "Bazı portallar 1 KB'ı 1.000 bayt, bazıları 1.024 bayt sayar. Tam boyut seçeneği bilgisayarınız gibi 1.024 sayar; küçük sayının altında kalmak için kapatın.",
       "İstenen ölçülere de bakın. Bazı sitelerde hem piksel cinsinden bir boyut hem de KB cinsinden bir sınır gerekir."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Fotoğraf 20 KB Yapma - KB Düşürme Online Ücretsiz",
     "description": "Fotoğraf 20 KB yapma ve düşürme online ücretsiz: fotoğrafı veya imzayı tarayıcınızda 20 KB veya altına küçültün. Kayıt gerekmez, resminiz cihazınızdan çıkmaz.",
     "h1": "Fotoğraf 20 KB yapma (20 KB düşürme)",
-    "intro": "20 KB sınırı; sınav, iş ve devlet formlarında küçük vesikalık fotoğraflar ve imzalar için yaygındır. Resminizi ekleyin; araç, dosya 20 KB'ın (20.000 bayt) altına inene kadar kaliteyi adım adım düşürür, resmi de yalnızca zorunluysa küçültür.",
+    "intro": "20 KB sınırı; sınav, iş ve devlet formlarında küçük vesikalık fotoğraflar ve imzalar için yaygındır. Resminizi ekleyin; araç, dosya 20 KB'ın altına inene kadar kaliteyi adım adım düşürür, resmi de yalnızca zorunluysa küçültür.",
     "blurb": "Fotoğraf veya imzayı 20 KB altına indirin.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "20 KB, 20.000 bayt demek midir?",
-          "a": "Burada evet. Bazı sistemler 1 KB'ı 1.024 bayt sayar; 20.000 baytın altındaki bir dosya her iki durumda da sınırın altındadır."
+          "a": "Bilgisayarınız 1 KB'ı 1.024 bayt sayar, bu yüzden araç 20 KB'lık dosyayı 20.480 bayt yapar. Bazı siteler 20.000 bayt sayar; sizinki reddederse tam boyut seçeneğini kapatın, dosya 20.000 baytın altında kalır."
         },
         {
           "q": "Bunu imza için kullanabilir miyim?",
@@ -489,7 +489,7 @@
     "title": "Fotoğraf 50 KB Yapma - KB Düşürme Online Ücretsiz",
     "description": "Fotoğraf 50 KB yapma ücretsiz: fotoğrafı sınav formları, iş siteleri ve kimlik yüklemeleri için 50 KB veya altına düşürün. Kayıt yok, gizli, tarayıcıda çalışır.",
     "h1": "Fotoğraf 50 KB yapma (50 KB düşürme)",
-    "intro": "50 KB, online başvuru formlarında vesikalık boyutundaki fotoğraflar için en çok istenen sınırlardan biridir. Bu sayfa sınırı sizin için ayarlar: fotoğrafınızı ekleyin, yine de net görünen, 50 KB'ın (50.000 bayt) altında bir JPG indirin.",
+    "intro": "50 KB, online başvuru formlarında vesikalık boyutundaki fotoğraflar için en çok istenen sınırlardan biridir. Bu sayfa sınırı sizin için ayarlar: fotoğrafınızı ekleyin, yine de net görünen, 50 KB'ın altında bir JPG indirin.",
     "blurb": "Formlar ve siteler için fotoğrafı 50 KB altına indirin.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Fotoğraf 100 KB Yapma - Sıkıştırma Online Ücretsiz",
     "description": "Fotoğraf 100 KB yapma ve sıkıştırma online ücretsiz: iş başvuruları, kimlik doğrulama ve belge yüklemeleri için 100 KB veya altına indirin. Kayıt yok, gizli.",
     "h1": "Fotoğraf 100 KB yapma",
-    "intro": "100 KB; başvuru fotoğrafları, taranmış kimlikler ve profil resimleri için yaygın bir sınırdır. Resminizi ekleyin, sığan en yüksek kaliteyle 100 KB'ın (100.000 bayt) altında bir JPG alın.",
+    "intro": "100 KB; başvuru fotoğrafları, taranmış kimlikler ve profil resimleri için yaygın bir sınırdır. Resminizi ekleyin, sığan en yüksek kaliteyle 100 KB'ın altında bir JPG alın.",
     "blurb": "Başvurular ve kimlik doğrulama için resmi 100 KB altına indirin.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Fotoğraf 200 KB Düşürme - 200 KB Yapma Online Ücretsiz",
     "description": "Fotoğraf 200 KB düşürme ücretsiz: vize, kimlik doğrulama ve resmî kurum yüklemeleri için 200 KB yapın veya altına sıkıştırın. Kayıt yok, tarayıcıda çalışır.",
     "h1": "Fotoğraf 200 KB düşürme (200 KB yapma)",
-    "intro": "200 KB; vize fotoğrafları, kimlik doğrulama belgeleri ve resmî kurum yüklemeleri için tipik bir üst sınırdır. Resminizi ekleyin, olabildiğince çok ayrıntıyı koruyan, 200 KB'ın (200.000 bayt) altında bir JPG indirin.",
+    "intro": "200 KB; vize fotoğrafları, kimlik doğrulama belgeleri ve resmî kurum yüklemeleri için tipik bir üst sınırdır. Resminizi ekleyin, olabildiğince çok ayrıntıyı koruyan, 200 KB'ın altında bir JPG indirin.",
     "blurb": "Vize ve resmî yüklemeler için resmi 200 KB altına indirin.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Fotoğraf 10 KB Yapma - Resim Küçültme Online Ücretsiz",
     "description": "Fotoğraf 10 KB yapma online ücretsiz: fotoğrafı veya imzayı tarayıcınızda 10 KB veya altına düşürün. Kayıt ve yükleme yok, resminiz gizli kalır.",
     "h1": "Fotoğraf 10 KB yapma",
-    "intro": "10 KB çok küçük bir sınırdır; başvuru formlarındaki imzalar, küçük resimler ve küçük fotoğraf alanları için yaygındır. Bu sayfa 10 KB sınırını sizin için ayarlar: resminizi ekleyin ve 10 KB'ın (10.000 bayt) altında bir JPG indirin.",
+    "intro": "10 KB çok küçük bir sınırdır; başvuru formlarındaki imzalar, küçük resimler ve küçük fotoğraf alanları için yaygındır. Bu sayfa 10 KB sınırını sizin için ayarlar: resminizi ekleyin ve 10 KB'ın altında bir JPG indirin.",
     "blurb": "İmzayı veya küçük bir fotoğrafı 10 KB altına indirin.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Fotoğraf 30 KB Yapma - Resim Küçültme Online Ücretsiz",
     "description": "Fotoğraf 30 KB yapma online ücretsiz: fotoğrafı veya imzayı formlar ve sınav siteleri için 30 KB veya altına küçültün. Kayıt yok, cihazınızda kalır.",
     "h1": "Fotoğraf 30 KB yapma",
-    "intro": "30 KB sınırı, fotoğrafın ve imzanın ayrı alanlara yüklendiği sınav, iş ve devlet başvuru formlarında yaygındır. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve 30 KB'ın (30.000 bayt) altında bir JPG indirin.",
+    "intro": "30 KB sınırı, fotoğrafın ve imzanın ayrı alanlara yüklendiği sınav, iş ve devlet başvuru formlarında yaygındır. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve 30 KB'ın altında bir JPG indirin.",
     "blurb": "Başvuru formları için fotoğrafı 30 KB altına indirin.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Fotoğraf 500 KB Yapma - Boyut Küçültme Online Ücretsiz",
     "description": "Fotoğraf 500 KB yapma online ücretsiz: fotoğrafı e-posta, iş başvurusu ve yüklemeler için 500 KB veya altına küçültün, net kalsın. Kayıt yok, gizli.",
     "h1": "Fotoğraf 500 KB yapma",
-    "intro": "500 KB; e-posta ekleri, iş başvuruları ve yine de iyi görünen bir resim isteyen yükleme formları için yaygın bir sınırdır. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve net kalan, 500 KB'ın (500.000 bayt) altında bir dosya indirin.",
+    "intro": "500 KB; e-posta ekleri, iş başvuruları ve yine de iyi görünen bir resim isteyen yükleme formları için yaygın bir sınırdır. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve net kalan, 500 KB'ın altında bir dosya indirin.",
     "blurb": "Resmi 500 KB altına indirin ve net tutun.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Fotoğraf 1 MB Yapma - 1 MB Altına Düşürme Ücretsiz",
     "description": "Fotoğraf 1 MB yapma ve 1 MB altına düşürme ücretsiz: e-posta, form ve yüklemeler için gözle görülür kayıp olmadan küçültün. Kayıt yok, cihazınızda kalır.",
     "h1": "Fotoğraf 1 MB yapma (1 MB altına düşürme)",
-    "intro": "1 MB sınırı; e-posta hizmetlerinde, başvuru formlarında ve fotoğraf yüklemeyi kabul eden web sitelerinde yaygındır. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve yine de net görünen, 1 MB'ın (1.000.000 bayt) altında bir dosya indirin.",
+    "intro": "1 MB sınırı; e-posta hizmetlerinde, başvuru formlarında ve fotoğraf yüklemeyi kabul eden web sitelerinde yaygındır. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve yine de net görünen, 1 MB'ın altında bir dosya indirin.",
     "blurb": "E-posta ve yüklemeler için resmi 1 MB altına indirin.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "1 MB sınırını koruyun",
-        "text": "1 MB önceden seçili. Araç bunu 1.000.000 bayt sayar; böylece dosya 1.000 KB sayan sistemlerden de 1.024 KB sayanlardan da geçer."
+        "text": "1 MB önceden seçili. Tam 1 MB (1.048.576 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "1 MB bir fotoğraf için ne anlama gelir?",
     "details": [
-      "Bir megabayt 1.000 kilobayttır. 1 MB'lık bir JPG, yaklaşık 2000 x 1500 piksellik bir fotoğrafı iyi ayrıntıyla taşıyabilir; bu da çoğu ekranın gösterdiğinden fazladır. 1 MB'ın yaygın bir sınır olmasının nedeni budur: göndermek için yeterince küçük, iyi görünmek için yeterince büyük.",
+      "Bir megabayt 1.024 kilobayttır. 1 MB'lık bir JPG, yaklaşık 2000 x 1500 piksellik bir fotoğrafı iyi ayrıntıyla taşıyabilir; bu da çoğu ekranın gösterdiğinden fazladır. 1 MB'ın yaygın bir sınır olmasının nedeni budur: göndermek için yeterince küçük, iyi görünmek için yeterince büyük.",
       "Araç, sığan en yüksek kaliteyi dener ve indirmeden önce sonucun tam boyutunu gösterir. Bir form daha küçük bir dosya istiyorsa daha düşük bir sınır seçin ve yeniden çalıştırın."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "1 MB, 1.024 KB ile aynı mı?",
-          "a": "Bazı sistemlerde bir megabayt 1.024 kilobayt, bazılarında 1.000 kilobayt sayılır. Araç küçük olan değeri (1.000 KB veya 1.000.000 bayt) kullanır, böylece dosya her ikisinden de geçer."
+          "a": "Bilgisayarlar genellikle 1 MB'ı 1.024 KB sayar, tam boyut seçeneği de öyle; bilgisayarınız 1 MB gösterir. Bazı siteler 1.000 KB sayar; sizinki dosyayı reddederse seçeneği kapatın, dosya 1.000.000 baytın altında kalır."
         },
         {
           "q": "Resim piksel olarak da küçülür mü?",
@@ -1291,7 +1291,7 @@
     "title": "Fotoğraf 300 KB Düşürme - 300 KB Yapma Online Ücretsiz",
     "description": "Fotoğraf 300 KB düşürme ücretsiz: form, sınav portalı ve yüklemeler için 300 KB yapın veya altına sıkıştırın. Kayıt yok, tarayıcıda çalışır, net kalır.",
     "h1": "Fotoğraf 300 KB düşürme (300 KB yapma)",
-    "intro": "Birçok başvuru formu, sınav portalı ve web sitesi en fazla 300 KB'lık bir fotoğraf ister. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve yine de net görünen, 300 KB'ın (300.000 bayt) altında bir dosya indirin.",
+    "intro": "Birçok başvuru formu, sınav portalı ve web sitesi en fazla 300 KB'lık bir fotoğraf ister. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve yine de net görünen, 300 KB'ın altında bir dosya indirin.",
     "blurb": "Form ve yüklemeler için resmi 300 KB altına indirin.",
     "steps": [
       {
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "300 KB sınırını koruyun",
-        "text": "300 KB önceden seçili. Araç bunu 300.000 bayt sayar; böylece dosya 1 KB'ı 1.000 bayt sayan sistemlerden de 1.024 bayt sayanlardan da geçer."
+        "text": "300 KB önceden seçili. Tam 300 KB (307.200 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",
@@ -1344,7 +1344,7 @@
     "title": "Fotoğraf 2 MB Yapma - 2 MB Altına Düşürme Ücretsiz",
     "description": "Fotoğraf 2 MB yapma ve 2 MB altına düşürme ücretsiz: e-posta, form ve yüklemeler için gözle görülür kayıp olmadan küçültün. Kayıt yok, cihazınızda kalır.",
     "h1": "Fotoğraf 2 MB yapma (2 MB altına düşürme)",
-    "intro": "E-posta hizmetleri, başvuru formları ve yükleme sayfaları çoğu zaman en fazla 2 MB'lık resimleri kabul eder; telefon fotoğrafları ise genellikle daha büyüktür. Resminizi ekleyin ve yine de net görünen, 2 MB'ın (2.000.000 bayt) altında bir dosya indirin.",
+    "intro": "E-posta hizmetleri, başvuru formları ve yükleme sayfaları çoğu zaman en fazla 2 MB'lık resimleri kabul eder; telefon fotoğrafları ise genellikle daha büyüktür. Resminizi ekleyin ve yine de net görünen, 2 MB'ın altında bir dosya indirin.",
     "blurb": "E-posta ve yüklemeler için resmi 2 MB altına indirin.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "2 MB sınırını koruyun",
-        "text": "Önceden 2 MB seçili. Araç bunu 2.000.000 bayt sayar; böylece dosya 2.000 KB sayan sistemlerden de 2.048 KB sayanlardan da geçer."
+        "text": "2 MB önceden seçili. Tam 2 MB (2.097.152 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "2 MB bir fotoğraf için ne anlama gelir?",
     "details": [
-      "İki megabayt 2.000 kilobayttır. Bu boyuttaki bir JPG, resme göre değişmekle birlikte yaklaşık 3000 × 2000 piksellik bir fotoğrafı çok iyi ayrıntıyla taşıyabilir; bu da çoğu ekranın gösterdiğinden fazladır.",
+      "İki megabayt 2.048 kilobayttır. Bu boyuttaki bir JPG, resme göre değişmekle birlikte yaklaşık 3000 × 2000 piksellik bir fotoğrafı çok iyi ayrıntıyla taşıyabilir; bu da çoğu ekranın gösterdiğinden fazladır.",
       "Araç, sığan en yüksek kaliteyi dener ve indirmeden önce sonucun tam boyutunu gösterir. Piksel boyutunu yalnızca sınıra kaliteyle tek başına ulaşılamadığında küçültür."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "2 MB, 2.048 KB ile aynı mı?",
-          "a": "Bazı sistemlerde bir megabayt 1.024 kilobayt, bazılarında 1.000 kilobayt sayılır. Araç küçük olan değeri (2.000 KB veya 2.000.000 bayt) kullanır, böylece dosya her ikisinden de geçer."
+          "a": "Bilgisayarlar genellikle 1 MB'ı 1.024 KB sayar, tam boyut seçeneği de öyle; bilgisayarınız 2 MB gösterir. Bazı siteler 1.000 KB sayar; sizinki dosyayı reddederse seçeneği kapatın, dosya 2.000.000 baytın altında kalır."
         },
         {
           "q": "Resim piksel olarak da küçülür mü?",
@@ -2046,7 +2046,7 @@
     "title": "Fotoğraf 150 KB Düşürme - 150 KB Yapma Online Ücretsiz",
     "description": "Fotoğraf 150 KB düşürme ücretsiz: sınav portalı ve form yüklemeleri için 150 KB yapın veya altına sıkıştırın. Kayıt yok, tarayıcıda çalışır, net kalır.",
     "h1": "Fotoğraf 150 KB düşürme (150 KB yapma)",
-    "intro": "Başvuru formları, sınav portalları ve iş siteleri çoğu zaman en fazla 150 KB'lık bir fotoğraf ister. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve yine de net görünen, 150 KB'ın (150.000 bayt) altında bir dosya indirin.",
+    "intro": "Başvuru formları, sınav portalları ve iş siteleri çoğu zaman en fazla 150 KB'lık bir fotoğraf ister. Bu sayfa sınırı sizin için ayarlar: resminizi ekleyin ve yine de net görünen, 150 KB'ın altında bir dosya indirin.",
     "blurb": "Form ve portal yüklemeleri için resmi 150 KB altına indirin.",
     "steps": [
       {
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "150 KB sınırını koruyun",
-        "text": "150 KB önceden seçili. Araç bunu 150.000 bayt sayar; böylece dosya 1 KB'ı 1.000 bayt sayan sistemlerden de 1.024 bayt sayanlardan da geçer."
+        "text": "150 KB önceden seçili. Tam 150 KB (153.600 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",
@@ -2099,7 +2099,7 @@
     "title": "Fotoğraf 5 MB Yapma - 5 MB Altına Düşürme Ücretsiz",
     "description": "Fotoğraf 5 MB yapma ve 5 MB altına düşürme ücretsiz: e-posta, form ve yüklemeler için büyük fotoğrafı gözle görülür kayıp olmadan küçültün. Kayıt yok.",
     "h1": "Fotoğraf 5 MB yapma (5 MB altına düşürme)",
-    "intro": "E-posta hizmetleri, başvuru formları ve yükleme sayfaları çoğu zaman en fazla 5 MB'lık dosyaları kabul eder; yeni telefon veya kamera fotoğrafları ise daha büyük olabilir. Resminizi ekleyin ve yine de net görünen, 5 MB'ın (5.000.000 bayt) altında bir dosya indirin.",
+    "intro": "E-posta hizmetleri, başvuru formları ve yükleme sayfaları çoğu zaman en fazla 5 MB'lık dosyaları kabul eder; yeni telefon veya kamera fotoğrafları ise daha büyük olabilir. Resminizi ekleyin ve yine de net görünen, 5 MB'ın altında bir dosya indirin.",
     "blurb": "E-posta ve yüklemeler için resmi 5 MB altına indirin.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "5 MB sınırını koruyun",
-        "text": "Önceden 5 MB seçili. Araç bunu 5.000.000 bayt sayar; böylece dosya 5.000 KB sayan sistemlerden de 5.120 KB sayanlardan da geçer."
+        "text": "5 MB önceden seçili. Tam 5 MB (5.242.880 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "5 MB bir fotoğraf için ne anlama gelir?",
     "details": [
-      "Beş megabayt 5.000 kilobayttır. Bu boyuttaki bir JPG, resme göre değişmekle birlikte 4000 × 3000 piksellik bir fotoğrafı çok iyi ayrıntıyla taşıyabilir; bu da hemen hemen her ekranın gösterdiğinden fazladır.",
+      "Beş megabayt 5.120 kilobayttır. Bu boyuttaki bir JPG, resme göre değişmekle birlikte 4000 × 3000 piksellik bir fotoğrafı çok iyi ayrıntıyla taşıyabilir; bu da hemen hemen her ekranın gösterdiğinden fazladır.",
       "Araç, sığan en yüksek kaliteyi dener ve indirmeden önce sonucun tam boyutunu gösterir. Piksel boyutunu yalnızca sınıra kaliteyle tek başına ulaşılamadığında küçültür."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "5 MB, 5.120 KB ile aynı mı?",
-          "a": "Bazı sistemlerde bir megabayt 1.024 kilobayt, bazılarında 1.000 kilobayt sayılır. Araç küçük olan değeri (5.000 KB veya 5.000.000 bayt) kullanır, böylece dosya her ikisinden de geçer."
+          "a": "Bilgisayarlar genellikle 1 MB'ı 1.024 KB sayar, tam boyut seçeneği de öyle; bilgisayarınız 5 MB gösterir. Bazı siteler 1.000 KB sayar; sizinki dosyayı reddederse seçeneği kapatın, dosya 5.000.000 baytın altında kalır."
         },
         {
           "q": "Resim piksel olarak da küçülür mü?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "15 KB sınırını koruyun",
-        "text": "15 KB önceden seçili. Araç bunu 15.000 bayt sayar; böylece dosya 1 KB'ı 1.000 bayt sayan sistemlerden de 1.024 bayt sayanlardan da geçer."
+        "text": "15 KB önceden seçili. Tam 15 KB (15.360 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "25 KB sınırını koruyun",
-        "text": "25 KB önceden seçili. Araç bunu 25.000 bayt sayar; böylece dosya 1 KB'ı 1.000 bayt sayan sistemlerden de 1.024 bayt sayanlardan da geçer."
+        "text": "25 KB önceden seçili. Tam 25 KB (25.600 bayt) boyutunda bir dosya alırsınız; bilgisayarınızın gösterdiği boyut budur. Form yine de büyük derse “Dosyayı tam bu boyutta yap” seçeneğini kapatın."
       },
       {
         "title": "Boyutlandırın ve indirin",

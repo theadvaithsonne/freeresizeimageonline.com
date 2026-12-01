@@ -45,7 +45,11 @@
       "targetNote": "Công cụ sẽ tự chọn chất lượng tốt nhất vẫn nằm trong giới hạn.",
       "pngNote": "PNG là định dạng không làm giảm chất lượng. Muốn tệp nhẹ hơn nhiều, hãy chọn JPG hoặc WebP.",
       "fileDpi": "Độ phân giải in ghi trong tệp (DPI)",
-      "fileDpiNote": "Không bắt buộc, dành cho JPG và PNG. Một số biểu mẫu và tiệm in yêu cầu 300."
+      "fileDpiNote": "Không bắt buộc, dành cho JPG và PNG. Một số biểu mẫu và tiệm in yêu cầu 300.",
+      "exact": "Tạo tệp đúng bằng dung lượng này",
+      "exactNote": "Tệp sẽ đúng bằng dung lượng này như máy tính của bạn hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt tùy chọn này.",
+      "sharp": "Giữ điểm ảnh sắc nét (cho pixel art)",
+      "popular": "Kích thước phổ biến"
     },
     "actions": {
       "resize": "Đổi kích thước ảnh",
@@ -83,7 +87,8 @@
       "invalid-limit": "Vui lòng nhập dung lượng tệp tối đa, hoặc tắt giới hạn dung lượng tệp.",
       "too-large": "Kích thước này quá lớn so với thiết bị của bạn. Hãy thử kích thước nhỏ hơn.",
       "encode-failed": "Không lưu được ảnh. Vui lòng thử định dạng khác.",
-      "cancelled": "Đã hủy."
+      "cancelled": "Đã hủy.",
+      "heic": "Trình duyệt này không mở được ảnh HEIC. Trên iPhone, đặt Định dạng camera thành Tương thích nhất, hoặc chia sẻ ảnh dưới dạng JPG."
     },
     "presets": {
       "groups": {

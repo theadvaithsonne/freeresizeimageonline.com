@@ -45,7 +45,11 @@
       "targetNote": "The best quality that fits is chosen for you.",
       "pngNote": "PNG is lossless. To make a file much smaller, choose JPG or WebP.",
       "fileDpi": "Print resolution in the file (DPI)",
-      "fileDpiNote": "Optional, for JPG and PNG. Some forms and print shops ask for 300."
+      "fileDpiNote": "Optional, for JPG and PNG. Some forms and print shops ask for 300.",
+      "exact": "Make the file exactly this size",
+      "exactNote": "The file will be exactly this size, as your computer shows it. If a form still says it is too large, turn this off.",
+      "sharp": "Keep sharp pixels (for pixel art)",
+      "popular": "Popular sizes"
     },
     "actions": {
       "resize": "Resize images",
@@ -83,7 +87,8 @@
       "too-large": "This size is too large for your device. Try a smaller size.",
       "encode-failed": "Saving the image failed. Please try another format.",
       "cancelled": "Cancelled.",
-      "invalid-limit": "Please enter a maximum file size, or turn off the file size limit."
+      "invalid-limit": "Please enter a maximum file size, or turn off the file size limit.",
+      "heic": "This browser cannot open HEIC photos. On your iPhone, set Camera formats to Most Compatible, or share the photo as a JPG."
     },
     "presets": {
       "groups": {

@@ -151,11 +151,11 @@ export const LEGAL_ROUTES = [
 /** Written guides (articles). Text lives under "guides.<key>" in the locale files. */
 export const GUIDES_INDEX_PATH = '/guides/';
 export const GUIDE_ROUTES = [
-  { key: 'reduce', path: '/guides/reduce-image-size/' },
-  { key: 'formats', path: '/guides/jpg-vs-png-vs-webp/' },
-  { key: 'forms', path: '/guides/photo-size-for-online-forms/' },
+  { key: 'reduce', path: '/guides/reduce-image-size/', updated: '2026-11-11' },
+  { key: 'formats', path: '/guides/jpg-vs-png-vs-webp/', updated: '2026-11-11' },
+  { key: 'forms', path: '/guides/photo-size-for-online-forms/', updated: '2026-12-02' },
 ] as const;
-/** Date the guides were published / last reviewed (shown to search engines as structured data). */
+/** Date the guides were published; each guide's `updated` is the day its text last really changed (shown on the page). */
 export const GUIDES_DATE = '2026-11-11';
 
 /** One page with every question and answer, grouped by tool (linked from the header, the menu and the footer). */

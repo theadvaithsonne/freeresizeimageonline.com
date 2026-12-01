@@ -45,7 +45,11 @@
       "targetNote": "Sınıra sığan en iyi kalite sizin için seçilir.",
       "pngNote": "PNG kayıpsızdır. Dosyayı belirgin biçimde küçültmek için JPG veya WebP seçin.",
       "fileDpi": "Dosyadaki baskı çözünürlüğü (DPI)",
-      "fileDpiNote": "İsteğe bağlı, JPG ve PNG için. Bazı formlar ve baskı merkezleri 300 ister."
+      "fileDpiNote": "İsteğe bağlı, JPG ve PNG için. Bazı formlar ve baskı merkezleri 300 ister.",
+      "exact": "Dosyayı tam bu boyutta yap",
+      "exactNote": "Dosya, bilgisayarınızın gösterdiği gibi tam bu boyutta olur. Form yine de büyük olduğunu söylerse bunu kapatın.",
+      "sharp": "Pikselleri keskin tut (piksel sanatı için)",
+      "popular": "Sık kullanılan boyutlar"
     },
     "actions": {
       "resize": "Resimleri boyutlandır",
@@ -83,7 +87,8 @@
       "too-large": "Bu boyut cihazınız için çok büyük. Daha küçük bir boyut deneyin.",
       "encode-failed": "Resim kaydedilemedi. Lütfen başka bir biçim deneyin.",
       "cancelled": "İptal edildi.",
-      "invalid-limit": "Lütfen en büyük dosya boyutunu girin veya dosya boyutu sınırını kapatın."
+      "invalid-limit": "Lütfen en büyük dosya boyutunu girin veya dosya boyutu sınırını kapatın.",
+      "heic": "Bu tarayıcı HEIC fotoğrafları açamıyor. iPhone’unuzda Kamera biçimlerini En Uyumlu yapın veya fotoğrafı JPG olarak paylaşın."
     },
     "presets": {
       "groups": {

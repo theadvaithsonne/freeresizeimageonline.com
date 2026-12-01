@@ -45,7 +45,11 @@
       "targetNote": "A melhor qualidade possível dentro do limite é escolhida para você.",
       "pngNote": "O PNG não tem perdas. Para reduzir bastante o arquivo, escolha JPG ou WebP.",
       "fileDpi": "Resolução de impressão no arquivo (DPI)",
-      "fileDpiNote": "Opcional, para JPG e PNG. Alguns formulários e gráficas pedem 300."
+      "fileDpiNote": "Opcional, para JPG e PNG. Alguns formulários e gráficas pedem 300.",
+      "exact": "Deixar o arquivo exatamente com este tamanho",
+      "exactNote": "O arquivo terá exatamente este tamanho, como seu computador mostra. Se um formulário ainda disser que é grande demais, desligue esta opção.",
+      "sharp": "Manter pixels nítidos (para pixel art)",
+      "popular": "Tamanhos populares"
     },
     "actions": {
       "resize": "Redimensionar imagens",
@@ -83,7 +87,8 @@
       "too-large": "Este tamanho é grande demais para o seu dispositivo. Tente um tamanho menor.",
       "encode-failed": "Não foi possível salvar a imagem. Tente outro formato.",
       "cancelled": "Cancelado.",
-      "invalid-limit": "Digite um tamanho máximo de arquivo ou desative o limite de tamanho do arquivo."
+      "invalid-limit": "Digite um tamanho máximo de arquivo ou desative o limite de tamanho do arquivo.",
+      "heic": "Este navegador não abre fotos HEIC. No iPhone, defina Formatos da Câmera como Mais Compatível ou compartilhe a foto como JPG."
     },
     "presets": {
       "groups": {

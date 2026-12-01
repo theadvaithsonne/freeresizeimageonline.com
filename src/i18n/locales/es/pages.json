@@ -161,7 +161,7 @@
     "tips": [
       "Usa JPG. Comprime las fotos mucho mejor que PNG con las mismas dimensiones.",
       "Si el resultado se ve borroso, sube un poco el límite o recorta los bordes vacíos antes de redimensionar.",
-      "Algunos portales cuentan 1 KB como 1000 bytes y otros como 1024. Esta herramienta se queda por debajo del número menor, así que tu archivo pasa en ambos casos.",
+      "Algunos portales cuentan 1 KB como 1.000 bytes y otros como 1.024. La opción de tamaño exacto cuenta 1.024, como tu ordenador; desactívala para quedarte por debajo de la cifra menor.",
       "Revisa también las dimensiones requeridas. Algunos portales piden un tamaño en píxeles y además un límite en KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Reducir imagen a 20 KB online gratis - Sin registro",
     "description": "Reducir imagen a 20 KB online gratis: baja el peso de una foto o una firma a 20 KB o menos en tu navegador. Sin registro y sin salir de tu dispositivo.",
     "h1": "Reducir imagen a 20 KB",
-    "intro": "Un límite de 20 KB es habitual para fotos de pasaporte pequeñas y firmas en formularios de exámenes, empleo y trámites oficiales. Añade tu imagen y la herramienta baja la calidad paso a paso, y reduce las dimensiones solo si hace falta, hasta que el archivo pese menos de 20 KB (20 000 bytes).",
+    "intro": "Un límite de 20 KB es habitual para fotos de pasaporte pequeñas y firmas en formularios de exámenes, empleo y trámites oficiales. Añade tu imagen y la herramienta baja la calidad paso a paso, y reduce las dimensiones solo si hace falta, hasta que el archivo pese menos de 20 KB.",
     "blurb": "Foto o firma de menos de 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "¿20 KB son lo mismo que 20 000 bytes?",
-          "a": "Aquí sí. Algunos sistemas cuentan 1 KB como 1024 bytes, así que un archivo de menos de 20 000 bytes queda por debajo del límite de las dos formas."
+          "a": "Tu ordenador cuenta 1 KB como 1.024 bytes, así que la herramienta crea un archivo de 20 KB con 20.480 bytes. Algunas webs cuentan 20.000 bytes; si la tuya rechaza el archivo, desactiva la opción de tamaño exacto y quedará por debajo de 20.000 bytes."
         },
         {
           "q": "¿Puedo usarlo para una firma?",
@@ -489,7 +489,7 @@
     "title": "Reducir imagen a 50 KB online gratis - Sin registro",
     "description": "Reducir imagen a 50 KB online gratis: baja el peso de una foto o imagen JPG a 50 KB o menos para trámites, empleo y documentos de identidad. Sin registro.",
     "h1": "Reducir imagen a 50 KB",
-    "intro": "50 KB es uno de los límites más pedidos para fotos tamaño pasaporte en formularios de solicitud en línea. Esta página fija el límite por ti: añade tu foto y descarga un JPG de menos de 50 KB (50 000 bytes) que se sigue viendo nítido.",
+    "intro": "50 KB es uno de los límites más pedidos para fotos tamaño pasaporte en formularios de solicitud en línea. Esta página fija el límite por ti: añade tu foto y descarga un JPG de menos de 50 KB que se sigue viendo nítido.",
     "blurb": "Foto de menos de 50 KB para formularios y portales.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Reducir imagen a 100 KB online gratis - Sin registro",
     "description": "Reducir imagen a 100 KB online gratis: baja el peso de una imagen JPG a menos de 100 KB para solicitudes de empleo y carga de documentos. Sin registro.",
     "h1": "Reducir imagen a 100 KB",
-    "intro": "100 KB es un límite habitual para fotos de solicitudes, documentos de identidad escaneados y fotos de perfil. Añade tu imagen y obtén un JPG de menos de 100 KB (100 000 bytes) con la mayor calidad que cabe.",
+    "intro": "100 KB es un límite habitual para fotos de solicitudes, documentos de identidad escaneados y fotos de perfil. Añade tu imagen y obtén un JPG de menos de 100 KB con la mayor calidad que cabe.",
     "blurb": "Imagen de menos de 100 KB para solicitudes y KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Reducir imagen a 200 KB online gratis - Sin registro",
     "description": "Reducir imagen a 200 KB online gratis: baja el peso de una imagen JPG a menos de 200 KB para trámites y portales del gobierno. Sin registro y en tu navegador.",
     "h1": "Reducir imagen a 200 KB",
-    "intro": "200 KB es un límite máximo típico para fotos de visa, documentos KYC y cargas en portales del gobierno. Añade tu imagen y descarga un JPG de menos de 200 KB (200 000 bytes) que conserva el mayor detalle posible.",
+    "intro": "200 KB es un límite máximo típico para fotos de visa, documentos KYC y cargas en portales del gobierno. Añade tu imagen y descarga un JPG de menos de 200 KB que conserva el mayor detalle posible.",
     "blurb": "Imagen de menos de 200 KB para visa y portales del gobierno.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Reducir imagen a 10 KB online gratis - Sin registro",
     "description": "Reducir imagen a 10 KB online gratis: baja el peso de una imagen JPG, una foto o una firma a 10 KB o menos en tu navegador. Sin registro y sin subir archivos.",
     "h1": "Reducir imagen a 10 KB",
-    "intro": "10 KB es un límite muy pequeño, habitual para firmas, miniaturas y campos de foto pequeños en formularios de solicitud. Esta página fija el límite de 10 KB por ti: añade tu imagen y descarga un JPG de menos de 10 KB (10 000 bytes).",
+    "intro": "10 KB es un límite muy pequeño, habitual para firmas, miniaturas y campos de foto pequeños en formularios de solicitud. Esta página fija el límite de 10 KB por ti: añade tu imagen y descarga un JPG de menos de 10 KB.",
     "blurb": "Firma o foto pequeña de menos de 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Reducir imagen a 30 KB online gratis - Sin registro",
     "description": "Reducir imagen a 30 KB online gratis: baja el peso de una foto JPG a 30 KB o menos para formularios y trámites en línea. Sin registro y en tu dispositivo.",
     "h1": "Reducir imagen a 30 KB",
-    "intro": "Un límite de 30 KB es habitual en formularios de exámenes, empleo y trámites del gobierno, donde la foto y la firma se cargan en campos distintos. Esta página fija el límite por ti: añade tu imagen y descarga un JPG de menos de 30 KB (30 000 bytes).",
+    "intro": "Un límite de 30 KB es habitual en formularios de exámenes, empleo y trámites del gobierno, donde la foto y la firma se cargan en campos distintos. Esta página fija el límite por ti: añade tu imagen y descarga un JPG de menos de 30 KB.",
     "blurb": "Foto de menos de 30 KB para formularios de solicitud.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Reducir imagen a 500 KB online gratis - Sin registro",
     "description": "Reducir imagen a 500 KB online gratis: baja el peso de una foto a 500 KB o menos para correo, empleo y cargas, y mantenla nítida. Sin registro y privado.",
     "h1": "Reducir imagen a 500 KB",
-    "intro": "500 KB es un límite habitual para archivos adjuntos de correo, solicitudes de empleo y formularios de carga que aun así quieren una imagen con buen aspecto. Esta página fija el límite por ti: añade tu imagen y descarga un archivo de menos de 500 KB (500 000 bytes) que se sigue viendo nítido.",
+    "intro": "500 KB es un límite habitual para archivos adjuntos de correo, solicitudes de empleo y formularios de carga que aun así quieren una imagen con buen aspecto. Esta página fija el límite por ti: añade tu imagen y descarga un archivo de menos de 500 KB que se sigue viendo nítido.",
     "blurb": "Imagen de menos de 500 KB que se mantiene nítida.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Reducir imagen a 1 MB online gratis - Sin registro",
     "description": "Reducir imagen a 1 MB online gratis: baja el peso de una foto a menos de 1 MB para correo y formularios, sin pérdida visible. Sin registro y en tu dispositivo.",
     "h1": "Reducir imagen a 1 MB",
-    "intro": "Un límite de 1 MB es habitual en servicios de correo, formularios de solicitud y sitios web que aceptan fotos. Esta página fija el límite por ti: añade tu imagen y descarga un archivo de menos de 1 MB (1 000 000 bytes) que se sigue viendo nítido.",
+    "intro": "Un límite de 1 MB es habitual en servicios de correo, formularios de solicitud y sitios web que aceptan fotos. Esta página fija el límite por ti: añade tu imagen y descarga un archivo de menos de 1 MB que se sigue viendo nítido.",
     "blurb": "Imagen de menos de 1 MB para correo y cargas.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Mantén el límite de 1 MB",
-        "text": "1 MB ya viene seleccionado. La herramienta lo cuenta como 1 000 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 1000 KB como en los que cuentan 1024 KB."
+        "text": "1 MB ya viene seleccionado. Obtienes un archivo de exactamente 1 MB (1.048.576 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Qué significa 1 MB para una foto",
     "details": [
-      "Un megabyte son 1000 kilobytes. Un JPG de 1 MB puede contener una foto de unos 2000 por 1500 píxeles con buen detalle, más de lo que muestran la mayoría de las pantallas. Por eso 1 MB es un límite tan popular: lo bastante pequeño para enviarlo y lo bastante grande para verse bien.",
+      "Un megabyte son 1024 kilobytes. Un JPG de 1 MB puede contener una foto de unos 2000 por 1500 píxeles con buen detalle, más de lo que muestran la mayoría de las pantallas. Por eso 1 MB es un límite tan popular: lo bastante pequeño para enviarlo y lo bastante grande para verse bien.",
       "La herramienta prueba la mayor calidad que cabe y te muestra el tamaño exacto del resultado antes de descargar. Si un formulario pide un archivo más pequeño, elige un límite más bajo y vuelve a procesarlo."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "¿1 MB es lo mismo que 1024 KB?",
-          "a": "En algunos sistemas un megabyte cuenta como 1024 kilobytes y en otros como 1000. La herramienta usa el valor menor (1000 KB, o 1 000 000 bytes), así que el archivo pasa en ambos."
+          "a": "Los ordenadores suelen contar 1 MB como 1.024 KB, igual que la opción de tamaño exacto, así que tu ordenador muestra 1 MB. Algunas webs cuentan 1.000 KB; si la tuya rechaza el archivo, desactiva la opción y quedará por debajo de 1.000.000 bytes."
         },
         {
           "q": "¿La imagen se hace más pequeña en píxeles?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Mantén el límite de 300 KB",
-        "text": "300 KB ya viene seleccionado. La herramienta lo cuenta como 300 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 1 KB como 1000 bytes como en los que lo cuentan como 1024."
+        "text": "300 KB ya viene seleccionado. Obtienes un archivo de exactamente 300 KB (307.200 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",
@@ -1344,7 +1344,7 @@
     "title": "Reducir imagen a 2 MB online gratis - Sin registro",
     "description": "Reducir imagen a 2 MB online gratis: baja el peso de una foto a 2 MB o menos para correo y formularios, casi sin pérdida visible. Sin registro y privado.",
     "h1": "Reducir imagen a 2 MB",
-    "intro": "Los servicios de correo, los formularios de solicitud y las páginas de carga suelen aceptar imágenes de hasta 2 MB, y las fotos de móvil suelen pesar más. Añade tu imagen y descarga un archivo de menos de 2 MB (2 000 000 bytes) que se sigue viendo nítido.",
+    "intro": "Los servicios de correo, los formularios de solicitud y las páginas de carga suelen aceptar imágenes de hasta 2 MB, y las fotos de móvil suelen pesar más. Añade tu imagen y descarga un archivo de menos de 2 MB que se sigue viendo nítido.",
     "blurb": "Imagen de menos de 2 MB para correo y cargas.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Mantén el límite de 2 MB",
-        "text": "2 MB ya viene seleccionado. La herramienta lo cuenta como 2 000 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 2000 KB como en los que cuentan 2048 KB."
+        "text": "2 MB ya viene seleccionado. Obtienes un archivo de exactamente 2 MB (2.097.152 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Qué significa 2 MB para una foto",
     "details": [
-      "Dos megabytes son 2000 kilobytes. Un JPG de ese peso puede contener una foto de unos 3000 por 2000 píxeles con muy buen detalle, según la imagen, más de lo que muestran la mayoría de las pantallas.",
+      "Dos megabytes son 2048 kilobytes. Un JPG de ese peso puede contener una foto de unos 3000 por 2000 píxeles con muy buen detalle, según la imagen, más de lo que muestran la mayoría de las pantallas.",
       "La herramienta prueba la mayor calidad que cabe y te muestra el tamaño exacto del resultado antes de descargar. Solo reduce el tamaño en píxeles cuando no se puede llegar al límite únicamente con la calidad."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "¿2 MB es lo mismo que 2048 KB?",
-          "a": "En algunos sistemas un megabyte cuenta como 1024 kilobytes y en otros como 1000. La herramienta usa el valor menor (2000 KB, o 2 000 000 bytes), así que el archivo pasa en ambos."
+          "a": "Los ordenadores suelen contar 1 MB como 1.024 KB, igual que la opción de tamaño exacto, así que tu ordenador muestra 2 MB. Algunas webs cuentan 1.000 KB; si la tuya rechaza el archivo, desactiva la opción y quedará por debajo de 2.000.000 bytes."
         },
         {
           "q": "¿La imagen se hace más pequeña en píxeles?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Mantén el límite de 150 KB",
-        "text": "150 KB ya viene seleccionado. La herramienta lo cuenta como 150 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 1 KB como 1000 bytes como en los que lo cuentan como 1024."
+        "text": "150 KB ya viene seleccionado. Obtienes un archivo de exactamente 150 KB (153.600 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",
@@ -2099,7 +2099,7 @@
     "title": "Reducir imagen a 5 MB online gratis - Sin registro",
     "description": "Reducir imagen a 5 MB online gratis: baja el peso de una foto grande a 5 MB o menos para correo y formularios, casi sin pérdida visible. Sin registro y privado.",
     "h1": "Reducir imagen a 5 MB",
-    "intro": "Los servicios de correo, los formularios de solicitud y las páginas de carga suelen aceptar archivos de hasta 5 MB, y las fotos de un móvil o una cámara recientes pueden pesar más. Añade tu imagen y descarga un archivo de menos de 5 MB (5 000 000 bytes) que se sigue viendo nítido.",
+    "intro": "Los servicios de correo, los formularios de solicitud y las páginas de carga suelen aceptar archivos de hasta 5 MB, y las fotos de un móvil o una cámara recientes pueden pesar más. Añade tu imagen y descarga un archivo de menos de 5 MB que se sigue viendo nítido.",
     "blurb": "Imagen de menos de 5 MB para correo y cargas.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Mantén el límite de 5 MB",
-        "text": "5 MB ya viene seleccionado. La herramienta lo cuenta como 5 000 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 5000 KB como en los que cuentan 5120 KB."
+        "text": "5 MB ya viene seleccionado. Obtienes un archivo de exactamente 5 MB (5.242.880 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Qué significan 5 MB para una foto",
     "details": [
-      "Cinco megabytes son 5000 kilobytes. Un JPG de ese peso puede contener una foto de unos 4000 por 3000 píxeles con muy buen detalle, según la imagen, más de lo que muestra casi cualquier pantalla.",
+      "Cinco megabytes son 5120 kilobytes. Un JPG de ese peso puede contener una foto de unos 4000 por 3000 píxeles con muy buen detalle, según la imagen, más de lo que muestra casi cualquier pantalla.",
       "La herramienta prueba la mayor calidad que cabe y te muestra el tamaño exacto del resultado antes de descargar. Solo reduce el tamaño en píxeles cuando no se puede llegar al límite únicamente con la calidad."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "¿5 MB es lo mismo que 5120 KB?",
-          "a": "En algunos sistemas un megabyte cuenta como 1024 kilobytes y en otros como 1000. La herramienta usa el valor menor (5000 KB, o 5 000 000 bytes), así que el archivo pasa en ambos."
+          "a": "Los ordenadores suelen contar 1 MB como 1.024 KB, igual que la opción de tamaño exacto, así que tu ordenador muestra 5 MB. Algunas webs cuentan 1.000 KB; si la tuya rechaza el archivo, desactiva la opción y quedará por debajo de 5.000.000 bytes."
         },
         {
           "q": "¿La imagen se hace más pequeña en píxeles?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Mantén el límite de 15 KB",
-        "text": "15 KB ya viene seleccionado. La herramienta lo cuenta como 15 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 1 KB como 1000 bytes como en los que lo cuentan como 1024."
+        "text": "15 KB ya viene seleccionado. Obtienes un archivo de exactamente 15 KB (15.360 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Mantén el límite de 25 KB",
-        "text": "25 KB ya viene seleccionado. La herramienta lo cuenta como 25 000 bytes, así que el archivo pasa tanto en los sistemas que cuentan 1 KB como 1000 bytes como en los que lo cuentan como 1024."
+        "text": "25 KB ya viene seleccionado. Obtienes un archivo de exactamente 25 KB (25.600 bytes), el tamaño que muestra tu ordenador. Si un formulario aún lo considera demasiado grande, desactiva «Que el archivo tenga exactamente este tamaño»."
       },
       {
         "title": "Redimensiona y descarga",

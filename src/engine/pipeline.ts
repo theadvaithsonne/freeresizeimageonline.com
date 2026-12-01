@@ -1,9 +1,10 @@
 import { hasTransparency } from './alpha';
-import { decodeImage } from './decode';
+import { decodeImage, isHeic } from './decode';
 import { blobWithDpi } from './dpi';
 import type { Encoder } from './encoder';
 import { planResize } from './geometry';
 import { formatFromMime, outputName } from './naming';
+import { PAD_OVERHEAD, padBlobToSize } from './pad';
 import { resample, scalePlan } from './resample';
 import { fitToTargetSize } from './target-size';
 import { EngineError, type OutputFormat, type ProcessResult, type ResizeOptions } from './types';
@@ -33,12 +34,12 @@ function hasAlpha(bitmap: ImageBitmap): boolean {
 
 /**
  * "Same as original" keeps JPG, PNG and WebP. Other types cannot be written, so: GIF becomes PNG (flat graphics),
- * and BMP / AVIF become JPG when they are plain photos (much smaller than PNG) or PNG when they have transparency.
+ * and BMP / AVIF / HEIC become JPG when they are plain photos (much smaller than PNG) or PNG when they have transparency.
  */
 function chooseFormat(file: File, bitmap: ImageBitmap, requested: ResizeOptions['format']): OutputFormat {
   if (requested !== 'original') return requested;
   const base = formatFromMime(file.type);
-  if (base === 'png' && /^image\/(bmp|x-ms-bmp|avif)$/i.test(file.type)) {
+  if (base === 'png' && (isHeic(file) || /^image\/(bmp|x-ms-bmp|avif)$/i.test(file.type))) {
     return hasAlpha(bitmap) ? 'png' : 'jpeg';
   }
   return base;
@@ -72,7 +73,7 @@ export async function processImage(
       if (scale === loadedScale) return;
       throwIfCancelled(signal);
       const scaled = scalePlan(plan, scale);
-      const pixels = await resample(bitmap, scaled);
+      const pixels = await resample(bitmap, scaled, options.sharpPixels);
       await encoder.setImage(pixels, flattenOn);
       loadedScale = scale;
       finalWidth = scaled.outW;
@@ -104,10 +105,18 @@ export async function processImage(
         const ratio = expectedBytes / options.targetBytes;
         if (ratio > 6) startScale = Math.min(1, Math.sqrt(1 / (ratio * 0.3)) * 1.5);
       }
+      // An exact size is reached by encoding at most a few bytes under it and filling up the rest (pad.ts).
+      const exact = !!options.exactSize;
+      const limit = exact ? Math.max(1, options.targetBytes - PAD_OVERHEAD[format]) : options.targetBytes;
+      // A pixel size the visitor chose is never shrunk to meet the limit; only the quality goes down, further if needed.
+      const fixed = !!options.keepDimensions;
       const target = await fitToTargetSize({
-        targetBytes: options.targetBytes,
+        targetBytes: limit,
         qualityAdjustable: format !== 'png',
-        startScale,
+        startScale: fixed ? 1 : startScale,
+        ...(fixed ? { minScale: 1, minQuality: 0.02 } : {}),
+        // the final size is given, so spare room goes into quality
+        ...(exact ? { maxQuality: 1 } : {}),
         // PNG sizes are measured without the slow optimiser, then re-encoded once with it below.
         encode: async (q, s) => {
           await load(s);
@@ -121,6 +130,9 @@ export async function processImage(
       if (format === 'png') {
         const optimised = await encode(1, true);
         if (optimised.size < blob.size) blob = optimised.blob;
+      }
+      if (exact && blob.size <= limit) {
+        blob = (await padBlobToSize(blob, format, options.targetBytes, finalWidth, finalHeight)) ?? blob;
       }
       result.blob = blob;
       result.quality = format === 'png' ? undefined : target.quality;

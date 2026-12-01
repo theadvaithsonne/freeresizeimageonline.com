@@ -17,8 +17,11 @@ interface Props {
   dpi?: number;
   /** Resize mode to preselect (convert/compress pages start on "keep size"). */
   mode?: 'dimensions' | 'percent' | 'keep';
+  /** Buttons with common pixel sizes under Width and Height (the "resize in pixels" page). */
+  popular?: boolean;
 }
-const { lang, preset, format = 'original', unit, dpi, mode } = Astro.props;
+const { lang, preset, format = 'original', unit, dpi, mode, popular = false } = Astro.props;
+const POPULAR_SIZES = ['200x200', '200x230', '600x600', '1080x1080', '1280x720', '1920x1080'];
 
 const words = subtree(lang, 'tool.presets.words') as Record<string, string>;
 const groups = PRESET_GROUPS.map((g) => ({
@@ -132,6 +135,18 @@ const clientData = {
           <label for="opt-dpi">{t(lang, 'tool.options.dpi')}</label>
           <input id="opt-dpi" type="number" inputmode="numeric" min="30" max="1200" value="300" data-dpi />
         </div>
+        {
+          popular && (
+            <div class="sizes" role="group" aria-label={t(lang, 'tool.options.popular')}>
+              <span class="sizes__label">{t(lang, 'tool.options.popular')}</span>
+              {POPULAR_SIZES.map((size) => (
+                <button type="button" class="sizes__chip" data-popular={size} dir="ltr">
+                  {size.replace('x', ' × ')}
+                </button>
+              ))}
+            </div>
+          )
+        }
         <label class="check"><input type="checkbox" checked data-lock /><span>{t(lang, 'tool.options.lock')}</span></label>
         <div class="field" data-fit-field hidden>
           <label for="opt-fit">{t(lang, 'tool.options.fit')}</label>
@@ -168,6 +183,8 @@ const clientData = {
             <option value="MB">MB</option>
           </select>
         </div>
+        <label class="check" data-exact-row hidden><input type="checkbox" checked data-exact /><span>{t(lang, 'tool.options.exact')}</span></label>
+        <p class="field__note" data-exact-note hidden>{t(lang, 'tool.options.exactNote')}</p>
         <p class="field__note" data-target-note hidden>{t(lang, 'tool.options.targetNote')}</p>
       </div>
 
@@ -186,6 +203,7 @@ const clientData = {
             <input id="opt-quality" type="range" min="10" max="100" value="85" data-quality />
             <p class="field__note">{t(lang, 'tool.options.qualityNote')}</p>
           </div>
+          <label class="check"><input type="checkbox" data-sharp /><span>{t(lang, 'tool.options.sharp')}</span></label>
           <div class="field">
             <label for="opt-file-dpi">{t(lang, 'tool.options.fileDpi')}</label>
             <input id="opt-file-dpi" type="number" inputmode="numeric" min="1" max="2400" step="1" placeholder="300" data-file-dpi />
@@ -1064,6 +1082,33 @@ const clientData = {
     color: var(--text-strong);
     cursor: pointer;
     min-height: 2.75rem;
+  }
+  .sizes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .sizes__label {
+    flex: 0 0 100%;
+    font-size: var(--step--1);
+    color: var(--text-muted);
+  }
+  .sizes__chip {
+    min-height: 44px;
+    padding: 6px 14px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    font: inherit;
+    font-size: var(--step--1);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .sizes__chip:hover {
+    border-color: var(--accent);
+    background: var(--brand-soft);
   }
   .check input {
     flex: none;

@@ -161,7 +161,7 @@
     "tips": [
       "Use JPG. It compresses photos much better than PNG at the same dimensions.",
       "If the result looks blurry, raise the limit a little or crop away empty edges before resizing.",
-      "Some portals count 1 KB as 1,000 bytes and some as 1,024. This tool stays under the smaller number, so your file passes either way.",
+      "Some portals count 1 KB as 1,000 bytes and some as 1,024. The exact-size option counts 1,024, as your computer does; turn it off to stay under the smaller number.",
       "Check the required dimensions as well. Some portals need both a size in pixels and a limit in KB."
     ],
     "faq": {
@@ -183,7 +183,7 @@
     "blurb": "Reduce a photo to an exact file size in KB.",
     "detailsTitle": "How the file size limit works",
     "details": [
-      "When you set a limit, the tool tries the highest JPG or WebP quality that keeps the file under it. If the limit is very small, it also makes the picture smaller, in small steps, until it fits. You see the final size in KB before you download.",
+      "When you set a limit, the tool tries the highest JPG or WebP quality that fits, and with the exact-size option on, the file is then made exactly that size. If the limit is very small, it also makes the picture smaller, in small steps, until it fits. You see the final size in KB before you download.",
       "Common limits are 20 KB for signatures and small photos, 50 KB and 100 KB for passport photos and application forms, and 200 KB to 500 KB for visa and KYC uploads. There are dedicated pages for 20 KB, 50 KB, 100 KB and 200 KB."
     ]
   },
@@ -436,7 +436,7 @@
     "title": "Resize Image to 20KB Online - Free Photo Resizer",
     "description": "Resize image to 20KB online free: reduce a photo or signature to 20 KB or less in your browser. No signup, and your image never leaves your device.",
     "h1": "Resize image to 20 KB",
-    "intro": "A 20 KB limit is common for small passport photos and signatures on exam, job and government forms. Add your picture and the tool lowers the quality step by step, and makes the picture smaller only if it has to, until the file is under 20 KB (20,000 bytes).",
+    "intro": "A 20 KB limit is common for small passport photos and signatures on exam, job and government forms. Add your picture and the tool lowers the quality step by step, and makes the picture smaller only if it has to, until it fits, then saves it at exactly 20 KB.",
     "blurb": "Get a photo or signature under 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "Is 20 KB the same as 20,000 bytes?",
-          "a": "Here it is. Some systems count 1 KB as 1,024 bytes, so a file under 20,000 bytes is under the limit either way."
+          "a": "Your computer counts 1 KB as 1,024 bytes, so this tool makes a 20 KB file of 20,480 bytes. Some websites count 20,000 bytes; if yours rejects the file, turn off the exact-size option and it stays under 20,000 bytes."
         },
         {
           "q": "Can I use this for a signature?",
@@ -489,7 +489,7 @@
     "title": "Resize Image to 50KB Online - Free Photo Resizer",
     "description": "Resize image to 50KB online free: compress a photo to 50 KB or less for exam forms, job portals and ID uploads. No signup, private, in your browser.",
     "h1": "Resize image to 50 KB",
-    "intro": "50 KB is one of the most requested limits for passport-size photos on online application forms. This page sets the limit for you: add your photo and download a JPG under 50 KB (50,000 bytes) that still looks sharp.",
+    "intro": "50 KB is one of the most requested limits for passport-size photos on online application forms. This page sets the limit for you: add your photo and download a JPG of exactly 50 KB that still looks sharp.",
     "blurb": "Get a photo under 50 KB for forms and portals.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Resize Image to 100KB Online - Free Image Compressor",
     "description": "Resize image to 100KB online free: reduce an image to 100 KB or less for job applications, KYC and document uploads. No signup, and fully private.",
     "h1": "Resize image to 100 KB",
-    "intro": "100 KB is a common limit for application photos, scanned IDs and profile pictures. Add your image and get a JPG under 100 KB (100,000 bytes) with the highest quality that fits.",
+    "intro": "100 KB is a common limit for application photos, scanned IDs and profile pictures. Add your image and get a JPG of exactly 100 KB with the highest quality that fits.",
     "blurb": "Get an image under 100 KB for applications and KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Resize Image to 200KB Online - Free Image Compressor",
     "description": "Resize image to 200KB online free: compress an image to 200 KB or less for visa, KYC and government uploads. No signup, and it runs in your browser.",
     "h1": "Resize image to 200 KB",
-    "intro": "200 KB is a typical upper limit for visa photos, KYC documents and government uploads. Add your image and download a JPG under 200 KB (200,000 bytes) that keeps as much detail as possible.",
+    "intro": "200 KB is a typical upper limit for visa photos, KYC documents and government uploads. Add your image and download a JPG of exactly 200 KB that keeps as much detail as possible.",
     "blurb": "Get an image under 200 KB for visa and government uploads.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Resize Image to 10KB Online - Free Photo Resizer",
     "description": "Resize image to 10KB online free: shrink a photo or signature to 10 KB or less in your browser. No signup, no upload, and your image stays private.",
     "h1": "Resize image to 10 KB",
-    "intro": "10 KB is a very small limit, common for signatures, thumbnails and small photo fields on application forms. This page sets the 10 KB limit for you: add your picture and download a JPG under 10 KB (10,000 bytes).",
+    "intro": "10 KB is a very small limit, common for signatures, thumbnails and small photo fields on application forms. This page sets the 10 KB limit for you: add your picture and download a JPG of exactly 10 KB.",
     "blurb": "Get a signature or small photo under 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Resize Image to 30KB Online - Free Photo Resizer",
     "description": "Resize image to 30KB online free: compress a photo or signature to 30 KB or less for forms and exam portals. No signup, and it stays on your device.",
     "h1": "Resize image to 30 KB",
-    "intro": "A 30 KB limit is common on exam, job and government application forms, where the photo and the signature are uploaded in separate fields. This page sets the limit for you: add your picture and download a JPG under 30 KB (30,000 bytes).",
+    "intro": "A 30 KB limit is common on exam, job and government application forms, where the photo and the signature are uploaded in separate fields. This page sets the limit for you: add your picture and download a JPG of exactly 30 KB.",
     "blurb": "Get a photo under 30 KB for application forms.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Resize Image to 500KB Online - Free Image Compressor",
     "description": "Resize image to 500KB online free: compress a photo to 500 KB or less for email, job applications and uploads, and keep it sharp. No signup, private.",
     "h1": "Resize image to 500 KB",
-    "intro": "500 KB is a common limit for email attachments, job applications and upload forms that still want a good-looking picture. This page sets the limit for you: add your image and download a file under 500 KB (500,000 bytes) that stays sharp.",
+    "intro": "500 KB is a common limit for email attachments, job applications and upload forms that still want a good-looking picture. This page sets the limit for you: add your image and download a file of exactly 500 KB that stays sharp.",
     "blurb": "Get an image under 500 KB and keep it sharp.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Resize Image to 1MB Online - Free Image Compressor",
     "description": "Resize image to 1MB online free: reduce a photo to 1 MB or less for email, forms and uploads without visible loss. No signup, and it stays on your device.",
     "h1": "Resize image to 1 MB",
-    "intro": "A 1 MB limit is common on email services, application forms and websites that accept photo uploads. This page sets the limit for you: add your image and download a file under 1 MB (1,000,000 bytes) that still looks sharp.",
+    "intro": "A 1 MB limit is common on email services, application forms and websites that accept photo uploads. This page sets the limit for you: add your image and download a file of exactly 1 MB that still looks sharp.",
     "blurb": "Get an image under 1 MB for email and uploads.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Keep the 1 MB limit",
-        "text": "1 MB is preselected. The tool counts it as 1,000,000 bytes, so the file passes on systems that count 1,000 KB and on those that count 1,024 KB."
+        "text": "1 MB is selected, and the file you download is exactly 1 MB (1,048,576 bytes). For a site that counts 1,000,000 bytes, untick the exact-size box."
       },
       {
         "title": "Resize and download",
@@ -1044,15 +1044,15 @@
     ],
     "tipsTitle": "Tips for staying under 1 MB",
     "tips": [
-      "Phone photos are often 3 to 8 MB. Reducing the pixel size a little, for example to 2000 pixels wide, brings them under 1 MB with almost no visible loss.",
-      "Photos fit into 1 MB best as JPG or WebP. A photo saved as PNG is usually several times larger.",
-      "To send many photos by email, add them all at once and download the ZIP file.",
-      "Screenshots and logos are better as PNG: they are small already and keep sharp edges."
+      "Phone photos are often several MB; a width of about 2000 to 3000 pixels keeps them looking sharp at 1 MB.",
+      "For a document, crop away the table around it first.",
+      "Choose JPG or WebP for photos; screenshots saved as PNG are often small already.",
+      "To send many photos by email, add them all at once and download the ZIP file."
     ],
     "detailsTitle": "What 1 MB means for a photo",
     "details": [
-      "One megabyte is 1,000 kilobytes. A JPG of 1 MB can hold a photo of about 2000 by 1500 pixels with good detail, which is more than most screens show. That is why 1 MB is a popular limit: small enough to send, large enough to look good.",
-      "The tool tries the highest quality that fits and shows you the exact result size before you download. If a form wants a smaller file, choose a lower limit and run it again."
+      "One megabyte is 1,024 kilobytes on your computer. A JPG of 1 MB can hold a large, detailed photo, which is why 1 MB is a popular limit for email and application uploads.",
+      "Several 1 MB pictures usually fit in one email, where a few original phone photos might not."
     ],
     "faq": {
       "items": [
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "Is 1 MB the same as 1,024 KB?",
-          "a": "On some systems a megabyte counts as 1,024 kilobytes, on others as 1,000. The tool uses the smaller value (1,000 KB, or 1,000,000 bytes), so the file passes on both."
+          "a": "Computers usually count 1 MB as 1,024 KB, and so does the exact-size option, so your computer shows 1 MB. Some websites count 1,000 KB; if yours rejects the file, turn the option off and it stays under 1,000,000 bytes."
         },
         {
           "q": "Does the picture get smaller in pixels?",
@@ -1291,7 +1291,7 @@
     "title": "Resize Image to 300KB Online - Free Image Compressor",
     "description": "Resize image to 300KB online free: reduce a photo to 300 KB or less for forms and uploads, keeping it sharp. No signup, and it stays on your device.",
     "h1": "Resize image to 300 KB",
-    "intro": "Many application forms, exam portals and websites ask for a photo of at most 300 KB. This page sets that limit for you: add your image and download a file under 300 KB that still looks clear.",
+    "intro": "Many application forms, exam portals and websites ask for a photo of at most 300 KB. This page sets that limit for you: add your image and download a file of exactly 300 KB that still looks clear.",
     "blurb": "Get an image under 300 KB for forms and uploads.",
     "steps": [
       {
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Keep the 300 KB limit",
-        "text": "300 KB is preselected. The tool counts it as 300,000 bytes, so the file passes on systems that count 1 KB as 1,000 bytes and on those that count 1,024."
+        "text": "The 300 KB value is chosen already. Your download is exactly 300 KB (307,200 bytes), or stays under 300,000 bytes with the exact-size box off."
       },
       {
         "title": "Resize and download",
@@ -1309,15 +1309,15 @@
     ],
     "tipsTitle": "Tips for staying under 300 KB",
     "tips": [
-      "Choose JPG for photos. A photo saved as PNG is usually several times larger for the same picture.",
-      "If the form also asks for exact pixel sizes, set the width and height first, then keep the 300 KB limit on.",
-      "A phone photo of 4000 pixels wide does not fit 300 KB at high quality. Let the tool lower the pixel size a little for a sharper result than quality alone would give.",
-      "Add several photos at once to resize them all with the same limit, then download one ZIP file."
+      "Use about 1920 pixels wide for a full-screen picture and about 1200 for a blog post.",
+      "Photos are best as JPG or WebP; logos with transparent parts need PNG or WebP.",
+      "Compare the result with the original before replacing a picture on your site.",
+      "If a form wants JPG, choose that format before resizing."
     ],
-    "detailsTitle": "What 300 KB means for a photo",
+    "detailsTitle": "What 300 KB is good for",
     "details": [
-      "Three hundred kilobytes is a bit less than a third of a megabyte. A JPG of that size can hold a photo of roughly 1500 by 1000 pixels with good detail, depending on the picture. That is plenty for a form, an ID upload or a web page.",
-      "The tool tries the highest quality that fits and shows you the exact result size before you download. If the form wants a smaller file, choose a lower limit such as 200 KB or 100 KB and run it again."
+      "300 KB suits banners, wallpapers and article pictures that fill a laptop screen, and the quality can usually stay high.",
+      "When you send several such pictures, a ZIP keeps them together in one attachment."
     ],
     "faq": {
       "items": [
@@ -1327,11 +1327,11 @@
         },
         {
           "q": "Will the picture look worse?",
-          "a": "A little, because a smaller file holds less detail. The tool picks the best quality that still fits, so you get the sharpest picture under 300 KB."
+          "a": "Hardly. 300 KB leaves room for high quality on most pictures up to full-screen size."
         },
         {
           "q": "What if my file is already under 300 KB?",
-          "a": "Then it is already small enough. Only choose a lower limit if the form needs one."
+          "a": "It is already below that size. Resize it only if the form requires exactly 300 KB."
         },
         {
           "q": "Is my picture uploaded?",
@@ -1344,7 +1344,7 @@
     "title": "Resize Image to 2MB Online - Free Image Compressor",
     "description": "Resize image to 2MB online free: reduce a photo to 2 MB or less for email, forms and uploads with almost no visible loss. No signup, stays on your device.",
     "h1": "Resize image to 2 MB",
-    "intro": "Email services, application forms and upload pages often accept images up to 2 MB, and phone photos are usually bigger. Add your image and download a file under 2 MB (2,000,000 bytes) that still looks sharp.",
+    "intro": "Email services, application forms and upload pages often accept images up to 2 MB, and phone photos are usually bigger. Add your image and download a file of exactly 2 MB that still looks sharp.",
     "blurb": "Get an image under 2 MB for email and uploads.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Keep the 2 MB limit",
-        "text": "2 MB is preselected. The tool counts it as 2,000,000 bytes, so the file passes on systems that count 2,000 KB and on those that count 2,048 KB."
+        "text": "2 MB is already set. Your result is exactly 2 MB (2,097,152 bytes), or stays below 2,000,000 bytes if you untick the exact-size box."
       },
       {
         "title": "Resize and download",
@@ -1362,15 +1362,15 @@
     ],
     "tipsTitle": "Tips for staying under 2 MB",
     "tips": [
-      "Most modern phone photos are 3 to 10 MB. Two megabytes is usually reachable by lowering the quality a little, with no visible difference on a screen.",
-      "Photos fit best as JPG or WebP. A photo saved as PNG is usually several times larger.",
-      "To send many photos in one email, add them all at once and download the ZIP file.",
-      "Screenshots and logos are better as PNG: they are small already and keep sharp edges."
+      "Keep the full pixel size and let the quality do the work first.",
+      "For printing, keep enough pixels: 1800 × 1200 prints a 6 × 4 inch photo at 300 DPI.",
+      "Large PNG pictures shrink a lot when saved as JPG.",
+      "Resize a whole set in one go and download it together."
     ],
     "detailsTitle": "What 2 MB means for a photo",
     "details": [
-      "Two megabytes is 2,000 kilobytes. A JPG of that size can hold a photo of around 3000 by 2000 pixels with very good detail, depending on the picture, which is more than most screens show.",
-      "The tool tries the highest quality that fits and shows you the exact result size before you download. It lowers the pixel size only when the limit cannot be reached by quality alone."
+      "Two megabytes (2,048 KB) is generous: most phone photos reach it by lowering the quality slightly, with no difference you would notice on a screen.",
+      "It is a handy size for sharing a photo that someone may want to zoom into."
     ],
     "faq": {
       "items": [
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "Is 2 MB the same as 2,048 KB?",
-          "a": "On some systems a megabyte counts as 1,024 kilobytes, on others as 1,000. The tool uses the smaller value (2,000 KB, or 2,000,000 bytes), so the file passes on both."
+          "a": "Computers usually count 1 MB as 1,024 KB, and so does the exact-size option, so your computer shows 2 MB. Some websites count 1,000 KB; if yours rejects the file, turn the option off and it stays under 2,000,000 bytes."
         },
         {
           "q": "Does the picture get smaller in pixels?",
@@ -2046,7 +2046,7 @@
     "title": "Resize Image to 150KB Online - Free Image Compressor",
     "description": "Resize image to 150KB online free: reduce a photo to 150 KB or less for exam forms and portals, keeping it sharp. No signup, and it stays on your device.",
     "h1": "Resize image to 150 KB",
-    "intro": "Application forms, exam portals and job sites often ask for a photo of at most 150 KB. This page sets that limit for you: add your image and download a file under 150 KB that still looks clear.",
+    "intro": "Application forms, exam portals and job sites often ask for a photo of at most 150 KB. This page sets that limit for you: add your image and download a file of exactly 150 KB that still looks clear.",
     "blurb": "Get an image under 150 KB for forms and portals.",
     "steps": [
       {
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Keep the 150 KB limit",
-        "text": "150 KB is preselected. The tool counts it as 150,000 bytes, so the file passes on systems that count 1 KB as 1,000 bytes and on those that count 1,024."
+        "text": "150 KB is ready. The result is exactly 150 KB (153,600 bytes); untick the exact-size option if you would rather keep a small picture small."
       },
       {
         "title": "Resize and download",
@@ -2064,15 +2064,15 @@
     ],
     "tipsTitle": "Tips for staying under 150 KB",
     "tips": [
-      "Choose JPG for photos. The same photo saved as PNG is usually many times larger.",
-      "If the form asks for exact pixels as well, set the width and height first and keep the 150 KB limit on.",
-      "A portrait or ID photo of about 400 by 500 pixels fits into 150 KB with good detail. A large phone photo has to be made smaller in pixels to fit, and the tool does that for you.",
-      "To make the same limit for many photos, add them all at once and download the ZIP file."
+      "For a web page, set a width of about 1200 pixels together with the file size.",
+      "Resize all the pictures for one page together and download them as a ZIP.",
+      "Choose WebP if the site accepts it: it is usually smaller than JPG at similar quality.",
+      "Keep your original file and resize copies of it."
     ],
-    "detailsTitle": "What 150 KB means for a photo",
+    "detailsTitle": "150 KB for web pages and uploads",
     "details": [
-      "One hundred and fifty kilobytes is many times smaller than a typical phone photo. A JPG of this size can still hold a clear picture of a face or a document at a modest number of pixels, which is what forms and portals need.",
-      "The tool tries the highest quality that fits and shows you the exact result size before you download. If a form wants an even smaller file, choose a lower limit such as 100 KB or 50 KB and run it again."
+      "150 KB is a good target for pictures inside a web page or an online listing: clean on a phone screen and quick to load on mobile data.",
+      "For screenshots with small text, zoom into the result before you upload it."
     ],
     "faq": {
       "items": [
@@ -2082,11 +2082,11 @@
         },
         {
           "q": "Will the picture look worse?",
-          "a": "A little, because a smaller file holds less detail. The tool picks the best quality that still fits, so you get the sharpest picture under 150 KB."
+          "a": "Slightly. 150 KB has room for a good picture; if you see soft areas, use a smaller pixel size."
         },
         {
           "q": "What if my file is already under 150 KB?",
-          "a": "Then it is already small enough. Only choose a lower limit if the form needs one."
+          "a": "Then it already fits. Use the exact-size option only if an upload form asks for exactly 150 KB."
         },
         {
           "q": "Is my picture uploaded?",
@@ -2099,7 +2099,7 @@
     "title": "Resize Image to 5MB Online - Free Image Compressor",
     "description": "Resize image to 5MB online free: reduce a large photo to 5 MB or less for email, forms and uploads with almost no visible loss. No signup, stays on your device.",
     "h1": "Resize image to 5 MB",
-    "intro": "Email services, application forms and upload pages often accept files up to 5 MB, and photos from a recent phone or camera can be bigger. Add your image and download a file under 5 MB (5,000,000 bytes) that still looks sharp.",
+    "intro": "Email services, application forms and upload pages often accept files up to 5 MB, and photos from a recent phone or camera can be bigger. Add your image and download a file of exactly 5 MB that still looks sharp.",
     "blurb": "Get an image under 5 MB for email and uploads.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Keep the 5 MB limit",
-        "text": "5 MB is preselected. The tool counts it as 5,000,000 bytes, so the file passes on systems that count 5,000 KB and on those that count 5,120 KB."
+        "text": "5 MB is chosen. With the exact-size box on, the file is exactly 5 MB (5,242,880 bytes); with it off, the tool just keeps it under 5,000,000 bytes."
       },
       {
         "title": "Resize and download",
@@ -2117,15 +2117,15 @@
     ],
     "tipsTitle": "Tips for staying under 5 MB",
     "tips": [
-      "Photos from recent phones are often 5 to 15 MB. Getting under 5 MB usually only needs a small drop in quality, which you will not see on a screen.",
-      "Photos fit best as JPG or WebP. A photo saved as PNG is usually several times larger.",
-      "Screenshots and logos are better as PNG: they are small already and keep sharp edges.",
-      "To send many photos in one email, add them all at once and download the ZIP file."
+      "For email, untick the exact-size box so that small pictures stay small.",
+      "Scans saved as PNG can be huge; JPG at high quality is usually far smaller.",
+      "Check the pixel size of the result before printing it large.",
+      "Add a whole folder of photos at once: each gets the same size."
     ],
     "detailsTitle": "What 5 MB means for a photo",
     "details": [
-      "Five megabytes is 5,000 kilobytes. A JPG of that size can hold a photo of 4000 by 3000 pixels with very good detail, depending on the picture, which is more than almost any screen shows.",
-      "The tool tries the highest quality that fits and shows you the exact result size before you download. It lowers the pixel size only when the limit cannot be reached by quality alone."
+      "Five megabytes (5,120 KB) is usually enough to keep a phone photo at full size and high quality.",
+      "The limit matters mostly for camera files, scans and panoramas that start much larger."
     ],
     "faq": {
       "items": [
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "Is 5 MB the same as 5,120 KB?",
-          "a": "On some systems a megabyte counts as 1,024 kilobytes, on others as 1,000. The tool uses the smaller value (5,000 KB, or 5,000,000 bytes), so the file passes on both."
+          "a": "Computers usually count 1 MB as 1,024 KB, and so does the exact-size option, so your computer shows 5 MB. Some websites count 1,000 KB; if yours rejects the file, turn the option off and it stays under 5,000,000 bytes."
         },
         {
           "q": "Does the picture get smaller in pixels?",
@@ -2152,7 +2152,7 @@
     "title": "Resize Image to 15KB Online - Free Image Compressor",
     "description": "Resize image to 15KB online free: reduce a photo or signature to 15 KB or less for strict upload forms, keeping it as clear as possible. No signup, no upload.",
     "h1": "Resize image to 15 KB",
-    "intro": "Some forms accept only very small pictures, such as a signature or a stamp-size photo of 15 KB. This page sets that limit for you: add your image and download a file under 15 KB that is still readable.",
+    "intro": "Some forms accept only very small pictures, such as a signature or a stamp-size photo of 15 KB. This page sets that limit for you: add your image and download a file of exactly 15 KB that is still readable.",
     "blurb": "Get a tiny image under 15 KB for strict forms.",
     "steps": [
       {
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Keep the 15 KB limit",
-        "text": "15 KB is preselected. The tool counts it as 15,000 bytes, so the file passes on systems that count 1 KB as 1,000 bytes and on those that count 1,024."
+        "text": "The 15 KB box is already filled in. Your file comes out at exactly 15 KB (15,360 bytes). If a portal still calls it too large, untick “Make the file exactly this size” to stay below 15,000 bytes."
       },
       {
         "title": "Resize and download",
@@ -2170,10 +2170,10 @@
     ],
     "tipsTitle": "Tips for staying under 15 KB",
     "tips": [
-      "15 KB is very small. The tool lowers the quality and, when needed, the number of pixels, so the picture ends up small on screen but readable.",
-      "For a signature, use a white background and dark ink. Plain pictures compress much better than busy ones.",
-      "If the form also asks for exact pixels, set the width and height first and keep the 15 KB limit on.",
-      "Choose JPG. A PNG cannot be made smaller to fit a limit."
+      "Sign with a dark pen on plain white paper: a clean background is what keeps a signature sharp at 15 KB.",
+      "Crop close to the ink before resizing, so no bytes are spent on empty paper.",
+      "If your form also gives pixels, type them first: the tool keeps them and changes only the quality.",
+      "Use JPG. A photo saved as PNG rarely gets this small without becoming tiny."
     ],
     "detailsTitle": "What 15 KB means for a picture",
     "details": [
@@ -2205,7 +2205,7 @@
     "title": "Resize Image to 25KB Online - Free Image Compressor",
     "description": "Resize image to 25KB online free: reduce a photo or signature to 25 KB or less for forms and portals, keeping it clear. No signup, stays on your device.",
     "h1": "Resize image to 25 KB",
-    "intro": "Forms and portals that need a small photo or signature often set the limit at 25 KB. This page sets it for you: add your image and download a file under 25 KB that still looks clear.",
+    "intro": "Forms and portals that need a small photo or signature often set the limit at 25 KB. This page sets it for you: add your image and download a file of exactly 25 KB that still looks clear.",
     "blurb": "Get an image under 25 KB for forms and portals.",
     "steps": [
       {
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Keep the 25 KB limit",
-        "text": "25 KB is preselected. The tool counts it as 25,000 bytes, so the file passes on systems that count 1 KB as 1,000 bytes and on those that count 1,024."
+        "text": "25 KB is set for you, and the download is exactly 25 KB (25,600 bytes) as your computer counts it. For a form that counts in thousands, untick the exact-size box to stay under 25,000 bytes."
       },
       {
         "title": "Resize and download",
@@ -2223,15 +2223,15 @@
     ],
     "tipsTitle": "Tips for staying under 25 KB",
     "tips": [
-      "A small passport-style photo of about 200 by 250 pixels usually fits into 25 KB. A big phone photo has to be made smaller in pixels, which the tool does for you.",
-      "For a signature, use a white background and dark ink. Plain pictures compress much better than busy ones.",
-      "If the form also asks for exact pixels, set the width and height first and keep the 25 KB limit on.",
-      "Choose JPG. A PNG cannot be made smaller to fit a limit."
+      "Take the photo against a plain wall in daylight: it compresses better than a busy room.",
+      "Crop to head and shoulders first, so the pixels you keep are the ones that matter.",
+      "Type the form’s width and height if it gives them: both rules are met in one step.",
+      "If the face looks blocky, use fewer pixels rather than a lower quality."
     ],
-    "detailsTitle": "What 25 KB means for a picture",
+    "detailsTitle": "A 25 KB photo for forms",
     "details": [
-      "Twenty-five kilobytes is a very small file, more than a hundred times smaller than a typical phone photo. A JPG of this size can still hold a clear face or signature at a small number of pixels, which is what these forms check.",
-      "The tool tries the highest quality that fits and shows you the exact result size before you download. If a form needs an even smaller file, choose 20 KB or 15 KB and run it again."
+      "At 25 KB there is room for a clear head-and-shoulders photo at form size, as long as the picture is not also very large in pixels.",
+      "Plain, evenly lit backgrounds need fewer bytes than patterned ones, which leaves more of the 25 KB for the face."
     ],
     "faq": {
       "items": [
@@ -2245,7 +2245,7 @@
         },
         {
           "q": "What if my file is already under 25 KB?",
-          "a": "Then it is already small enough. Only choose a lower limit if the form needs one."
+          "a": "It already fits. Resize it only if the form wants exactly 25 KB: the exact-size option then fills the file up without changing the picture."
         },
         {
           "q": "Is my picture uploaded?",

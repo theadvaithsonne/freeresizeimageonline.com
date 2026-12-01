@@ -9,6 +9,8 @@ import PdfTool from '../tool/PdfTool.astro';
 import CalcTool from '../tool/CalcTool.astro';
 import Sections from './Sections.astro';
 import SizeTable from './SizeTable.astro';
+import Extras from './Extras.astro';
+import { extraSections } from '../../content/extras';
 import PaperTable from './PaperTable.astro';
 import { SITE } from '../../config/site';
 import { getLanguage, list, localizedPath, t, type MessageKey } from '../../i18n';
@@ -86,7 +88,7 @@ const breadcrumbLd = {
 
   {tool === 'pdf' && <PdfTool lang={lang} />}
   {tool === 'calc' && <CalcTool lang={lang} from={calcFrom} to={calcTo} dpi={dpi} />}
-  {tool === 'resizer' && <ResizerTool lang={lang} preset={preset} format={format} unit={unit} dpi={dpi} mode={mode} />}
+  {tool === 'resizer' && <ResizerTool lang={lang} preset={preset} format={format} unit={unit} dpi={dpi} mode={mode} popular={pageKey === 'pixels'} />}
 
   <Sections
     lang={lang}
@@ -101,6 +103,7 @@ const breadcrumbLd = {
     currentKey={pageKey}
     inlineAd
   >
+    <Extras slot="after" lang={lang} sections={extraSections(lang, pageKey)} />
     {
       table && (
         <section class="block">

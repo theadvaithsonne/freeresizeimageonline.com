@@ -161,7 +161,7 @@
     "tips": [
       "Hãy dùng JPG. Với cùng kích thước, JPG nén ảnh chụp tốt hơn PNG rất nhiều.",
       "Nếu kết quả bị mờ, hãy nâng giới hạn lên một chút hoặc cắt bỏ phần viền trống trước khi đổi kích thước.",
-      "Một số cổng tính 1 KB là 1.000 byte, một số khác tính là 1.024 byte. Công cụ này giữ tệp dưới con số nhỏ hơn, nên tệp của bạn đạt yêu cầu ở cả hai cách tính.",
+      "Một số cổng tính 1 KB là 1.000 byte, số khác là 1.024. Tùy chọn dung lượng chính xác tính 1.024 như máy tính của bạn; tắt đi để luôn thấp hơn con số nhỏ hơn.",
       "Hãy kiểm tra cả kích thước yêu cầu. Một số cổng yêu cầu vừa kích thước pixel vừa giới hạn KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Giảm dung lượng ảnh xuống 20KB online - Miễn phí",
     "description": "Giảm dung lượng ảnh xuống 20KB online miễn phí: thu nhỏ ảnh hoặc chữ ký còn 20 KB trở xuống ngay trong trình duyệt. Không cần đăng ký, ảnh không rời thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống 20 KB",
-    "intro": "Giới hạn 20 KB thường gặp với ảnh thẻ cỡ nhỏ và chữ ký trong biểu mẫu thi tuyển, tuyển dụng và hồ sơ hành chính. Bạn chỉ cần thêm ảnh, công cụ sẽ hạ chất lượng từng bước và chỉ thu nhỏ ảnh khi thật sự cần, cho đến khi tệp nhỏ hơn 20 KB (20.000 byte).",
+    "intro": "Giới hạn 20 KB thường gặp với ảnh thẻ cỡ nhỏ và chữ ký trong biểu mẫu thi tuyển, tuyển dụng và hồ sơ hành chính. Bạn chỉ cần thêm ảnh, công cụ sẽ hạ chất lượng từng bước và chỉ thu nhỏ ảnh khi thật sự cần, cho đến khi tệp nhỏ hơn 20 KB.",
     "blurb": "Đưa ảnh hoặc chữ ký xuống dưới 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "20 KB có bằng 20.000 byte không?",
-          "a": "Ở đây thì có. Một số hệ thống tính 1 KB là 1.024 byte, nên tệp nhỏ hơn 20.000 byte sẽ đạt giới hạn theo cả hai cách tính."
+          "a": "Máy tính của bạn tính 1 KB là 1.024 byte, nên công cụ tạo tệp 20 KB gồm 20.480 byte. Một số trang tính 20.000 byte; nếu bị từ chối, hãy tắt dung lượng chính xác và tệp sẽ dưới 20.000 byte."
         },
         {
           "q": "Tôi có dùng được cho chữ ký không?",
@@ -489,7 +489,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 50KB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh dưới 50KB online miễn phí: nén ảnh JPG còn 50 KB trở xuống cho biểu mẫu thi, cổng tuyển dụng, tải giấy tờ. Không cần đăng ký, riêng tư.",
     "h1": "Giảm dung lượng ảnh xuống dưới 50 KB",
-    "intro": "50 KB là một trong những giới hạn được yêu cầu nhiều nhất cho ảnh thẻ cỡ hộ chiếu trên các biểu mẫu đăng ký online. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp JPG dưới 50 KB (50.000 byte) mà vẫn rõ nét.",
+    "intro": "50 KB là một trong những giới hạn được yêu cầu nhiều nhất cho ảnh thẻ cỡ hộ chiếu trên các biểu mẫu đăng ký online. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp JPG dưới 50 KB mà vẫn rõ nét.",
     "blurb": "Đưa ảnh xuống dưới 50 KB cho biểu mẫu và cổng thông tin.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 100KB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh xuống dưới 100KB online miễn phí, nén ảnh JPG dưới 100 KB để nộp hồ sơ xin việc, KYC, tải tài liệu. Không cần đăng ký, ảnh riêng tư.",
     "h1": "Giảm dung lượng ảnh xuống dưới 100 KB",
-    "intro": "100 KB là giới hạn thường gặp với ảnh hồ sơ, bản quét giấy tờ tùy thân và ảnh đại diện. Thêm ảnh của bạn để nhận tệp JPG dưới 100 KB (100.000 byte) với chất lượng cao nhất vẫn vừa giới hạn.",
+    "intro": "100 KB là giới hạn thường gặp với ảnh hồ sơ, bản quét giấy tờ tùy thân và ảnh đại diện. Thêm ảnh của bạn để nhận tệp JPG dưới 100 KB với chất lượng cao nhất vẫn vừa giới hạn.",
     "blurb": "Đưa ảnh xuống dưới 100 KB cho hồ sơ và KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 200KB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh dưới 200KB online miễn phí: nén ảnh JPG còn 200 KB trở xuống cho visa, KYC và cổng dịch vụ công. Không cần đăng ký, chạy trong trình duyệt.",
     "h1": "Giảm dung lượng ảnh xuống dưới 200 KB",
-    "intro": "200 KB là giới hạn trên thường gặp với ảnh visa, giấy tờ KYC và hồ sơ gửi cơ quan nhà nước. Thêm ảnh của bạn và tải về tệp JPG dưới 200 KB (200.000 byte) giữ được nhiều chi tiết nhất có thể.",
+    "intro": "200 KB là giới hạn trên thường gặp với ảnh visa, giấy tờ KYC và hồ sơ gửi cơ quan nhà nước. Thêm ảnh của bạn và tải về tệp JPG dưới 200 KB giữ được nhiều chi tiết nhất có thể.",
     "blurb": "Đưa ảnh xuống dưới 200 KB cho visa và hồ sơ hành chính.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Giảm dung lượng ảnh xuống 10KB online - Miễn phí",
     "description": "Giảm dung lượng ảnh xuống 10KB online miễn phí: thu nhỏ ảnh hoặc chữ ký còn 10 KB trở xuống trong trình duyệt. Không cần đăng ký, không tải lên, ảnh riêng tư.",
     "h1": "Giảm dung lượng ảnh xuống 10 KB",
-    "intro": "10 KB là giới hạn rất nhỏ, thường gặp với chữ ký, ảnh thu nhỏ và các ô ảnh cỡ nhỏ trong biểu mẫu đăng ký. Trang này đặt sẵn giới hạn 10 KB cho bạn: thêm ảnh rồi tải về tệp JPG dưới 10 KB (10.000 byte).",
+    "intro": "10 KB là giới hạn rất nhỏ, thường gặp với chữ ký, ảnh thu nhỏ và các ô ảnh cỡ nhỏ trong biểu mẫu đăng ký. Trang này đặt sẵn giới hạn 10 KB cho bạn: thêm ảnh rồi tải về tệp JPG dưới 10 KB.",
     "blurb": "Đưa chữ ký hoặc ảnh nhỏ xuống dưới 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Giảm dung lượng ảnh xuống 30KB online - Miễn phí",
     "description": "Giảm dung lượng ảnh xuống 30KB online miễn phí: nén ảnh hoặc chữ ký còn 30 KB trở xuống cho biểu mẫu và cổng thi. Không cần đăng ký, ảnh không rời thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống 30 KB",
-    "intro": "Giới hạn 30 KB thường gặp trong biểu mẫu thi, tuyển dụng và hồ sơ hành chính, nơi ảnh và chữ ký được tải lên ở các ô riêng. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp JPG dưới 30 KB (30.000 byte).",
+    "intro": "Giới hạn 30 KB thường gặp trong biểu mẫu thi, tuyển dụng và hồ sơ hành chính, nơi ảnh và chữ ký được tải lên ở các ô riêng. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp JPG dưới 30 KB.",
     "blurb": "Đưa ảnh xuống dưới 30 KB cho biểu mẫu đăng ký.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 500KB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh dưới 500KB online miễn phí: nén ảnh JPG còn 500 KB trở xuống cho email, hồ sơ xin việc, tải lên mà vẫn nét. Không cần đăng ký, riêng tư.",
     "h1": "Giảm dung lượng ảnh xuống dưới 500 KB",
-    "intro": "500 KB là giới hạn thường gặp với tệp đính kèm email, hồ sơ xin việc và các biểu mẫu tải lên vẫn muốn ảnh đẹp. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp dưới 500 KB (500.000 byte) mà vẫn sắc nét.",
+    "intro": "500 KB là giới hạn thường gặp với tệp đính kèm email, hồ sơ xin việc và các biểu mẫu tải lên vẫn muốn ảnh đẹp. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp dưới 500 KB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 500 KB mà vẫn sắc nét.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 1MB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh xuống dưới 1MB online miễn phí: nén ảnh JPG dưới 1 MB cho email, biểu mẫu, tải lên mà vẫn nét. Không cần đăng ký, ảnh không rời thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống dưới 1 MB",
-    "intro": "Giới hạn 1 MB thường gặp ở dịch vụ email, biểu mẫu đăng ký và các website cho phép tải ảnh lên. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp dưới 1 MB (1.000.000 byte) mà vẫn sắc nét.",
+    "intro": "Giới hạn 1 MB thường gặp ở dịch vụ email, biểu mẫu đăng ký và các website cho phép tải ảnh lên. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp dưới 1 MB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 1 MB để gửi email và tải lên.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Giữ giới hạn 1 MB",
-        "text": "Mức 1 MB đã được chọn sẵn. Công cụ tính 1 MB là 1.000.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 1.000 KB lẫn hệ thống tính 1.024 KB."
+        "text": "1 MB đã được chọn sẵn. Bạn nhận tệp đúng 1 MB (1.048.576 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "1 MB nghĩa là gì với một bức ảnh",
     "details": [
-      "Một megabyte là 1.000 kilobyte. Một ảnh JPG 1 MB có thể chứa bức ảnh cỡ khoảng 2000 x 1500 pixel với nhiều chi tiết, nhiều hơn hầu hết màn hình hiển thị được. Đó là lý do 1 MB là giới hạn phổ biến: đủ nhỏ để gửi đi, đủ lớn để nhìn đẹp.",
+      "Một megabyte là 1.024 kilobyte. Một ảnh JPG 1 MB có thể chứa bức ảnh cỡ khoảng 2000 x 1500 pixel với nhiều chi tiết, nhiều hơn hầu hết màn hình hiển thị được. Đó là lý do 1 MB là giới hạn phổ biến: đủ nhỏ để gửi đi, đủ lớn để nhìn đẹp.",
       "Công cụ thử mức chất lượng cao nhất vẫn vừa giới hạn và cho bạn thấy dung lượng kết quả chính xác trước khi tải xuống. Nếu biểu mẫu cần tệp nhỏ hơn, hãy chọn giới hạn thấp hơn rồi chạy lại."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "1 MB có bằng 1.024 KB không?",
-          "a": "Một số hệ thống tính một megabyte là 1.024 kilobyte, số khác tính là 1.000. Công cụ dùng giá trị nhỏ hơn (1.000 KB, tức 1.000.000 byte), nên tệp đạt yêu cầu ở cả hai cách tính."
+          "a": "Máy tính thường tính 1 MB là 1.024 KB, tùy chọn dung lượng chính xác cũng vậy, nên máy hiển thị 1 MB. Một số trang web tính 1.000 KB; nếu trang của bạn từ chối tệp, hãy tắt tùy chọn và tệp sẽ dưới 1.000.000 byte."
         },
         {
           "q": "Ảnh có bị nhỏ đi về số pixel không?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Giữ giới hạn 300 KB",
-        "text": "Mức 300 KB đã được chọn sẵn. Công cụ tính mức đó là 300.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 1 KB là 1.000 byte lẫn hệ thống tính 1.024 byte."
+        "text": "300 KB đã được chọn sẵn. Bạn nhận tệp đúng 300 KB (307.200 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",
@@ -1344,7 +1344,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 2MB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh xuống dưới 2MB online miễn phí: nén ảnh JPG còn 2 MB trở xuống cho email, biểu mẫu, tải lên mà gần như không giảm nét. Không cần đăng ký.",
     "h1": "Giảm dung lượng ảnh xuống dưới 2 MB",
-    "intro": "Dịch vụ email, biểu mẫu đăng ký và trang tải lên thường chỉ nhận ảnh tối đa 2 MB, trong khi ảnh điện thoại thường nặng hơn. Thêm ảnh rồi tải về tệp dưới 2 MB (2.000.000 byte) mà vẫn sắc nét.",
+    "intro": "Dịch vụ email, biểu mẫu đăng ký và trang tải lên thường chỉ nhận ảnh tối đa 2 MB, trong khi ảnh điện thoại thường nặng hơn. Thêm ảnh rồi tải về tệp dưới 2 MB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 2 MB để gửi email và tải lên.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Giữ giới hạn 2 MB",
-        "text": "Mức 2 MB đã được chọn sẵn. Công cụ tính mức đó là 2.000.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 2.000 KB lẫn hệ thống tính 2.048 KB."
+        "text": "2 MB đã được chọn sẵn. Bạn nhận tệp đúng 2 MB (2.097.152 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "2 MB nghĩa là gì với một bức ảnh",
     "details": [
-      "Hai megabyte là 2.000 kilobyte. Một ảnh JPG cỡ đó có thể chứa bức ảnh khoảng 3000 x 2000 pixel với chi tiết rất tốt, tùy từng ảnh, nhiều hơn hầu hết màn hình hiển thị được.",
+      "Hai megabyte là 2.048 kilobyte. Một ảnh JPG cỡ đó có thể chứa bức ảnh khoảng 3000 x 2000 pixel với chi tiết rất tốt, tùy từng ảnh, nhiều hơn hầu hết màn hình hiển thị được.",
       "Công cụ thử mức chất lượng cao nhất vẫn vừa giới hạn và cho bạn thấy dung lượng kết quả chính xác trước khi tải xuống. Công cụ chỉ giảm số pixel khi không thể đạt giới hạn chỉ bằng cách hạ chất lượng."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "2 MB có bằng 2.048 KB không?",
-          "a": "Một số hệ thống tính một megabyte là 1.024 kilobyte, số khác tính là 1.000. Công cụ dùng giá trị nhỏ hơn (2.000 KB, tức 2.000.000 byte), nên tệp đạt yêu cầu ở cả hai cách tính."
+          "a": "Máy tính thường tính 1 MB là 1.024 KB, tùy chọn dung lượng chính xác cũng vậy, nên máy hiển thị 2 MB. Một số trang web tính 1.000 KB; nếu trang của bạn từ chối tệp, hãy tắt tùy chọn và tệp sẽ dưới 2.000.000 byte."
         },
         {
           "q": "Ảnh có bị nhỏ đi về số pixel không?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Giữ giới hạn 150 KB",
-        "text": "Mức 150 KB đã được chọn sẵn. Công cụ tính mức đó là 150.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 1 KB là 1.000 byte lẫn hệ thống tính 1.024 byte."
+        "text": "150 KB đã được chọn sẵn. Bạn nhận tệp đúng 150 KB (153.600 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",
@@ -2099,7 +2099,7 @@
     "title": "Giảm dung lượng ảnh xuống dưới 5MB - Nén ảnh online",
     "description": "Giảm dung lượng ảnh xuống dưới 5MB online miễn phí: nén ảnh JPG còn 5 MB trở xuống cho email, biểu mẫu, tải lên mà gần như không giảm nét. Không cần đăng ký.",
     "h1": "Giảm dung lượng ảnh xuống dưới 5 MB",
-    "intro": "Dịch vụ email, biểu mẫu đăng ký và trang tải lên thường chỉ nhận tệp tối đa 5 MB, trong khi ảnh từ điện thoại hay máy ảnh đời mới có thể nặng hơn. Thêm ảnh rồi tải về tệp dưới 5 MB (5.000.000 byte) mà vẫn sắc nét.",
+    "intro": "Dịch vụ email, biểu mẫu đăng ký và trang tải lên thường chỉ nhận tệp tối đa 5 MB, trong khi ảnh từ điện thoại hay máy ảnh đời mới có thể nặng hơn. Thêm ảnh rồi tải về tệp dưới 5 MB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 5 MB để gửi email và tải lên.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Giữ giới hạn 5 MB",
-        "text": "Mức 5 MB đã được chọn sẵn. Công cụ tính mức đó là 5.000.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 5.000 KB lẫn hệ thống tính 5.120 KB."
+        "text": "5 MB đã được chọn sẵn. Bạn nhận tệp đúng 5 MB (5.242.880 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "5 MB nghĩa là gì với một bức ảnh",
     "details": [
-      "Năm megabyte là 5.000 kilobyte. Một ảnh JPG cỡ đó có thể chứa bức ảnh khoảng 4000 × 3000 pixel với chi tiết rất tốt, tùy từng ảnh, nhiều hơn hầu hết màn hình hiển thị được.",
+      "Năm megabyte là 5.120 kilobyte. Một ảnh JPG cỡ đó có thể chứa bức ảnh khoảng 4000 × 3000 pixel với chi tiết rất tốt, tùy từng ảnh, nhiều hơn hầu hết màn hình hiển thị được.",
       "Công cụ thử mức chất lượng cao nhất vẫn vừa giới hạn và cho bạn thấy dung lượng kết quả chính xác trước khi tải xuống. Công cụ chỉ giảm số pixel khi không thể đạt giới hạn chỉ bằng cách hạ chất lượng."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "5 MB có bằng 5.120 KB không?",
-          "a": "Một số hệ thống tính một megabyte là 1.024 kilobyte, số khác tính là 1.000. Công cụ dùng giá trị nhỏ hơn (5.000 KB, tức 5.000.000 byte), nên tệp đạt yêu cầu ở cả hai cách tính."
+          "a": "Máy tính thường tính 1 MB là 1.024 KB, tùy chọn dung lượng chính xác cũng vậy, nên máy hiển thị 5 MB. Một số trang web tính 1.000 KB; nếu trang của bạn từ chối tệp, hãy tắt tùy chọn và tệp sẽ dưới 5.000.000 byte."
         },
         {
           "q": "Ảnh có bị nhỏ đi về số pixel không?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Giữ giới hạn 15 KB",
-        "text": "Mức 15 KB đã được chọn sẵn. Công cụ tính mức đó là 15.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 1 KB là 1.000 byte lẫn hệ thống tính 1.024 byte."
+        "text": "15 KB đã được chọn sẵn. Bạn nhận tệp đúng 15 KB (15.360 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Giữ giới hạn 25 KB",
-        "text": "Mức 25 KB đã được chọn sẵn. Công cụ tính mức đó là 25.000 byte, nên tệp đạt yêu cầu ở cả hệ thống tính 1 KB là 1.000 byte lẫn hệ thống tính 1.024 byte."
+        "text": "25 KB đã được chọn sẵn. Bạn nhận tệp đúng 25 KB (25.600 byte), đúng dung lượng máy tính hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt “Tạo tệp đúng bằng dung lượng này”."
       },
       {
         "title": "Đổi kích thước và tải xuống",

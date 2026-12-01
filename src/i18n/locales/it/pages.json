@@ -161,7 +161,7 @@
     "tips": [
       "Usa il JPG. Comprime le foto molto meglio del PNG a parità di dimensioni.",
       "Se il risultato è sfocato, alza un po' il limite oppure ritaglia i bordi vuoti prima di ridimensionare.",
-      "Alcuni portali contano 1 KB come 1.000 byte e altri come 1.024. Questo strumento resta sotto il numero più piccolo, così il tuo file va bene in entrambi i casi.",
+      "Alcuni portali contano 1 KB come 1.000 byte, altri come 1.024. L’opzione dimensione esatta conta 1.024, come il computer; disattivala per restare sotto il numero più piccolo.",
       "Controlla anche le dimensioni richieste. Alcuni portali chiedono sia una misura in pixel sia un limite in KB."
     ],
     "faq": {
@@ -436,7 +436,7 @@
     "title": "Ridurre foto a 20 KB online gratis - Senza upload",
     "description": "Ridurre foto a 20 KB online gratis: ridimensiona o comprimi un'immagine o una firma a 20 KB o meno nel browser. Senza registrazione, resta sul tuo dispositivo.",
     "h1": "Ridurre foto a 20 KB",
-    "intro": "Un limite di 20 KB è comune per le piccole foto tessera e per le firme nei moduli di esami, offerte di lavoro e pratiche della pubblica amministrazione. Aggiungi la tua immagine: lo strumento abbassa la qualità a piccoli passi e rimpicciolisce l'immagine solo se serve, finché il file pesa meno di 20 KB (20.000 byte).",
+    "intro": "Un limite di 20 KB è comune per le piccole foto tessera e per le firme nei moduli di esami, offerte di lavoro e pratiche della pubblica amministrazione. Aggiungi la tua immagine: lo strumento abbassa la qualità a piccoli passi e rimpicciolisce l'immagine solo se serve, finché il file pesa meno di 20 KB.",
     "blurb": "Porta una foto o una firma sotto i 20 KB.",
     "steps": [
       {
@@ -472,7 +472,7 @@
         },
         {
           "q": "20 KB sono 20.000 byte?",
-          "a": "Qui sì. Alcuni sistemi contano 1 KB come 1.024 byte, quindi un file sotto i 20.000 byte rispetta il limite in entrambi i casi."
+          "a": "Il computer conta 1 KB come 1.024 byte, quindi lo strumento crea un file da 20 KB di 20.480 byte. Alcuni siti contano 20.000 byte; se il tuo rifiuta il file, disattiva la dimensione esatta e resterà sotto 20.000 byte."
         },
         {
           "q": "Posso usarlo per una firma?",
@@ -489,7 +489,7 @@
     "title": "Ridurre foto a 50 KB online gratis - Senza upload",
     "description": "Ridurre foto a 50 KB online gratis: ridimensiona un'immagine a 50 KB o meno per moduli d'esame, portali di lavoro e documenti d'identità. Privato, nel browser.",
     "h1": "Ridurre foto a 50 KB",
-    "intro": "50 KB è uno dei limiti più richiesti per le foto formato tessera nei moduli di domanda online. Questa pagina imposta il limite per te: aggiungi la tua foto e scarica un JPG sotto i 50 KB (50.000 byte) che resta comunque nitido.",
+    "intro": "50 KB è uno dei limiti più richiesti per le foto formato tessera nei moduli di domanda online. Questa pagina imposta il limite per te: aggiungi la tua foto e scarica un JPG sotto i 50 KB che resta comunque nitido.",
     "blurb": "Porta una foto sotto i 50 KB per moduli e portali.",
     "steps": [
       {
@@ -542,7 +542,7 @@
     "title": "Comprimere foto a 100 KB online gratis - Senza upload",
     "description": "Comprimere foto a 100 KB online gratis: ridurre un'immagine a 100 KB o meno per candidature, KYC e caricamento di documenti. Senza registrazione e privato.",
     "h1": "Comprimere foto a 100 KB",
-    "intro": "100 KB è un limite comune per le foto delle candidature, i documenti d'identità scansionati e le immagini del profilo. Aggiungi la tua immagine e ottieni un JPG sotto i 100 KB (100.000 byte) con la qualità più alta possibile.",
+    "intro": "100 KB è un limite comune per le foto delle candidature, i documenti d'identità scansionati e le immagini del profilo. Aggiungi la tua immagine e ottieni un JPG sotto i 100 KB con la qualità più alta possibile.",
     "blurb": "Porta un'immagine sotto i 100 KB per candidature e KYC.",
     "steps": [
       {
@@ -595,7 +595,7 @@
     "title": "Ridurre foto a 200 KB online gratis - Senza upload",
     "description": "Ridurre foto a 200 KB online gratis: ridimensiona un'immagine a 200 KB o meno per visti, KYC e caricamenti per enti pubblici. Senza registrazione, privato.",
     "h1": "Ridurre foto a 200 KB",
-    "intro": "200 KB è un tipico limite massimo per le foto del visto, i documenti KYC e i caricamenti per la pubblica amministrazione. Aggiungi la tua immagine e scarica un JPG sotto i 200 KB (200.000 byte) che conserva più dettagli possibile.",
+    "intro": "200 KB è un tipico limite massimo per le foto del visto, i documenti KYC e i caricamenti per la pubblica amministrazione. Aggiungi la tua immagine e scarica un JPG sotto i 200 KB che conserva più dettagli possibile.",
     "blurb": "Porta un'immagine sotto i 200 KB per visti e pratiche ufficiali.",
     "steps": [
       {
@@ -867,7 +867,7 @@
     "title": "Ridurre foto a 10 KB online gratis - Senza upload",
     "description": "Ridurre foto a 10 KB online gratis: ridimensiona un'immagine o una firma a 10 KB o meno nel browser. Senza registrazione, senza upload, privato.",
     "h1": "Ridurre foto a 10 KB",
-    "intro": "10 KB è un limite molto basso, frequente per firme, miniature e piccole foto nei moduli di domanda. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un JPG sotto i 10 KB (10.000 byte).",
+    "intro": "10 KB è un limite molto basso, frequente per firme, miniature e piccole foto nei moduli di domanda. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un JPG sotto i 10 KB.",
     "blurb": "Porta una firma o una piccola foto sotto i 10 KB.",
     "steps": [
       {
@@ -920,7 +920,7 @@
     "title": "Ridurre foto a 30 KB online gratis - Senza upload",
     "description": "Ridurre foto a 30 KB online gratis: comprimi un'immagine o una firma a 30 KB o meno per moduli e portali d'esame. Senza registrazione, privato, nel browser.",
     "h1": "Ridurre foto a 30 KB",
-    "intro": "Un limite di 30 KB è frequente nei moduli di domanda per esami, lavoro e pubblica amministrazione, dove foto e firma si caricano in campi separati. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un JPG sotto i 30 KB (30.000 byte).",
+    "intro": "Un limite di 30 KB è frequente nei moduli di domanda per esami, lavoro e pubblica amministrazione, dove foto e firma si caricano in campi separati. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un JPG sotto i 30 KB.",
     "blurb": "Porta una foto sotto i 30 KB per i moduli di domanda.",
     "steps": [
       {
@@ -973,7 +973,7 @@
     "title": "Ridurre foto a 500 KB online gratis - Senza upload",
     "description": "Ridurre foto a 500 KB online gratis: comprimi una foto a 500 KB o meno per email, candidature e caricamenti, mantenendola nitida. Senza registrazione.",
     "h1": "Ridurre foto a 500 KB",
-    "intro": "500 KB è un limite frequente per gli allegati email, le candidature di lavoro e i moduli di caricamento che vogliono comunque un'immagine di bell'aspetto. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un file sotto i 500 KB (500.000 byte) che resta nitido.",
+    "intro": "500 KB è un limite frequente per gli allegati email, le candidature di lavoro e i moduli di caricamento che vogliono comunque un'immagine di bell'aspetto. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un file sotto i 500 KB che resta nitido.",
     "blurb": "Porta un'immagine sotto i 500 KB mantenendola nitida.",
     "steps": [
       {
@@ -1026,7 +1026,7 @@
     "title": "Ridurre foto a 1 MB online gratis - Senza upload",
     "description": "Ridurre foto a 1 MB online gratis: comprimi una foto a meno di 1 MB per email, moduli e caricamenti senza perdita visibile. Senza registrazione, privato.",
     "h1": "Ridurre foto a 1 MB",
-    "intro": "Un limite di 1 MB è frequente nei servizi email, nei moduli di domanda e nei siti che accettano il caricamento di foto. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un file sotto 1 MB (1.000.000 di byte) che resta comunque nitido.",
+    "intro": "Un limite di 1 MB è frequente nei servizi email, nei moduli di domanda e nei siti che accettano il caricamento di foto. Questa pagina imposta il limite per te: aggiungi la tua immagine e scarica un file sotto 1 MB che resta comunque nitido.",
     "blurb": "Porta un'immagine sotto 1 MB per email e caricamenti.",
     "steps": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "title": "Mantieni il limite di 1 MB",
-        "text": "Il limite di 1 MB è già selezionato. Lo strumento lo calcola come 1.000.000 di byte, quindi il file passa sia sui sistemi che contano 1.000 KB sia su quelli che ne contano 1.024."
+        "text": "1 MB è già selezionato. Ottieni un file di esattamente 1 MB (1.048.576 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",
@@ -1051,7 +1051,7 @@
     ],
     "detailsTitle": "Cosa significa 1 MB per una foto",
     "details": [
-      "Un megabyte equivale a 1.000 kilobyte. Un JPG da 1 MB può contenere una foto di circa 2000 x 1500 pixel con buoni dettagli, più di quanto mostri la maggior parte degli schermi. Per questo 1 MB è un limite molto diffuso: abbastanza piccolo da inviare, abbastanza grande da avere un bell'aspetto.",
+      "Un megabyte equivale a 1024 kilobyte. Un JPG da 1 MB può contenere una foto di circa 2000 x 1500 pixel con buoni dettagli, più di quanto mostri la maggior parte degli schermi. Per questo 1 MB è un limite molto diffuso: abbastanza piccolo da inviare, abbastanza grande da avere un bell'aspetto.",
       "Lo strumento prova la qualità più alta che rientra nel limite e mostra il peso esatto del risultato prima di scaricare. Se un modulo chiede un file più leggero, scegli un limite più basso e rifai l'operazione."
     ],
     "faq": {
@@ -1062,7 +1062,7 @@
         },
         {
           "q": "1 MB è uguale a 1.024 KB?",
-          "a": "Su alcuni sistemi un megabyte vale 1.024 kilobyte, su altri 1.000. Lo strumento usa il valore più piccolo (1.000 KB, cioè 1.000.000 di byte), così il file passa in entrambi i casi."
+          "a": "I computer di solito contano 1 MB come 1.024 KB, e lo fa anche l’opzione dimensione esatta: il computer mostra 1 MB. Alcuni siti contano 1.000 KB; se il tuo rifiuta il file, disattiva l’opzione e resterà sotto 1.000.000 byte."
         },
         {
           "q": "L'immagine diventa più piccola anche in pixel?",
@@ -1300,7 +1300,7 @@
       },
       {
         "title": "Mantieni il limite di 300 KB",
-        "text": "Il limite di 300 KB è già selezionato. Lo strumento lo calcola come 300.000 byte, quindi il file passa sia sui sistemi che contano 1 KB come 1.000 byte sia su quelli che lo contano come 1.024."
+        "text": "300 KB è già selezionato. Ottieni un file di esattamente 300 KB (307.200 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",
@@ -1344,7 +1344,7 @@
     "title": "Ridurre foto a 2 MB online gratis - Senza upload",
     "description": "Ridurre foto a 2 MB online gratis: porta una foto a 2 MB o meno per email, moduli e caricamenti, quasi senza perdita visibile. Senza registrazione, privato.",
     "h1": "Ridurre foto a 2 MB",
-    "intro": "I servizi email, i moduli di domanda e le pagine di caricamento accettano spesso immagini fino a 2 MB, mentre le foto del telefono di solito pesano di più. Aggiungi la tua immagine e scarica un file sotto 2 MB (2.000.000 di byte) che resta comunque nitido.",
+    "intro": "I servizi email, i moduli di domanda e le pagine di caricamento accettano spesso immagini fino a 2 MB, mentre le foto del telefono di solito pesano di più. Aggiungi la tua immagine e scarica un file sotto 2 MB che resta comunque nitido.",
     "blurb": "Porta un'immagine sotto 2 MB per email e caricamenti.",
     "steps": [
       {
@@ -1353,7 +1353,7 @@
       },
       {
         "title": "Mantieni il limite di 2 MB",
-        "text": "Il limite di 2 MB è già selezionato. Lo strumento lo calcola come 2.000.000 di byte, quindi il file passa sia sui sistemi che contano 2.000 KB sia su quelli che ne contano 2.048."
+        "text": "2 MB è già selezionato. Ottieni un file di esattamente 2 MB (2.097.152 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",
@@ -1369,7 +1369,7 @@
     ],
     "detailsTitle": "Cosa significano 2 MB per una foto",
     "details": [
-      "Due megabyte equivalgono a 2.000 kilobyte. Un JPG di questo peso può contenere una foto di circa 3000 × 2000 pixel con ottimi dettagli, a seconda dell'immagine, più di quanto mostri la maggior parte degli schermi.",
+      "Due megabyte equivalgono a 2048 kilobyte. Un JPG di questo peso può contenere una foto di circa 3000 × 2000 pixel con ottimi dettagli, a seconda dell'immagine, più di quanto mostri la maggior parte degli schermi.",
       "Lo strumento prova la qualità più alta che rientra nel limite e mostra il peso esatto del risultato prima di scaricare. Riduce i pixel solo quando il limite non si può raggiungere con la sola qualità."
     ],
     "faq": {
@@ -1380,7 +1380,7 @@
         },
         {
           "q": "2 MB sono uguali a 2.048 KB?",
-          "a": "Su alcuni sistemi un megabyte vale 1.024 kilobyte, su altri 1.000. Lo strumento usa il valore più piccolo (2.000 KB, cioè 2.000.000 di byte), così il file passa in entrambi i casi."
+          "a": "I computer di solito contano 1 MB come 1.024 KB, e lo fa anche l’opzione dimensione esatta: il computer mostra 2 MB. Alcuni siti contano 1.000 KB; se il tuo rifiuta il file, disattiva l’opzione e resterà sotto 2.000.000 byte."
         },
         {
           "q": "L'immagine diventa più piccola anche in pixel?",
@@ -2055,7 +2055,7 @@
       },
       {
         "title": "Mantieni il limite di 150 KB",
-        "text": "Il limite di 150 KB è già selezionato. Lo strumento lo calcola come 150.000 byte, quindi il file passa sia sui sistemi che contano 1 KB come 1.000 byte sia su quelli che lo contano come 1.024."
+        "text": "150 KB è già selezionato. Ottieni un file di esattamente 150 KB (153.600 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",
@@ -2099,7 +2099,7 @@
     "title": "Ridurre foto a 5 MB online gratis - Senza upload",
     "description": "Ridurre foto a 5 MB online gratis: porta una foto a 5 MB o meno per email, moduli e caricamenti, quasi senza perdita visibile. Senza registrazione.",
     "h1": "Ridurre foto a 5 MB",
-    "intro": "I servizi email, i moduli di domanda e le pagine di caricamento accettano spesso file fino a 5 MB, mentre le foto di un telefono o di una fotocamera recenti possono pesare di più. Aggiungi la tua immagine e scarica un file sotto 5 MB (5.000.000 di byte) che resta comunque nitido.",
+    "intro": "I servizi email, i moduli di domanda e le pagine di caricamento accettano spesso file fino a 5 MB, mentre le foto di un telefono o di una fotocamera recenti possono pesare di più. Aggiungi la tua immagine e scarica un file sotto 5 MB che resta comunque nitido.",
     "blurb": "Porta un'immagine sotto 5 MB per email e caricamenti.",
     "steps": [
       {
@@ -2108,7 +2108,7 @@
       },
       {
         "title": "Mantieni il limite di 5 MB",
-        "text": "Il limite di 5 MB è già selezionato. Lo strumento lo calcola come 5.000.000 di byte, quindi il file passa sia sui sistemi che contano 5.000 KB sia su quelli che ne contano 5.120."
+        "text": "5 MB è già selezionato. Ottieni un file di esattamente 5 MB (5.242.880 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",
@@ -2124,7 +2124,7 @@
     ],
     "detailsTitle": "Cosa significano 5 MB per una foto",
     "details": [
-      "Cinque megabyte equivalgono a 5.000 kilobyte. Un JPG di questo peso può contenere una foto di 4000 × 3000 pixel con ottimi dettagli, a seconda dell'immagine, più di quanto mostri quasi qualsiasi schermo.",
+      "Cinque megabyte equivalgono a 5120 kilobyte. Un JPG di questo peso può contenere una foto di 4000 × 3000 pixel con ottimi dettagli, a seconda dell'immagine, più di quanto mostri quasi qualsiasi schermo.",
       "Lo strumento prova la qualità più alta che rientra nel limite e mostra il peso esatto del risultato prima di scaricare. Riduce i pixel solo quando il limite non si può raggiungere con la sola qualità."
     ],
     "faq": {
@@ -2135,7 +2135,7 @@
         },
         {
           "q": "5 MB sono uguali a 5.120 KB?",
-          "a": "Su alcuni sistemi un megabyte vale 1.024 kilobyte, su altri 1.000. Lo strumento usa il valore più piccolo (5.000 KB, cioè 5.000.000 di byte), così il file passa in entrambi i casi."
+          "a": "I computer di solito contano 1 MB come 1.024 KB, e lo fa anche l’opzione dimensione esatta: il computer mostra 5 MB. Alcuni siti contano 1.000 KB; se il tuo rifiuta il file, disattiva l’opzione e resterà sotto 5.000.000 byte."
         },
         {
           "q": "L'immagine diventa più piccola anche in pixel?",
@@ -2161,7 +2161,7 @@
       },
       {
         "title": "Mantieni il limite di 15 KB",
-        "text": "Il limite di 15 KB è già selezionato. Lo strumento lo calcola come 15.000 byte, quindi il file passa sia sui sistemi che contano 1 KB come 1.000 byte sia su quelli che lo contano come 1.024."
+        "text": "15 KB è già selezionato. Ottieni un file di esattamente 15 KB (15.360 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",
@@ -2214,7 +2214,7 @@
       },
       {
         "title": "Mantieni il limite di 25 KB",
-        "text": "Il limite di 25 KB è già selezionato. Lo strumento lo calcola come 25.000 byte, quindi il file passa sia sui sistemi che contano 1 KB come 1.000 byte sia su quelli che lo contano come 1.024."
+        "text": "25 KB è già selezionato. Ottieni un file di esattamente 25 KB (25.600 byte), la dimensione che mostra il computer. Se un modulo lo considera ancora troppo grande, disattiva “Rendi il file esattamente di questa dimensione”."
       },
       {
         "title": "Ridimensiona e scarica",

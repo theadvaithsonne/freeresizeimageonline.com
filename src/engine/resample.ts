@@ -41,7 +41,7 @@ export function scalePlan(plan: ResizePlan, scale: number): ResizePlan {
  * a Lanczos-style resize that also sharpens, so it looks much better than a plain canvas
  * downscale) and return the raw RGBA pixels.
  */
-export async function resample(bitmap: ImageBitmap, plan: ResizePlan): Promise<ImageData> {
+export async function resample(bitmap: ImageBitmap, plan: ResizePlan, sharpPixels = false): Promise<ImageData> {
   const dest = document.createElement('canvas');
   dest.width = plan.outW;
   dest.height = plan.outH;
@@ -51,6 +51,11 @@ export async function resample(bitmap: ImageBitmap, plan: ResizePlan): Promise<I
   try {
     if (plan.identity) {
       ctx.drawImage(bitmap, 0, 0);
+    } else if (sharpPixels) {
+      // Pixel art: nearest neighbour, no smoothing and no sharpening filter.
+      const s = plan.source;
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(bitmap, s.x, s.y, s.w, s.h, 0, 0, plan.outW, plan.outH);
     } else {
       let source: ImageBitmap = bitmap;
       let cropped = false;

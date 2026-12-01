@@ -1,0 +1,180 @@
+---
+/** Page-specific writing from src/content/extras.ts: paragraphs, lists, a small table, an example picture and links. */
+import type { ExtraCell, ExtraSection } from '../../content/extras';
+import { localizedPath } from '../../i18n';
+
+interface Props {
+  lang: string;
+  sections: ExtraSection[];
+}
+const { lang, sections } = Astro.props;
+const link = (href: string) => (href.startsWith('/') ? localizedPath(lang, href) : href);
+const isCell = (c: ExtraCell) => typeof c === 'string';
+---
+{
+  sections.map((s) => (
+    <section class="block extra">
+      <h2>{s.title}</h2>
+      {s.paragraphs?.map((text) => <p>{text}</p>)}
+      {s.table && (
+        <div class="extra__scroll">
+          <table>
+            <thead>
+              <tr>
+                {s.table.head.map((h) => (
+                  <th scope="col">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {s.table.rows.map((row) => (
+                <tr>
+                  {row.map((c, i) => (
+                    <td data-label={s.table!.head[i]}>
+                      {isCell(c) ? (
+                        (c as string)
+                      ) : (
+                        <a href={link((c as { href: string }).href)} rel={(c as { href: string }).href.startsWith('http') ? 'noopener' : undefined}>
+                          {(c as { text: string }).text}
+                        </a>
+                      )}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {s.bullets && (
+        <ul class="extra__list">
+          {s.bullets.map((b) => (
+            <li>{b}</li>
+          ))}
+        </ul>
+      )}
+      {s.note && <p class="extra__note">{s.note}</p>}
+      {s.image && (
+        <figure class="extra__figure">
+          <img src={s.image.src} width={s.image.width} height={s.image.height} alt={s.image.alt} loading="lazy" decoding="async" />
+          <figcaption>{s.image.caption}</figcaption>
+        </figure>
+      )}
+      {s.links && s.links.length > 0 && (
+        <ul class="extra__links">
+          {s.links.map((l) => (
+            <li>
+              <a href={link(l.href)}>{l.text}</a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  ))
+}
+
+<style>
+  .extra h2 {
+    font-size: var(--step-2);
+    margin-bottom: var(--space-3);
+  }
+  .extra p,
+  .extra li {
+    line-height: 1.7;
+    color: var(--text-muted);
+  }
+  .extra p + p {
+    margin-top: var(--space-3);
+  }
+  .extra__list {
+    margin: var(--space-3) 0 0;
+    padding-inline-start: 1.25rem;
+    display: grid;
+    gap: var(--space-2);
+  }
+  .extra__scroll {
+    overflow-x: auto;
+    margin-top: var(--space-3);
+  }
+  .extra table {
+    width: 100%;
+    min-width: 30rem;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+  .extra th,
+  .extra td {
+    padding: var(--space-3);
+    text-align: start;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+  }
+  .extra th {
+    color: var(--text-strong);
+    border-bottom-color: var(--border-strong);
+  }
+  /* phones: every row becomes a small block with the column names beside the values, so nothing is cut off */
+  @media (max-width: 40rem) {
+    .extra table {
+      min-width: 0;
+    }
+    .extra thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .extra tbody tr {
+      display: block;
+      padding-block: var(--space-3);
+      border-bottom: 1px solid var(--border-strong);
+    }
+    .extra td {
+      display: grid;
+      grid-template-columns: 7rem minmax(0, 1fr);
+      gap: var(--space-2);
+      padding: 2px 0;
+      border: 0;
+    }
+    .extra td::before {
+      content: attr(data-label);
+      font-weight: 700;
+      color: var(--text-strong);
+    }
+  }
+  .extra__note {
+    margin-top: var(--space-3);
+    font-size: var(--step--1);
+  }
+  /* the screenshots are twice their shown size, so they stay sharp on any screen */
+  .extra__figure {
+    margin: var(--space-4) 0 0;
+  }
+  .extra__figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+  }
+  .extra__figure figcaption {
+    margin-top: var(--space-2);
+    font-size: var(--step--1);
+    color: var(--text-muted);
+  }
+  .extra__links {
+    list-style: none;
+    margin: var(--space-3) 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+  }
+  .extra__links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    font-weight: 650;
+  }
+</style>
