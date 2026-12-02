@@ -49,7 +49,8 @@
       "exact": "Make the file exactly this size",
       "exactNote": "The file will be exactly this size, as your computer shows it. If a form still says it is too large, turn this off.",
       "sharp": "Keep sharp pixels (for pixel art)",
-      "popular": "Popular sizes"
+      "popular": "Popular sizes",
+      "presetOriginal": "Original size"
     },
     "actions": {
       "resize": "Resize images",

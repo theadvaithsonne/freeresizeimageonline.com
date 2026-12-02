@@ -49,7 +49,8 @@
       "exact": "Deixar o arquivo exatamente com este tamanho",
       "exactNote": "O arquivo terá exatamente este tamanho, como seu computador mostra. Se um formulário ainda disser que é grande demais, desligue esta opção.",
       "sharp": "Manter pixels nítidos (para pixel art)",
-      "popular": "Tamanhos populares"
+      "popular": "Tamanhos populares",
+      "presetOriginal": "Tamanho original"
     },
     "actions": {
       "resize": "Redimensionar imagens",

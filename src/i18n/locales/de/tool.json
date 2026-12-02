@@ -49,7 +49,8 @@
       "exact": "Datei genau auf diese Größe bringen",
       "exactNote": "Die Datei ist genau so groß, wie Ihr Computer es anzeigt. Meldet ein Formular trotzdem „zu groß“, schalten Sie dies aus.",
       "sharp": "Pixel scharf lassen (für Pixel-Art)",
-      "popular": "Häufige Größen"
+      "popular": "Häufige Größen",
+      "presetOriginal": "Originalgröße"
     },
     "actions": {
       "resize": "Größe ändern",

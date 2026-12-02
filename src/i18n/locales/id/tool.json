@@ -49,7 +49,8 @@
       "exact": "Buat file tepat seukuran ini",
       "exactNote": "File akan tepat seukuran ini, seperti yang ditampilkan komputer Anda. Jika formulir masih menyebutnya terlalu besar, matikan opsi ini.",
       "sharp": "Jaga piksel tetap tajam (untuk pixel art)",
-      "popular": "Ukuran populer"
+      "popular": "Ukuran populer",
+      "presetOriginal": "Ukuran asli"
     },
     "actions": {
       "resize": "Ubah ukuran gambar",

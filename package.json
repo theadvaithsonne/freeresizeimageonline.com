@@ -10,7 +10,7 @@
     "predev": "npm run fonts",
     "dev": "astro dev",
     "prebuild": "npm test && npm run fonts && npm run ads-txt",
-    "build": "astro build",
+    "build": "astro build && node scripts/lastmod.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",

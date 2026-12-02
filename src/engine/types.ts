@@ -36,6 +36,11 @@ export interface ResizeOptions {
   keepDimensions?: boolean;
   /** Pixel art: copy the nearest pixel instead of smoothing, so edges stay sharp. */
   sharpPixels?: boolean;
+  /**
+   * The visitor left the quality alone: a JPG or WebP saved in its own format with no more pixels is never bigger than the
+   * file that came in (the quality goes down a little instead), so "compress" cannot inflate an already small picture.
+   */
+  noGrow?: boolean;
   /** CSS color used to replace transparency when the output is JPEG. */
   background: string;
   /** Print resolution written into a JPG or PNG result (the pixels do not change). Left out when not wanted. */

@@ -52,6 +52,8 @@ const showInline = ads && INLINE_ADS_LIVE;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <!-- Google may show our pictures at full size next to a result (the 404 page adds its own noindex). -->
+    {!plain && <meta name="robots" content="max-image-preview:large" />}
     {!plain && <link rel="canonical" href={canonical} />}
     {
       !plain &&

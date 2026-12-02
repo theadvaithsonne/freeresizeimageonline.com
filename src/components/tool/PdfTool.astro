@@ -50,6 +50,15 @@ const qualities = [
       <p class="notice" role="alert" data-notice hidden></p>
       <noscript><p class="notice">{t(lang, 'tool.noscript')}</p></noscript>
 
+      <!-- Once pictures are added the main button is right here: on a phone the one under the settings is two screens down. -->
+      <div class="quick" data-quick hidden>
+        <button type="button" class="btn btn--big" data-quick-create>{t(lang, 'tool.pdf.actions.create')}</button>
+        <p class="quick__summary">
+          <span data-quick-summary></span>
+          <button type="button" class="link-button quick__change" data-quick-change>{t(lang, 'tool.results.back')}</button>
+        </p>
+      </div>
+
       <div class="files" data-files hidden>
         <div class="files__head">
           <h2 class="files__title" data-files-title></h2>
@@ -425,6 +434,31 @@ const qualities = [
     min-height: 58px;
     font-size: var(--step-1);
     font-weight: 700;
+  }
+  /* The main button right under the drop zone, once pictures are added (same look as on the resizer) */
+  .quick {
+    display: grid;
+    gap: 6px;
+    margin-top: var(--space-4);
+  }
+  .quick__summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0 var(--space-3);
+    margin: 0;
+    font-size: var(--step--1);
+    font-weight: 650;
+    color: var(--text-muted);
+    text-align: center;
+  }
+  .quick__change {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--step--1);
+  }
+  .is-busy .quick .btn {
+    cursor: progress;
   }
   .actions .btn:disabled {
     cursor: not-allowed;

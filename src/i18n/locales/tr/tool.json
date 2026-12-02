@@ -49,7 +49,8 @@
       "exact": "Dosyayı tam bu boyutta yap",
       "exactNote": "Dosya, bilgisayarınızın gösterdiği gibi tam bu boyutta olur. Form yine de büyük olduğunu söylerse bunu kapatın.",
       "sharp": "Pikselleri keskin tut (piksel sanatı için)",
-      "popular": "Sık kullanılan boyutlar"
+      "popular": "Sık kullanılan boyutlar",
+      "presetOriginal": "Orijinal boyut"
     },
     "actions": {
       "resize": "Resimleri boyutlandır",

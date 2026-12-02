@@ -8,7 +8,7 @@ import { LANGUAGES, localizedPath } from '../i18n';
  */
 export const GET: APIRoute = () => {
   const abs = (path: string) => new URL(path, SITE.url).href;
-  // The date of this build: every deploy regenerates the pages, so this is when they last changed.
+  // A placeholder: after the build, scripts/lastmod.mjs puts in the date each page's content really changed.
   const lastmod = new Date().toISOString().slice(0, 10);
 
   const urls = ALL_PATHS.flatMap((path) =>

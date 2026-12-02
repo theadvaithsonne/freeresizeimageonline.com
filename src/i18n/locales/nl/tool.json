@@ -49,7 +49,8 @@
       "exact": "Maak het bestand precies zo groot",
       "exactNote": "Het bestand wordt precies zo groot als je computer het toont. Zegt een formulier toch dat het te groot is, zet dit dan uit.",
       "sharp": "Pixels scherp houden (voor pixelart)",
-      "popular": "Veelgebruikte formaten"
+      "popular": "Veelgebruikte formaten",
+      "presetOriginal": "Origineel formaat"
     },
     "actions": {
       "resize": "Formaat wijzigen",

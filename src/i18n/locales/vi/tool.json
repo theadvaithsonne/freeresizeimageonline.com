@@ -49,7 +49,8 @@
       "exact": "Tạo tệp đúng bằng dung lượng này",
       "exactNote": "Tệp sẽ đúng bằng dung lượng này như máy tính của bạn hiển thị. Nếu biểu mẫu vẫn báo quá lớn, hãy tắt tùy chọn này.",
       "sharp": "Giữ điểm ảnh sắc nét (cho pixel art)",
-      "popular": "Kích thước phổ biến"
+      "popular": "Kích thước phổ biến",
+      "presetOriginal": "Kích thước gốc"
     },
     "actions": {
       "resize": "Đổi kích thước ảnh",

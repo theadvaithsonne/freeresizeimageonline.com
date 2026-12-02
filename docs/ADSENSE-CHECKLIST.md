@@ -122,3 +122,19 @@ Google Search spam policies
   once per text (script desc-verify on the built site). Lengths: 160 (most languages), 150, 122 (Thai), 95 (Korean), 85 (Japanese, Chinese).
 - No keyword stuffing, no claims beyond the page (no new numbers, ratings or promises). Legal pages unchanged.
 - Native-speaker review of the non-English texts is still open (see docs/description-changes-review.md).
+
+## Release check 2026-12-03 ("Original size" default, files never grow by accident, PDF button, sitemap dates)
+
+AdSense program policies
+- No change to ad code, ad units, ads.txt, consent or ad placement.
+- The new "Create PDF" button under the pictures was measured with pictures added, live site against new build, on /image-to-pdf/
+  (English and Russian) and the home page at 390, 768, 1280 and 1536 px: every ad box is exactly as far from the nearest button as
+  before (phones and tablets: at least 682 px; side column 81-84 px).
+
+Google Search policies
+- No new URLs and no text added for search engines. Sitemap <lastmod> now shows the day each page's content really changed
+  (scripts/lastmod.mjs) instead of the build date on all 1,140. One robots tag "max-image-preview:large"; the 404 page keeps
+  "noindex".
+
+Checked: 322 tests, type check, locale check; in a real browser: two pictures of different sizes resize with the default,
+well-compressed pictures no longer grow, "Start over" restores the page's settings, exact file sizes still exact (0 failures).

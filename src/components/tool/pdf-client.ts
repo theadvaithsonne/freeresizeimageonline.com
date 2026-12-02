@@ -58,6 +58,9 @@ export function initPdf(root: HTMLElement): void {
   const quality = q<HTMLSelectElement>('[data-quality]');
   const errorBox = q('[data-error]');
   const createButton = q<HTMLButtonElement>('[data-create]');
+  const quick = q('[data-quick]');
+  const quickCreate = q<HTMLButtonElement>('[data-quick-create]');
+  const quickSummary = q('[data-quick-summary]');
   const live = q('[data-live]');
   const resultInfo = q('[data-result-info]');
   const downloadButton = q<HTMLButtonElement>('[data-download]');
@@ -88,6 +91,12 @@ export function initPdf(root: HTMLElement): void {
   function showError(message: string | null) {
     errorBox.hidden = !message;
     errorBox.textContent = message ?? '';
+    if (message) errorBox.scrollIntoView({ block: 'center' }); // it may be far below the button that was pressed
+  }
+
+  /** The line under the main button: the page size and direction chosen below. */
+  function refreshSummary() {
+    quickSummary.textContent = [pageSize, orientation].map((s) => s.options[s.selectedIndex]?.text ?? '').join(' · ');
   }
 
   function refreshList() {
@@ -96,6 +105,9 @@ export function initPdf(root: HTMLElement): void {
     filesBox.hidden = !has;
     filesTitle.textContent = tx('pdf.list.title', { count: items.length });
     createButton.disabled = !has || running;
+    quick.hidden = !has;
+    quickCreate.disabled = createButton.disabled;
+    refreshSummary();
     items.forEach((item, i) => {
       const up = item.el.querySelector<HTMLButtonElement>('[data-up]')!;
       const down = item.el.querySelector<HTMLButtonElement>('[data-down]')!;
@@ -177,6 +189,8 @@ export function initPdf(root: HTMLElement): void {
       thumbChain = thumbChain.then(() => makeThumb(item));
     }
     refreshList();
+    // first pictures: bring the main button into view if it is just off the screen (no jump if it is already there)
+    if (items.length === accepted.length) quick.scrollIntoView({ block: 'nearest' });
   }
 
   /** One picture as a JPEG for the PDF, as large as the chosen quality needs. */
@@ -189,6 +203,7 @@ export function initPdf(root: HTMLElement): void {
     running = busy;
     root.classList.toggle('is-busy', busy);
     createButton.disabled = busy || items.length === 0;
+    quickCreate.disabled = createButton.disabled;
     for (const control of [pageSize, orientation, margin, quality]) control.disabled = busy;
   }
 
@@ -211,6 +226,7 @@ export function initPdf(root: HTMLElement): void {
       for (let i = 0; i < items.length; i++) {
         const message = tx('pdf.actions.working', { done: i + 1, total: items.length });
         createButton.textContent = message;
+        quickCreate.textContent = message;
         say(message);
         try {
           pictures.push(await toPicture(items[i]!.file));
@@ -234,6 +250,7 @@ export function initPdf(root: HTMLElement): void {
     } finally {
       pictures.length = 0;
       createButton.textContent = tx('pdf.actions.create');
+      quickCreate.textContent = tx('pdf.actions.create');
       setBusy(false);
     }
   }
@@ -317,6 +334,13 @@ export function initPdf(root: HTMLElement): void {
     event.preventDefault();
     void create();
   });
+  quickCreate.addEventListener('click', () => void create());
+  q('[data-quick-change]').addEventListener('click', () => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    pageSize.focus({ preventScroll: true });
+  });
+  for (const select of [pageSize, orientation]) select.addEventListener('change', refreshSummary);
   downloadButton.addEventListener('click', () => {
     if (pdfBlob) downloadBlob(pdfBlob, pdfName);
   });

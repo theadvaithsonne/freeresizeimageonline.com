@@ -64,6 +64,11 @@ interface ToolItem extends BatchItem<File> {
 const MAX_FILES = 500;
 /** "Make a PDF" from the results holds this many pages (the same limit as the PDF maker). */
 const MAX_PDF_PAGES = 100;
+/**
+ * The size dropdown's default, "Original size": no preset, and every picture keeps its own width and height (pictures of
+ * different sizes leave the fields empty). It turns into "Custom size" ('') as soon as the visitor chooses a size.
+ */
+const ORIGINAL = 'original';
 type View = 'setup' | 'results' | 'edit' | 'compare';
 
 export function initTool(root: HTMLElement): void {
@@ -172,6 +177,7 @@ export function initTool(root: HTMLElement): void {
   let running = false;
   let view: View = 'setup';
   let sizeAuto = true; // width and height may be filled in from the pictures (until the visitor types or picks a preset)
+  let qualityTouched = false; // the visitor moved the quality slider: then their number is used as it is, even if bigger
   let editing: ToolItem | null = null;
   let comparing: ToolItem | null = null;
   let runDpi: number | undefined; // the print resolution used by the last run
@@ -277,6 +283,8 @@ export function initTool(root: HTMLElement): void {
       // a size the visitor chose is kept to the pixel; a filled-in one may shrink to meet a file size
       keepDimensions: m === 'percent' || (m === 'dimensions' && !sizeAuto),
       sharpPixels: sharpToggle.checked,
+      // unless the quality was chosen, a JPG or WebP that is not made larger never comes out heavier than it came in
+      noGrow: !qualityTouched,
     };
     if (m === 'percent') opts.percent = percentInput.valueAsNumber;
     if (m === 'dimensions') {
@@ -295,6 +303,8 @@ export function initTool(root: HTMLElement): void {
         opts.height = Number.isFinite(h) ? h : undefined;
       }
     }
+    // "Original size": nothing was typed or picked and the fields are empty, so each picture keeps its own width and height
+    if (m === 'dimensions' && sizeAuto && !(opts.width! > 0) && !(opts.height! > 0)) opts.mode = 'keep';
     // Print resolution saved in the file: the one typed under "More options", else the DPI of a size given in cm, mm or inches.
     const typedDpi = fileDpiInput.valueAsNumber;
     if (typedDpi > 0) opts.writeDpi = clampDpi(typedDpi);
@@ -327,7 +337,7 @@ export function initTool(root: HTMLElement): void {
    * empty: filling in the first picture's width would stretch or shrink all the others to it.
    */
   function autoSize() {
-    if (!sizeAuto || mode() !== 'dimensions' || presetSelect.value) return;
+    if (!sizeAuto || mode() !== 'dimensions' || (presetSelect.value && presetSelect.value !== ORIGINAL)) return;
     if (items.some((item) => item.width === undefined)) return; // still reading
     const readable = items.filter((item) => item.width! > 0);
     const first = readable[0];
@@ -345,8 +355,9 @@ export function initTool(root: HTMLElement): void {
     else {
       const width = widthInput.value;
       const height = heightInput.value;
-      if (!width && !height) return tx('errors.invalid-size');
-      parts.push(ltr(`${width || '–'} × ${height || '–'} ${unitSelect.value}`));
+      if (width || height) parts.push(ltr(`${width || '–'} × ${height || '–'} ${unitSelect.value}`));
+      else if (sizeAuto) parts.push(tx('options.presetOriginal')); // pictures of different sizes: each keeps its own
+      else return tx('errors.invalid-size');
     }
     if (targetToggle.checked && targetValue.value) parts.push(ltr(`${exactToggle.checked ? '=' : '≤'} ${targetValue.value} ${targetUnit.value}`));
     const format = formatSelect.value as FormatChoice;
@@ -354,7 +365,14 @@ export function initTool(root: HTMLElement): void {
     return parts.join(' · ');
   }
 
+  /** With no preset chosen the dropdown says "Original size" while the pictures keep their own size, else "Custom size". */
+  function showSizeChoice() {
+    if (presetSelect.value && presetSelect.value !== ORIGINAL) return; // a preset stays shown
+    presetSelect.value = mode() === 'keep' || (mode() === 'dimensions' && sizeAuto) ? ORIGINAL : '';
+  }
+
   function refreshQuick() {
+    showSizeChoice();
     quick.hidden = items.length === 0;
     quickRun.disabled = items.length === 0 || running;
     if (items.length > 0) quickSummary.textContent = summary();
@@ -436,7 +454,10 @@ export function initTool(root: HTMLElement): void {
   for (const input of [percentInput, targetValue]) input.addEventListener('input', refreshQuick);
   targetUnit.addEventListener('change', refreshQuick);
   fitSelect.addEventListener('change', () => (presetSelect.value = ''));
-  qualityInput.addEventListener('input', refreshOptionsUI);
+  qualityInput.addEventListener('input', () => {
+    qualityTouched = true;
+    refreshOptionsUI();
+  });
   formatSelect.addEventListener('change', refreshOptionsUI);
   targetToggle.addEventListener('change', refreshOptionsUI);
   exactToggle.addEventListener('change', refreshOptionsUI);
@@ -486,9 +507,27 @@ export function initTool(root: HTMLElement): void {
   // --- presets ------------------------------------------------------------------------------
   function applyPreset(id: string) {
     const preset = findPreset(id);
-    presetSelect.value = preset ? id : '';
+    presetSelect.value = preset || id === ORIGINAL ? id : '';
     presetHint.hidden = !preset || !/^(passport|visa|pan)/.test(id);
-    if (!preset) return;
+    clearRunError();
+    if (id === ORIGINAL) {
+      // back to the pictures' own size; the format and a file-size limit stay as they are set
+      sizeAuto = true;
+      if (mode() === 'percent') modeRadios.forEach((r) => (r.checked = r.value === 'dimensions'));
+      lockInput.checked = true;
+      lockedSide = 'w';
+      emptySize();
+      autoSize();
+      refreshOptionsUI();
+      return;
+    }
+    if (!preset) {
+      // "Custom size": the visitor types the numbers, so the fields must be there and are no longer filled in
+      sizeAuto = false;
+      if (mode() === 'keep') modeRadios.forEach((r) => (r.checked = r.value === 'dimensions'));
+      refreshOptionsUI();
+      return;
+    }
     if (preset.kind === 'size') sizeAuto = false; // the preset's size stays, whatever pictures are added
 
     if (preset.kind === 'target') {
@@ -1161,7 +1200,10 @@ export function initTool(root: HTMLElement): void {
     setView('setup');
     refreshList();
   });
-  startOverButton.addEventListener('click', startOver);
+  startOverButton.addEventListener('click', () => {
+    startOver();
+    resetOptions();
+  });
   downloadAllButton.addEventListener('click', async () => {
     const finished = items.filter((i) => i.result);
     if (finished.length === 0) return;
@@ -1280,14 +1322,35 @@ export function initTool(root: HTMLElement): void {
   });
 
   // --- initial state ------------------------------------------------------------------------
-  if (data.initialFormat && data.initialFormat !== 'original') formatSelect.value = data.initialFormat;
-  if (data.initialMode) modeRadios.forEach((r) => (r.checked = r.value === data.initialMode));
-  if (data.initialUnit) {
-    unitSelect.value = data.initialUnit;
-    currentUnit = data.initialUnit;
-    if (data.initialDpi) dpiInput.value = String(data.initialDpi);
+  /** The settings this page opens with (a landing page may preselect a format, mode, unit or preset). */
+  function applyPageSettings() {
+    if (data.initialFormat && data.initialFormat !== 'original') formatSelect.value = data.initialFormat;
+    if (data.initialMode) modeRadios.forEach((r) => (r.checked = r.value === data.initialMode));
+    if (data.initialUnit) {
+      unitSelect.value = data.initialUnit;
+      currentUnit = data.initialUnit;
+      if (data.initialDpi) dpiInput.value = String(data.initialDpi);
+    }
+    if (data.initialPreset) applyPreset(data.initialPreset);
   }
-  if (data.initialPreset) applyPreset(data.initialPreset);
+  /**
+   * "Start over" begins afresh with the page's own settings, not those of the last pictures: "Compress more" leaves a
+   * file-size limit switched on, which would otherwise apply to the next pictures without a word.
+   */
+  function resetOptions() {
+    form.reset();
+    sizeAuto = true;
+    qualityTouched = false;
+    lockedSide = 'w';
+    currentUnit = 'px';
+    delete widthInput.dataset.exact;
+    delete heightInput.dataset.exact;
+    presetHint.hidden = true;
+    clearRunError();
+    applyPageSettings();
+    refreshOptionsUI();
+  }
+  applyPageSettings();
   if (more.open === false && data.initialMode === 'keep') more.open = true;
   resultsView.hidden = true;
   refreshOptionsUI();

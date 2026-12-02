@@ -88,6 +88,8 @@ const clientData = {
       <div class="field">
         <label for="opt-preset">{t(lang, 'tool.options.preset')}</label>
         <select id="opt-preset" data-preset>
+          <!-- the default: every picture keeps its own width and height (tool-client.ts, ORIGINAL) -->
+          <option value="original">{t(lang, 'tool.options.presetOriginal')}</option>
           <option value="">{t(lang, 'tool.options.presetNone')}</option>
           {
             groups.map((g) => (

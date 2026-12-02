@@ -152,3 +152,16 @@ Owner said yes to adding the three words to the rest of the descriptions: 53 des
 answer pages, guides and the FAQ keep the answer first; legal pages and the six pages of 30 November unchanged). The wording per language,
 the rules and the English before/after are in docs/description-changes-review.md. The language texts are AI-written and script-checked
 (length, lead wording, numbers), not read by native speakers. Compare Search Console after the December core update.
+
+## 2026-12-03: sitemap dates, and fewer dead ends in the tools
+
+- Every sitemap address had the date of the last build, so Google had no reason to trust any of them. Now a page's date moves only
+  when its title, description or written content changes (tools and buttons do not count). `npm run build` does it and keeps the
+  dates in src/data/lastmod.json: **commit that file with each release.** Seeded with 2026-12-02, the last day all pages changed.
+- `<meta name="robots" content="max-image-preview:large">` so results may show large pictures.
+- Usability (visitors who give up do not come back): "Original size" is the default (two pictures of different sizes no longer
+  show an error); "Compress image" and re-saving never make a file bigger (was up to 47% bigger); "Start over" restores the
+  page's own settings; "Create PDF" is also right under the added pictures.
+- Not done on purpose: new pages, title churn during the core update, filler text.
+- What can move impressions now is mostly outside the code: Google crawling the 510 waiting pages, the December core update, and
+  links from other sites (see "Links from other sites" above).

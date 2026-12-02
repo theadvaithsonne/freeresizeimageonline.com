@@ -49,7 +49,8 @@
       "exact": "Donner au fichier exactement ce poids",
       "exactNote": "Le fichier aura exactement ce poids, tel que votre ordinateur l’affiche. Si un formulaire le juge encore trop lourd, désactivez cette option.",
       "sharp": "Garder des pixels nets (pour le pixel art)",
-      "popular": "Tailles courantes"
+      "popular": "Tailles courantes",
+      "presetOriginal": "Taille d'origine"
     },
     "actions": {
       "resize": "Redimensionner les images",

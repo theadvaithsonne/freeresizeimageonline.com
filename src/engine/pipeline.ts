@@ -141,9 +141,36 @@ export async function processImage(
     } else {
       await load(1);
       throwIfCancelled(signal);
-      const out = await encode(quality, true);
+      let out = await encode(quality, true);
+      let used = quality;
+      // Nobody asked for a bigger file (own format, no more pixels, quality left alone) but saving made it bigger: lower the
+      // quality until it is no bigger than the file that came in (see ResizeOptions.noGrow). PNG is lossless: left as it is.
+      if (
+        options.noGrow &&
+        format !== 'png' &&
+        format === formatFromMime(file.type) &&
+        out.size > file.size &&
+        finalWidth * finalHeight <= decoded.width * decoded.height
+      ) {
+        const fit = await fitToTargetSize({
+          targetBytes: file.size,
+          qualityAdjustable: true,
+          minScale: 1,
+          minQuality: 0.4,
+          maxQuality: quality,
+          encode: async (q) => {
+            const o = await encode(q, true);
+            return { size: o.size, data: o.blob };
+          },
+          checkCancelled: () => throwIfCancelled(signal),
+        });
+        if (fit.reachedTarget) {
+          out = { blob: fit.data, size: fit.size };
+          used = fit.quality;
+        }
+      }
       result.blob = out.blob;
-      result.quality = format === 'png' ? undefined : quality;
+      result.quality = format === 'png' ? undefined : used;
     }
 
     return {
