@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Hướng dẫn giảm dung lượng, đổi định dạng và kích thước ảnh",
-      "description": "Hướng dẫn dễ hiểu để làm ảnh nhẹ hơn, chọn giữa JPG, PNG và WebP, và đưa ảnh vừa giới hạn dung lượng khi nộp biểu mẫu online.",
+      "description": "Hướng dẫn dễ hiểu: làm ảnh nhẹ hơn, chọn JPG, PNG hay WebP, vừa giới hạn của biểu mẫu. Kèm công cụ đổi kích thước. Miễn phí, không giới hạn, không cần đăng ký.",
       "h1": "Hướng dẫn về kích thước ảnh",
       "intro": "Những hướng dẫn ngắn gọn, thực tế cho các câu hỏi được hỏi nhiều nhất: làm sao để ảnh nhẹ hơn mà không xấu đi, nên chọn định dạng tệp nào, và làm sao để một bức ảnh vượt qua biểu mẫu online có giới hạn dung lượng nghiêm ngặt.",
       "items": [
@@ -44,7 +44,7 @@
     },
     "reduce": {
       "title": "Cách giảm dung lượng ảnh mà không mất chất lượng - 4 bước",
-      "description": "4 bước giảm dung lượng ảnh mà mắt khó nhận ra khác biệt: đổi kích thước, chọn đúng định dạng, hạ chất lượng nhẹ và xóa dữ liệu ẩn.",
+      "description": "4 bước thu nhỏ ảnh mà không thấy khác biệt: đổi kích thước, chọn đúng định dạng, hạ nhẹ chất lượng, xóa dữ liệu ẩn. Miễn phí, không giới hạn, không cần đăng ký.",
       "h1": "Cách giảm dung lượng ảnh mà không mất chất lượng",
       "intro": "Một bức ảnh chụp bằng điện thoại đời mới có thể nặng 3 đến 8 MB. Con số đó lớn hơn nhiều so với nhu cầu của một trang web, một email hay một biểu mẫu online. Tin vui là phần lớn ảnh có thể nhẹ đi 70 đến 95% mà trên màn hình vẫn gần như giữ nguyên. Hướng dẫn này giải thích điều gì làm tệp ảnh nặng và cách thu gọn nó trong bốn bước.",
       "sections": [
@@ -112,7 +112,7 @@
     },
     "formats": {
       "title": "So sánh JPG, PNG và WebP: chọn định dạng ảnh nào cho đúng?",
-      "description": "So sánh rõ ràng JPG, PNG và WebP về dung lượng tệp, chất lượng, nền trong suốt và khả năng tương thích, cùng cách chọn định dạng phù hợp.",
+      "description": "So sánh JPG, PNG và WebP: dung lượng, chất lượng, nền trong suốt, độ tương thích và cách chọn. Chuyển đổi ngay. Miễn phí, không giới hạn, không cần đăng ký.",
       "h1": "JPG, PNG hay WebP: nên dùng định dạng nào?",
       "intro": "Cùng một bức ảnh có thể nặng 200 KB khi lưu JPG, 1,5 MB khi lưu PNG và 140 KB khi lưu WebP. Định dạng thay đổi dung lượng, hình thức và nơi bạn có thể dùng tệp. Hướng dẫn này giải thích mỗi định dạng mạnh nhất ở điểm nào để bạn chọn đúng chỉ trong vài giây.",
       "sections": [
@@ -176,7 +176,7 @@
     },
     "forms": {
       "title": "Kích thước ảnh khi nộp biểu mẫu online: giới hạn KB, pixel",
-      "description": "Cách đáp ứng yêu cầu tải ảnh và chữ ký: đọc giới hạn KB và pixel, đưa ảnh xuống dưới 20, 50 hoặc 200 KB, và sửa các lỗi tải lên thường gặp.",
+      "description": "Biểu mẫu từ chối ảnh? Miễn phí, không giới hạn, không cần đăng ký: đưa ảnh xuống dưới 20, 50 hoặc 200 KB, đúng pixel và định dạng, sửa lỗi tải lên thường gặp.",
       "h1": "Kích thước ảnh khi nộp biểu mẫu online: giới hạn KB, pixel và định dạng",
       "intro": "Đăng ký thi, cổng tuyển dụng, hồ sơ visa và biểu mẫu của cơ quan nhà nước thường từ chối ảnh vì một trong ba lý do: tệp quá nặng, kích thước sai, hoặc định dạng không được chấp nhận. Mỗi yêu cầu đều có thể đáp ứng trong một phút khi bạn biết cách đọc nó. Hướng dẫn này chỉ cách làm.",
       "sections": [

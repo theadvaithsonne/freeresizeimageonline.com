@@ -140,7 +140,7 @@
   },
   "kb": {
     "title": "Giảm dung lượng ảnh online - Xuống 20, 50, 100, 200 KB",
-    "description": "Giảm dung lượng ảnh online miễn phí: giảm KB ảnh xuống 10, 20, 50, 100, 200 hoặc 500 KB để nộp hồ sơ, biểu mẫu mà ảnh vẫn nét. Không cần đăng ký, ảnh riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh xuống 10, 20, 30, 50, 100, 200 hoặc 500 KB cho biểu mẫu, tải lên. Ảnh riêng tư trên thiết bị.",
     "h1": "Giảm dung lượng ảnh online, giảm KB ảnh (20 KB, 50 KB, 100 KB, 200 KB)",
     "intro": "Nhiều biểu mẫu online, cổng thi và trang tuyển dụng từ chối ảnh vượt quá giới hạn dung lượng như 50 KB hoặc 200 KB. Công cụ này thu nhỏ ảnh của bạn cho vừa giới hạn đã chọn, đồng thời giữ chất lượng tốt nhất có thể.",
     "steps": [
@@ -189,7 +189,7 @@
   },
   "cm": {
     "title": "Đổi kích thước ảnh theo cm, mm, inch - Ảnh 3x4, 4x6",
-    "description": "Đổi kích thước ảnh theo cm online miễn phí: đặt đúng kích thước ảnh 3x4, 4x6 theo cm, mm, inch, đổi cm sang pixel theo DPI. Không cần đăng ký, ảnh riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đặt kích thước ảnh chính xác theo cm, mm hoặc inch với DPI phù hợp. Ảnh riêng tư trên thiết bị của bạn.",
     "h1": "Đổi kích thước ảnh theo cm, mm hoặc inch (ảnh 3x4, 4x6)",
     "intro": "In ảnh và các biểu mẫu chính thức thường yêu cầu kích thước theo centimet hoặc inch thay vì pixel. Bạn chỉ cần nhập kích thước và DPI, công cụ sẽ tự tính ra số pixel.",
     "steps": [
@@ -238,7 +238,7 @@
   },
   "passport": {
     "title": "Kích thước ảnh hộ chiếu, visa - Bao nhiêu pixel, mm, inch",
-    "description": "Kích thước ảnh hộ chiếu và ảnh visa theo quốc gia, bao nhiêu mm, inch và pixel (35x45 mm, 2x2 inch), kèm công cụ miễn phí để đổi kích thước ảnh cho khớp.",
+    "description": "Kích thước ảnh hộ chiếu, visa theo quốc gia (mm, inch, pixel). Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh cho khớp, như 2x2 inch, 35x45 mm.",
     "h1": "Kích thước ảnh hộ chiếu và visa",
     "intro": "Mỗi quốc gia yêu cầu một kích thước ảnh khác nhau. Hãy chọn quốc gia của bạn trong danh sách Mẫu có sẵn để cắt và đổi kích thước ảnh đúng số đo ở mức 300 DPI.",
     "note": "Quy định có thể thay đổi, và mỗi hồ sơ có thể có thêm yêu cầu riêng như màu nền, kích thước đầu hoặc không đeo kính. Hãy luôn kiểm tra hướng dẫn chính thức trước khi nộp. Công cụ này chỉ đặt kích thước; nó không kiểm tra kích thước đầu hay màu nền.",
@@ -289,7 +289,7 @@
   },
   "social": {
     "title": "Kích thước ảnh Facebook, Instagram, YouTube - Đổi online",
-    "description": "Kích thước ảnh Facebook, Instagram, thumbnail YouTube, X, LinkedIn và Pinterest, kèm công cụ miễn phí đổi kích thước ảnh mạng xã hội vừa khung, không bị cắt.",
+    "description": "Kích thước ảnh mạng xã hội cho Instagram, Facebook, YouTube, X, LinkedIn, Pinterest. Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh vừa khung.",
     "h1": "Kích thước ảnh Facebook, Instagram, YouTube và mạng xã hội",
     "intro": "Bài đăng đẹp nhất khi ảnh đã có đúng tỷ lệ. Hãy chọn một nền tảng trong danh sách Mẫu có sẵn, công cụ sẽ cắt và đổi kích thước ảnh cho khớp.",
     "note": "Các nền tảng thỉnh thoảng cập nhật khuyến nghị của họ. Đây là những kích thước được dùng rộng rãi và phù hợp với các định dạng hiện nay.",
@@ -339,7 +339,7 @@
   },
   "convert": {
     "title": "Chuyển đổi ảnh JPG, PNG, WebP - Đổi đuôi ảnh online",
-    "description": "Chuyển đổi ảnh giữa JPG, PNG và WebP, đổi đuôi ảnh online miễn phí. Không cần đăng ký, không tải lên, tự chọn chất lượng. Dùng được trên điện thoại và máy tính.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển đổi ảnh giữa JPG, PNG và WebP online, tự chọn chất lượng. Không tải lên. Dùng trên điện thoại và máy tính.",
     "h1": "Chuyển đổi ảnh giữa JPG, PNG và WebP",
     "intro": "Chọn định dạng bạn cần, công cụ sẽ chuyển đổi mọi ảnh bạn thêm vào. Không có gì được tải lên.",
     "steps": [
@@ -384,7 +384,7 @@
   },
   "compress": {
     "title": "Nén ảnh online - Giảm dung lượng ảnh miễn phí",
-    "description": "Nén ảnh online miễn phí: làm ảnh JPG, PNG nhẹ hơn mà vẫn nét, hoặc nén ảnh dưới 1MB, 200KB. Không cần đăng ký, không tải lên, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: nén ảnh mà không thấy giảm chất lượng, hoặc giảm dung lượng xuống giới hạn KB bạn đặt. Không tải lên.",
     "h1": "Nén ảnh online",
     "intro": "Ảnh nhẹ hơn thì tải nhanh hơn, gửi email dễ hơn và tiết kiệm bộ nhớ. Công cụ mã hóa lại ảnh của bạn bằng các bộ nén hiện đại và cho phép bạn đặt mức chất lượng hoặc dung lượng tệp tối đa.",
     "steps": [
@@ -434,7 +434,7 @@
   },
   "kb20": {
     "title": "Giảm dung lượng ảnh xuống 20KB online - Miễn phí",
-    "description": "Giảm dung lượng ảnh xuống 20KB online miễn phí: thu nhỏ ảnh hoặc chữ ký còn 20 KB trở xuống ngay trong trình duyệt. Không cần đăng ký, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh hoặc chữ ký xuống 20 KB ngay trong trình duyệt. Ảnh không rời thiết bị của bạn.",
     "h1": "Giảm dung lượng ảnh xuống 20 KB",
     "intro": "Giới hạn 20 KB thường gặp với ảnh thẻ cỡ nhỏ và chữ ký trong biểu mẫu thi tuyển, tuyển dụng và hồ sơ hành chính. Bạn chỉ cần thêm ảnh, công cụ sẽ hạ chất lượng từng bước và chỉ thu nhỏ ảnh khi thật sự cần, cho đến khi tệp nhỏ hơn 20 KB.",
     "blurb": "Đưa ảnh hoặc chữ ký xuống dưới 20 KB.",
@@ -487,7 +487,7 @@
   },
   "kb50": {
     "title": "Giảm dung lượng ảnh xuống dưới 50KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 50KB online miễn phí: nén ảnh JPG còn 50 KB trở xuống cho biểu mẫu thi, cổng tuyển dụng, tải giấy tờ. Không cần đăng ký, riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: nén ảnh xuống 50 KB cho biểu mẫu thi, cổng tuyển dụng, tải giấy tờ. Riêng tư, ngay trong trình duyệt.",
     "h1": "Giảm dung lượng ảnh xuống dưới 50 KB",
     "intro": "50 KB là một trong những giới hạn được yêu cầu nhiều nhất cho ảnh thẻ cỡ hộ chiếu trên các biểu mẫu đăng ký online. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp JPG dưới 50 KB mà vẫn rõ nét.",
     "blurb": "Đưa ảnh xuống dưới 50 KB cho biểu mẫu và cổng thông tin.",
@@ -540,7 +540,7 @@
   },
   "kb100": {
     "title": "Giảm dung lượng ảnh xuống dưới 100KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh xuống dưới 100KB online miễn phí, nén ảnh JPG dưới 100 KB để nộp hồ sơ xin việc, KYC, tải tài liệu. Không cần đăng ký, ảnh riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh xuống 100 KB để nộp hồ sơ xin việc, KYC, tải tài liệu. Hoàn toàn riêng tư, trong trình duyệt.",
     "h1": "Giảm dung lượng ảnh xuống dưới 100 KB",
     "intro": "100 KB là giới hạn thường gặp với ảnh hồ sơ, bản quét giấy tờ tùy thân và ảnh đại diện. Thêm ảnh của bạn để nhận tệp JPG dưới 100 KB với chất lượng cao nhất vẫn vừa giới hạn.",
     "blurb": "Đưa ảnh xuống dưới 100 KB cho hồ sơ và KYC.",
@@ -593,7 +593,7 @@
   },
   "kb200": {
     "title": "Giảm dung lượng ảnh xuống dưới 200KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 200KB online miễn phí: nén ảnh JPG còn 200 KB trở xuống cho visa, KYC và cổng dịch vụ công. Không cần đăng ký, chạy trong trình duyệt.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: nén ảnh xuống 200 KB cho visa, KYC và cổng dịch vụ công. Chạy trong trình duyệt, không tải lên.",
     "h1": "Giảm dung lượng ảnh xuống dưới 200 KB",
     "intro": "200 KB là giới hạn trên thường gặp với ảnh visa, giấy tờ KYC và hồ sơ gửi cơ quan nhà nước. Thêm ảnh của bạn và tải về tệp JPG dưới 200 KB giữ được nhiều chi tiết nhất có thể.",
     "blurb": "Đưa ảnh xuống dưới 200 KB cho visa và hồ sơ hành chính.",
@@ -646,7 +646,7 @@
   },
   "signature": {
     "title": "Chỉnh kích thước ảnh chữ ký online - Giảm còn 10-20KB",
-    "description": "Chỉnh kích thước ảnh chữ ký online miễn phí: giảm ảnh chữ ký xuống 10 KB hoặc 20 KB và số pixel cụ thể cho biểu mẫu. Không cần đăng ký, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh chữ ký về 10 KB hoặc 20 KB và số pixel cụ thể cho biểu mẫu online. Ảnh ở lại trên thiết bị.",
     "h1": "Chỉnh kích thước ảnh chữ ký",
     "intro": "Biểu mẫu online thường cần một ảnh chữ ký nhỏ và rõ: vài KB, và thường có chiều rộng và chiều cao cố định. Hãy thêm ảnh chụp hoặc bản quét chữ ký của bạn để nhận tệp đạt cả dung lượng lẫn kích thước pixel.",
     "blurb": "Đổi kích thước chữ ký theo dung lượng biểu mẫu yêu cầu.",
@@ -699,7 +699,7 @@
   },
   "pngToJpg": {
     "title": "Chuyển PNG sang JPG online - Miễn phí, không tải lên",
-    "description": "Chuyển PNG sang JPG online miễn phí, chuyển hàng loạt ảnh PNG thành JPG nhẹ hơn ngay trong trình duyệt. Không cần đăng ký, không tải lên, tự chọn chất lượng.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển PNG sang JPG ngay trong trình duyệt để có tệp nhẹ hơn. Tự chọn chất lượng, không tải lên.",
     "h1": "Chuyển PNG sang JPG",
     "intro": "Biến ảnh PNG thành tệp JPG nhẹ hơn chỉ trong một bước. JPG được chấp nhận hầu như ở mọi nơi và nhẹ hơn nhiều với ảnh chụp. Thêm các tệp PNG, nhấn nút rồi tải về các tệp JPG, hoặc một tệp ZIP chứa tất cả.",
     "blurb": "Biến ảnh PNG thành tệp JPG nhẹ hơn.",
@@ -752,7 +752,7 @@
   },
   "jpgToPng": {
     "title": "Chuyển JPG sang PNG online - Miễn phí, không tải lên",
-    "description": "Chuyển JPG sang PNG online miễn phí, đổi jpg sang png hàng loạt trong trình duyệt. Không cần đăng ký, không tải lên, không watermark, dùng trên điện thoại.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển JPG sang PNG ngay trong trình duyệt. Không tải lên, không watermark, dùng được trên điện thoại và máy tính.",
     "h1": "Chuyển JPG sang PNG",
     "intro": "Cần PNG cho logo, công cụ thiết kế hoặc biểu mẫu không nhận JPG? Hãy thêm các tệp JPG và tải về tệp PNG không làm giảm chất lượng chỉ trong một bước. Mọi thứ chạy ngay trong trình duyệt.",
     "blurb": "Biến ảnh JPG thành tệp PNG không làm giảm chất lượng.",
@@ -805,7 +805,7 @@
   },
   "webpToJpg": {
     "title": "Chuyển WebP sang JPG online - Miễn phí, không tải lên",
-    "description": "Chuyển WebP sang JPG online miễn phí, đổi webp sang jpg hàng loạt để mở được ở mọi nơi. Không cần đăng ký, không tải lên, dùng được trên điện thoại và máy tính.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển WebP sang JPG để ảnh mở được ở mọi nơi. Không tải lên, dùng được trên điện thoại và máy tính.",
     "h1": "Chuyển WebP sang JPG",
     "intro": "Các website thường lưu ảnh dưới dạng WebP, nhưng nhiều phần mềm, máy in và biểu mẫu tải lên chỉ nhận JPG. Hãy thêm ảnh WebP và tải về các tệp JPG mở được ở mọi nơi.",
     "blurb": "Biến ảnh WebP thành tệp JPG mở được ở mọi nơi.",
@@ -858,14 +858,14 @@
   },
   "faq": {
     "title": "Hỏi đáp - Đổi kích thước, nén và chuyển đổi ảnh",
-    "description": "Giải đáp câu hỏi thường gặp: giảm ảnh xuống KB, kích thước theo cm, ảnh hộ chiếu, nén ảnh và chuyển đổi JPG, PNG, WebP.",
+    "description": "Giải đáp về giảm dung lượng ảnh xuống KB, kích thước theo cm, ảnh hộ chiếu, nén ảnh và chuyển đổi JPG, PNG, WebP. Miễn phí, không giới hạn, không cần đăng ký.",
     "h1": "Câu hỏi thường gặp",
     "intro": "Trả lời nhanh về công cụ đổi kích thước ảnh miễn phí, chia theo tác vụ. Mọi thứ chạy ngay trong trình duyệt nên ảnh của bạn không bao giờ bị tải lên.",
     "jump": "Đi tới"
   },
   "kb10": {
     "title": "Giảm dung lượng ảnh xuống 10KB online - Miễn phí",
-    "description": "Giảm dung lượng ảnh xuống 10KB online miễn phí: thu nhỏ ảnh hoặc chữ ký còn 10 KB trở xuống trong trình duyệt. Không cần đăng ký, không tải lên, ảnh riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh hoặc chữ ký xuống 10 KB ngay trong trình duyệt. Không tải lên, ảnh riêng tư.",
     "h1": "Giảm dung lượng ảnh xuống 10 KB",
     "intro": "10 KB là giới hạn rất nhỏ, thường gặp với chữ ký, ảnh thu nhỏ và các ô ảnh cỡ nhỏ trong biểu mẫu đăng ký. Trang này đặt sẵn giới hạn 10 KB cho bạn: thêm ảnh rồi tải về tệp JPG dưới 10 KB.",
     "blurb": "Đưa chữ ký hoặc ảnh nhỏ xuống dưới 10 KB.",
@@ -918,7 +918,7 @@
   },
   "kb30": {
     "title": "Giảm dung lượng ảnh xuống 30KB online - Miễn phí",
-    "description": "Giảm dung lượng ảnh xuống 30KB online miễn phí: nén ảnh hoặc chữ ký còn 30 KB trở xuống cho biểu mẫu và cổng thi. Không cần đăng ký, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: nén ảnh hoặc chữ ký xuống 30 KB cho biểu mẫu và cổng thi. Ảnh ở lại trên thiết bị của bạn.",
     "h1": "Giảm dung lượng ảnh xuống 30 KB",
     "intro": "Giới hạn 30 KB thường gặp trong biểu mẫu thi, tuyển dụng và hồ sơ hành chính, nơi ảnh và chữ ký được tải lên ở các ô riêng. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp JPG dưới 30 KB.",
     "blurb": "Đưa ảnh xuống dưới 30 KB cho biểu mẫu đăng ký.",
@@ -971,7 +971,7 @@
   },
   "kb500": {
     "title": "Giảm dung lượng ảnh xuống dưới 500KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 500KB online miễn phí: nén ảnh JPG còn 500 KB trở xuống cho email, hồ sơ xin việc, tải lên mà vẫn nét. Không cần đăng ký, riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: nén ảnh xuống 500 KB cho email, hồ sơ xin việc, tải lên, vẫn nét. Ảnh riêng tư.",
     "h1": "Giảm dung lượng ảnh xuống dưới 500 KB",
     "intro": "500 KB là giới hạn thường gặp với tệp đính kèm email, hồ sơ xin việc và các biểu mẫu tải lên vẫn muốn ảnh đẹp. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp dưới 500 KB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 500 KB mà vẫn sắc nét.",
@@ -1024,7 +1024,7 @@
   },
   "mb1": {
     "title": "Giảm dung lượng ảnh xuống dưới 1MB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh xuống dưới 1MB online miễn phí: nén ảnh JPG dưới 1 MB cho email, biểu mẫu, tải lên mà vẫn nét. Không cần đăng ký, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh xuống 1 MB cho email, biểu mẫu, tải lên mà không giảm nét. Ảnh ở lại trên thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống dưới 1 MB",
     "intro": "Giới hạn 1 MB thường gặp ở dịch vụ email, biểu mẫu đăng ký và các website cho phép tải ảnh lên. Trang này đặt sẵn giới hạn cho bạn: thêm ảnh rồi tải về tệp dưới 1 MB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 1 MB để gửi email và tải lên.",
@@ -1077,7 +1077,7 @@
   },
   "pixels": {
     "title": "Đổi kích thước ảnh theo pixel - Resize ảnh online",
-    "description": "Đổi kích thước ảnh theo pixel online miễn phí: resize ảnh đúng chiều rộng, chiều cao như 1920x1080, 512x512, giữ tỷ lệ hoặc cắt. Không cần đăng ký, riêng tư.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh theo pixel (chiều rộng, chiều cao tùy ý), giữ tỷ lệ, vừa khung hoặc cắt. Ảnh không rời thiết bị.",
     "h1": "Đổi kích thước ảnh theo pixel",
     "intro": "Đặt chính xác chiều rộng và chiều cao của ảnh theo pixel, cho website, biểu mẫu đăng ký, ảnh thu nhỏ hoặc bài đăng mạng xã hội. Thêm ảnh, nhập kích thước rồi tải kết quả về. Tỷ lệ khung hình được khóa theo mặc định nên ảnh không bị kéo giãn.",
     "blurb": "Đặt chính xác chiều rộng và chiều cao theo pixel.",
@@ -1130,7 +1130,7 @@
   },
   "bulk": {
     "title": "Resize ảnh hàng loạt online - Đổi kích thước nhiều ảnh",
-    "description": "Resize ảnh hàng loạt online: đổi kích thước ảnh hàng loạt, hàng trăm ảnh cùng lúc về một kích thước hoặc giới hạn KB, tải về ZIP. Miễn phí, không cần đăng ký.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước hàng loạt hàng trăm ảnh về một kích thước hoặc giới hạn KB, tải về ZIP. Riêng tư, trong trình duyệt.",
     "h1": "Resize ảnh hàng loạt - đổi kích thước nhiều ảnh cùng lúc",
     "intro": "Đổi kích thước nhiều ảnh chỉ trong một lần. Thêm cả thư mục ảnh, chọn một kích thước hoặc một giới hạn dung lượng cho tất cả rồi tải kết quả về trong một tệp ZIP. Mọi thứ diễn ra trên thiết bị của bạn, nên không phải tải lên và không phải chờ đợi.",
     "blurb": "Đổi kích thước nhiều ảnh cùng lúc và tải về tệp ZIP.",
@@ -1183,7 +1183,7 @@
   },
   "jpgToWebp": {
     "title": "Chuyển JPG sang WebP online - Miễn phí, không tải lên",
-    "description": "Chuyển JPG sang WebP online trong trình duyệt để có tệp nhẹ hơn và trang web tải nhanh hơn. Miễn phí, không cần đăng ký, không tải lên, bạn tự chọn chất lượng.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển JPG sang WebP ngay trong trình duyệt để tệp nhẹ hơn, trang tải nhanh hơn. Không tải lên, tự chọn chất lượng.",
     "h1": "Chuyển JPG sang WebP",
     "intro": "Tệp WebP thường nhẹ hơn tệp JPG ở cùng chất lượng, giúp website tải nhanh hơn. Thêm ảnh JPG của bạn và tải về tệp WebP chỉ trong vài giây. Không có gì được tải lên: việc chuyển đổi diễn ra trên thiết bị của bạn.",
     "blurb": "Biến ảnh JPG thành tệp WebP nhẹ hơn.",
@@ -1236,7 +1236,7 @@
   },
   "pngToWebp": {
     "title": "Chuyển PNG sang WebP online - Miễn phí, không tải lên",
-    "description": "Chuyển PNG sang WebP online trong trình duyệt: tệp nhẹ hơn nhiều và giữ được nền trong suốt. Miễn phí, không cần đăng ký, không tải lên, bạn tự chọn chất lượng.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển PNG sang WebP ngay trong trình duyệt, tệp nhẹ hơn nhiều mà vẫn giữ nền trong suốt. Không tải lên.",
     "h1": "Chuyển PNG sang WebP",
     "intro": "Tệp PNG có thể rất nặng, nhất là với ảnh chụp và ảnh chụp màn hình. WebP vẫn giữ được nền trong suốt và thường nhẹ hơn nhiều. Thêm ảnh PNG của bạn và tải về tệp WebP chỉ trong vài giây. Không có gì được tải lên: việc chuyển đổi diễn ra trên thiết bị của bạn.",
     "blurb": "Biến ảnh PNG thành tệp WebP nhẹ hơn nhiều.",
@@ -1289,7 +1289,7 @@
   },
   "kb300": {
     "title": "Giảm dung lượng ảnh xuống dưới 300KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 300KB online miễn phí: nén ảnh JPG còn 300 KB trở xuống cho biểu mẫu, tải lên mà vẫn nét. Không cần đăng ký, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh xuống 300 KB cho biểu mẫu, tải lên, vẫn nét. Ảnh ở lại trên thiết bị của bạn.",
     "h1": "Giảm dung lượng ảnh xuống dưới 300 KB",
     "intro": "Nhiều biểu mẫu đăng ký, cổng thi và website yêu cầu ảnh nặng tối đa 300 KB. Trang này đặt sẵn giới hạn đó cho bạn: thêm ảnh rồi tải về tệp dưới 300 KB mà vẫn rõ nét.",
     "blurb": "Đưa ảnh xuống dưới 300 KB cho biểu mẫu và tải lên.",
@@ -1342,7 +1342,7 @@
   },
   "mb2": {
     "title": "Giảm dung lượng ảnh xuống dưới 2MB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh xuống dưới 2MB online miễn phí: nén ảnh JPG còn 2 MB trở xuống cho email, biểu mẫu, tải lên mà gần như không giảm nét. Không cần đăng ký.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh xuống 2 MB cho email, biểu mẫu, tải lên, gần như không giảm nét. Ảnh ở lại trên thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống dưới 2 MB",
     "intro": "Dịch vụ email, biểu mẫu đăng ký và trang tải lên thường chỉ nhận ảnh tối đa 2 MB, trong khi ảnh điện thoại thường nặng hơn. Thêm ảnh rồi tải về tệp dưới 2 MB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 2 MB để gửi email và tải lên.",
@@ -1395,7 +1395,7 @@
   },
   "imageToPdf": {
     "title": "Chuyển ảnh sang PDF online - Miễn phí, ghép nhiều ảnh",
-    "description": "Chuyển ảnh sang PDF online miễn phí: ghép ảnh JPG, PNG, WebP thành một tệp PDF ngay trong trình duyệt. Chọn A4 hoặc Letter. Không tải lên, không watermark.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: ghép ảnh JPG, PNG, WebP thành một tệp PDF trong trình duyệt. Chọn A4 hoặc Letter. Không tải lên, không watermark.",
     "h1": "Chuyển ảnh sang PDF",
     "intro": "Biến một hoặc nhiều ảnh thành một tệp PDF duy nhất. Thêm ảnh, sắp xếp theo thứ tự bạn muốn, chọn khổ giấy rồi tải PDF về. Tệp được tạo ngay trên thiết bị nên ảnh không bao giờ bị tải lên, không có watermark và không giới hạn số lần dùng.",
     "blurb": "Ghép ảnh thành một tệp PDF, ngay trên thiết bị của bạn.",
@@ -1453,7 +1453,7 @@
   },
   "jpgToPdf": {
     "title": "Chuyển JPG sang PDF online - Miễn phí, không tải lên",
-    "description": "Chuyển JPG sang PDF online miễn phí: biến một hoặc nhiều ảnh JPG thành PDF ngay trong trình duyệt. Chọn A4 hoặc Letter. Không tải lên, không watermark.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: biến một hoặc nhiều ảnh JPG thành PDF trong trình duyệt. Chọn A4 hoặc Letter, giữ đúng thứ tự. Không watermark.",
     "h1": "Chuyển JPG sang PDF",
     "intro": "Tạo PDF từ ảnh JPG của bạn. Thêm một hoặc nhiều ảnh, sắp xếp đúng thứ tự rồi tải về một tệp PDF duy nhất. Công cụ chạy ngay trên thiết bị nên không có gì bị tải lên và không có watermark.",
     "blurb": "Biến ảnh JPG thành một tệp PDF.",
@@ -1510,7 +1510,7 @@
   },
   "pngToPdf": {
     "title": "Chuyển PNG sang PDF online - Miễn phí, không tải lên",
-    "description": "Chuyển PNG sang PDF online miễn phí: biến ảnh PNG và ảnh chụp màn hình thành PDF ngay trong trình duyệt. Chọn A4 hoặc Letter. Không tải lên, không watermark.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: biến ảnh chụp màn hình và PNG thành một PDF trong trình duyệt. Chọn A4 hoặc Letter. Không tải lên, không watermark.",
     "h1": "Chuyển PNG sang PDF",
     "intro": "Tạo PDF từ ảnh PNG và ảnh chụp màn hình của bạn. Thêm một hoặc nhiều ảnh, sắp xếp đúng thứ tự rồi tải về một tệp PDF duy nhất. Công cụ chạy ngay trên thiết bị nên không có gì bị tải lên và không có watermark.",
     "blurb": "Biến ảnh PNG và ảnh chụp màn hình thành PDF.",
@@ -1567,7 +1567,7 @@
   },
   "cmToPx": {
     "title": "Đổi cm sang pixel online - Công cụ miễn phí (300 DPI)",
-    "description": "Đổi cm sang pixel online miễn phí: nhập số cm, chọn DPI và nhận ngay kích thước pixel chính xác cho in ấn, ảnh hộ chiếu và biểu mẫu. Chạy ngay trên thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đổi cm sang pixel. Nhập số cm, chọn DPI và nhận kích thước pixel chính xác cho in ấn, ảnh hộ chiếu và biểu mẫu.",
     "h1": "Đổi cm sang pixel",
     "intro": "Nhập kích thước theo centimet và xem nó bằng bao nhiêu pixel ở mức DPI của bạn. Công cụ cũng hiển thị các cỡ in phổ biến theo pixel và có liên kết đến công cụ đổi kích thước ảnh miễn phí, để bạn đưa ảnh về đúng kích thước đó.",
     "blurb": "Quy đổi centimet sang pixel ở mọi mức DPI.",
@@ -1620,7 +1620,7 @@
   },
   "inToPx": {
     "title": "Đổi inch sang pixel online - Công cụ miễn phí",
-    "description": "Đổi inch sang pixel online miễn phí: nhập số inch, chọn DPI và nhận ngay kích thước pixel chính xác cho ảnh in, tài liệu và biểu mẫu. Chạy ngay trên thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đổi inch sang pixel. Nhập số inch, chọn DPI và nhận kích thước pixel chính xác cho ảnh in, tài liệu và biểu mẫu.",
     "h1": "Đổi inch sang pixel",
     "intro": "Nhập kích thước theo inch và xem nó bằng bao nhiêu pixel ở mức DPI của bạn. Công cụ cũng hiển thị các cỡ in phổ biến theo pixel và có liên kết đến công cụ đổi kích thước ảnh miễn phí, để bạn đưa ảnh về đúng kích thước đó.",
     "blurb": "Quy đổi inch sang pixel ở mọi mức DPI.",
@@ -1673,7 +1673,7 @@
   },
   "mmToPx": {
     "title": "Đổi mm sang pixel online - Công cụ miễn phí (300 DPI)",
-    "description": "Đổi mm sang pixel online miễn phí: nhập số mm, chọn DPI và nhận ngay kích thước pixel cho ảnh hộ chiếu, ảnh thẻ và biểu mẫu. Chạy ngay trên thiết bị của bạn.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: đổi mm sang pixel. Nhập số mm, chọn DPI và nhận kích thước chính xác cho ảnh hộ chiếu, ảnh thẻ và biểu mẫu.",
     "h1": "Đổi mm sang pixel",
     "intro": "Nhập kích thước theo milimet và xem nó bằng bao nhiêu pixel ở mức DPI của bạn. Rất tiện cho ảnh hộ chiếu và ảnh thẻ, vốn được cho theo milimet. Công cụ có liên kết đến công cụ đổi kích thước ảnh miễn phí, để bạn đưa ảnh về đúng kích thước đó.",
     "blurb": "Quy đổi milimet sang pixel ở mọi mức DPI.",
@@ -1726,7 +1726,7 @@
   },
   "pxToCm": {
     "title": "Chuyển pixel sang cm online - Công cụ miễn phí (DPI)",
-    "description": "Chuyển pixel sang cm online miễn phí: nhập số pixel, chọn DPI và nhận kích thước in theo cm, mm hoặc inch. Chạy ngay trên thiết bị, không cần đăng ký.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển pixel sang cm. Nhập số pixel, chọn DPI và nhận kích thước in theo cm, mm hoặc inch.",
     "h1": "Chuyển pixel sang cm",
     "intro": "Nhập kích thước theo pixel và xem ảnh in ra lớn bao nhiêu centimet ở mức DPI của bạn. Công cụ cũng hiển thị các cỡ in phổ biến theo pixel và có liên kết đến công cụ đổi kích thước ảnh miễn phí.",
     "blurb": "Quy đổi pixel sang centimet ở mọi mức DPI.",
@@ -1779,7 +1779,7 @@
   },
   "webpToPng": {
     "title": "Chuyển WebP sang PNG online - Miễn phí, không tải lên",
-    "description": "Chuyển WebP sang PNG online miễn phí: biến ảnh WebP thành tệp PNG ngay trong trình duyệt và giữ nguyên nền trong suốt. Không cần đăng ký, không tải lên.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển WebP sang PNG ngay trong trình duyệt và giữ nguyên nền trong suốt. Không tải lên.",
     "h1": "Chuyển WebP sang PNG",
     "intro": "Biến ảnh WebP thành tệp PNG mở được trong mọi phần mềm. Các vùng trong suốt vẫn trong suốt. Thêm các tệp WebP, nhấn nút rồi tải về các tệp PNG, hoặc một tệp ZIP chứa tất cả.",
     "blurb": "Biến ảnh WebP thành tệp PNG.",
@@ -1832,7 +1832,7 @@
   },
   "gifToJpg": {
     "title": "Chuyển GIF sang JPG online - Miễn phí, không tải lên",
-    "description": "Chuyển GIF sang JPG online miễn phí: biến ảnh GIF thành tệp JPG ngay trong trình duyệt và tự chọn chất lượng. Không cần đăng ký, không tải lên, không giới hạn.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển GIF sang JPG ngay trong trình duyệt, tự chọn chất lượng. Không tải lên.",
     "h1": "Chuyển GIF sang JPG",
     "intro": "Biến ảnh GIF thành tệp JPG chỉ trong một bước. JPG được chấp nhận hầu như ở mọi nơi và nhẹ hơn nhiều với ảnh chụp. Thêm các tệp GIF, nhấn nút rồi tải về các tệp JPG, hoặc một tệp ZIP chứa tất cả.",
     "blurb": "Biến ảnh GIF thành tệp JPG.",
@@ -1885,7 +1885,7 @@
   },
   "bmpToJpg": {
     "title": "Chuyển BMP sang JPG online - Miễn phí, không tải lên",
-    "description": "Chuyển BMP sang JPG online miễn phí: biến ảnh BMP rất nặng thành tệp JPG nhẹ hơn ngay trong trình duyệt, tự chọn chất lượng. Không cần đăng ký, không tải lên.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: biến ảnh BMP nặng thành tệp JPG nhẹ ngay trong trình duyệt, tự chọn chất lượng. Không tải lên.",
     "h1": "Chuyển BMP sang JPG",
     "intro": "Tệp BMP rất nặng vì không được nén. Hãy biến chúng thành tệp JPG nhẹ hơn nhiều và mở được ở mọi nơi. Thêm các tệp BMP, nhấn nút rồi tải về các tệp JPG, hoặc một tệp ZIP chứa tất cả.",
     "blurb": "Biến ảnh BMP nặng thành tệp JPG nhẹ.",
@@ -1938,7 +1938,7 @@
   },
   "avifToJpg": {
     "title": "Chuyển AVIF sang JPG online - Miễn phí, không tải lên",
-    "description": "Chuyển AVIF sang JPG online miễn phí: biến ảnh AVIF thành tệp JPG mở được ở mọi nơi ngay trong trình duyệt. Không cần đăng ký, không tải lên, không giới hạn.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển AVIF sang JPG để ảnh mở được ở mọi nơi, ngay trong trình duyệt. Không tải lên.",
     "h1": "Chuyển AVIF sang JPG",
     "intro": "AVIF là định dạng mới mà nhiều phần mềm và website chưa mở được. Hãy biến ảnh AVIF thành tệp JPG dùng được ở mọi nơi. Thêm các tệp AVIF, nhấn nút rồi tải về các tệp JPG, hoặc một tệp ZIP chứa tất cả.",
     "blurb": "Biến ảnh AVIF thành tệp JPG.",
@@ -1991,7 +1991,7 @@
   },
   "jfifToJpg": {
     "title": "Chuyển JFIF sang JPG online - Miễn phí, không tải lên",
-    "description": "Chuyển JFIF sang JPG online miễn phí: lưu ảnh .jfif thành tệp .jpg thông thường ngay trong trình duyệt, website nào cũng nhận. Không cần đăng ký, không tải lên.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: lưu ảnh .jfif thành tệp .jpg thông thường ngay trong trình duyệt, website nào cũng nhận. Không tải lên.",
     "h1": "Chuyển JFIF sang JPG",
     "intro": "Một số lượt tải về và trình duyệt lưu ảnh dưới dạng tệp .jfif, mà nhiều website và biểu mẫu từ chối. Hãy biến chúng thành tệp JPG thông thường chỉ trong một bước. Thêm các tệp JFIF, nhấn nút rồi tải về các tệp JPG, hoặc một tệp ZIP chứa tất cả.",
     "blurb": "Biến ảnh .jfif thành tệp JPG thông thường.",
@@ -2044,7 +2044,7 @@
   },
   "kb150": {
     "title": "Giảm dung lượng ảnh xuống dưới 150KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 150KB online miễn phí: nén ảnh JPG còn 150 KB trở xuống cho biểu mẫu, cổng thi mà vẫn nét. Không cần đăng ký, ảnh không rời thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh xuống 150 KB cho biểu mẫu thi và cổng thông tin, vẫn nét. Ảnh ở lại trên thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống dưới 150 KB",
     "intro": "Biểu mẫu đăng ký, cổng thi và website tuyển dụng thường yêu cầu ảnh nặng tối đa 150 KB. Trang này đặt sẵn giới hạn đó cho bạn: thêm ảnh rồi tải về tệp dưới 150 KB mà vẫn rõ nét.",
     "blurb": "Đưa ảnh xuống dưới 150 KB cho biểu mẫu và cổng thông tin.",
@@ -2097,7 +2097,7 @@
   },
   "mb5": {
     "title": "Giảm dung lượng ảnh xuống dưới 5MB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh xuống dưới 5MB online miễn phí: nén ảnh JPG còn 5 MB trở xuống cho email, biểu mẫu, tải lên mà gần như không giảm nét. Không cần đăng ký.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh lớn xuống 5 MB cho email, biểu mẫu, tải lên, gần như không giảm nét. Ảnh ở lại trên thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống dưới 5 MB",
     "intro": "Dịch vụ email, biểu mẫu đăng ký và trang tải lên thường chỉ nhận tệp tối đa 5 MB, trong khi ảnh từ điện thoại hay máy ảnh đời mới có thể nặng hơn. Thêm ảnh rồi tải về tệp dưới 5 MB mà vẫn sắc nét.",
     "blurb": "Đưa ảnh xuống dưới 5 MB để gửi email và tải lên.",
@@ -2150,7 +2150,7 @@
   },
   "kb15": {
     "title": "Giảm dung lượng ảnh xuống dưới 15KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 15KB online miễn phí: nén ảnh hoặc chữ ký còn 15 KB trở xuống cho biểu mẫu khắt khe mà vẫn rõ nhất có thể. Không cần đăng ký.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh hoặc chữ ký xuống 15 KB cho biểu mẫu khắt khe, vẫn rõ nhất có thể. Không tải lên.",
     "h1": "Giảm dung lượng ảnh xuống dưới 15 KB",
     "intro": "Một số biểu mẫu chỉ nhận ảnh rất nhỏ, như chữ ký hoặc ảnh thẻ cỡ con tem nặng 15 KB. Trang này đặt sẵn giới hạn đó cho bạn: thêm ảnh rồi tải về tệp dưới 15 KB mà vẫn đọc được.",
     "blurb": "Đưa ảnh xuống dưới 15 KB cho các biểu mẫu khắt khe.",
@@ -2203,7 +2203,7 @@
   },
   "kb25": {
     "title": "Giảm dung lượng ảnh xuống dưới 25KB - Nén ảnh online",
-    "description": "Giảm dung lượng ảnh dưới 25KB online miễn phí: nén ảnh hoặc chữ ký còn 25 KB trở xuống cho biểu mẫu và cổng thông tin mà vẫn rõ nét. Không cần đăng ký.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: giảm dung lượng ảnh hoặc chữ ký xuống 25 KB cho biểu mẫu và cổng thông tin, vẫn rõ nét. Ảnh ở lại trên thiết bị.",
     "h1": "Giảm dung lượng ảnh xuống dưới 25 KB",
     "intro": "Các biểu mẫu và cổng thông tin cần ảnh hoặc chữ ký nhỏ thường đặt giới hạn 25 KB. Trang này đặt sẵn giới hạn đó cho bạn: thêm ảnh rồi tải về tệp dưới 25 KB mà vẫn rõ nét.",
     "blurb": "Đưa ảnh xuống dưới 25 KB cho biểu mẫu và cổng thông tin.",
@@ -2256,7 +2256,7 @@
   },
   "pxToIn": {
     "title": "Chuyển pixel sang inch online - Công cụ miễn phí (DPI)",
-    "description": "Chuyển pixel sang inch online miễn phí: nhập số pixel, chọn DPI và nhận kích thước in theo inch. Dùng cho ảnh, tài liệu và màn hình. Chạy ngay trên thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển pixel sang inch. Nhập số pixel, chọn DPI và nhận kích thước in theo inch cho ảnh, tài liệu và màn hình.",
     "h1": "Chuyển pixel sang inch",
     "intro": "Nhập kích thước theo pixel và xem ảnh in ra lớn bao nhiêu inch ở mức DPI của bạn. Công cụ cũng hiển thị các cỡ in phổ biến theo pixel và có liên kết đến công cụ đổi kích thước ảnh miễn phí.",
     "blurb": "Quy đổi pixel sang inch ở mọi mức DPI.",
@@ -2309,7 +2309,7 @@
   },
   "pxToMm": {
     "title": "Chuyển pixel sang mm online - Công cụ miễn phí (DPI)",
-    "description": "Chuyển pixel sang mm online miễn phí: nhập số pixel, chọn DPI và nhận kích thước in theo milimet. Tiện cho ảnh hộ chiếu và ảnh thẻ. Chạy ngay trên thiết bị.",
+    "description": "Miễn phí, không giới hạn, không cần đăng ký: chuyển pixel sang mm. Nhập số pixel, chọn DPI và nhận kích thước in theo mm, tiện cho ảnh hộ chiếu và ảnh thẻ.",
     "h1": "Chuyển pixel sang mm",
     "intro": "Nhập kích thước theo pixel và xem ảnh in ra lớn bao nhiêu milimet ở mức DPI của bạn. Rất tiện cho ảnh hộ chiếu và ảnh thẻ, vốn được cho theo milimet. Công cụ có liên kết đến công cụ đổi kích thước ảnh miễn phí.",
     "blurb": "Quy đổi pixel sang milimet ở mọi mức DPI.",
@@ -2362,7 +2362,7 @@
   },
   "paperPx": {
     "title": "Kích thước A4 theo pixel - A5, Letter ở 72 đến 600 DPI",
-    "description": "Kích thước A4 theo pixel ở 72, 96, 150, 300 và 600 DPI, cùng A3, A5, A6, Letter và Legal trong một bảng, kèm công cụ tính miễn phí. Chạy ngay trên thiết bị.",
+    "description": "Bảng kích thước A4 theo pixel ở 72, 96, 150, 300 và 600 DPI, cùng A3, A5, A6, Letter và Legal, kèm công cụ tính. Miễn phí, không giới hạn, không cần đăng ký.",
     "h1": "Kích thước khổ giấy theo pixel (A4, A5, Letter)",
     "intro": "Một trang A4 bằng bao nhiêu pixel? Còn tùy vào DPI. Bảng bên dưới cho biết các khổ giấy phổ biến theo pixel ở năm mức DPI, còn công cụ tính sẽ quy đổi mọi kích thước khác.",
     "blurb": "A4, A5, Letter và nhiều khổ khác theo pixel ở mọi mức DPI.",
@@ -2417,7 +2417,7 @@
   },
   "instagramSize": {
     "title": "Kích thước ảnh Instagram: bài đăng, story - Đổi online",
-    "description": "Kích thước ảnh Instagram theo pixel cho bài đăng vuông và dọc, story và reel. Đổi kích thước ảnh vừa Instagram miễn phí, không tải lên, không cần đăng ký.",
+    "description": "Kích thước ảnh Instagram theo pixel cho bài đăng vuông và dọc, story và reel. Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh vừa Instagram.",
     "h1": "Kích thước ảnh Instagram",
     "intro": "Ảnh đẹp nhất trên Instagram khi đã có đúng tỷ lệ. Hãy chọn kích thước bên dưới, công cụ sẽ đổi kích thước và cắt ảnh cho khớp, ngay trên thiết bị của bạn.",
     "blurb": "Đổi kích thước ảnh cho bài đăng, story và reel trên Instagram.",
@@ -2472,7 +2472,7 @@
   },
   "youtubeSize": {
     "title": "Kích thước thumbnail YouTube 1280x720 - Đổi online",
-    "description": "Kích thước thumbnail YouTube là 1280 x 720 pixel (16:9). Đổi kích thước ảnh thành thumbnail hoặc banner kênh YouTube miễn phí, không tải lên, không cần đăng ký.",
+    "description": "Kích thước thumbnail YouTube là 1280 x 720 pixel (16:9). Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh thành thumbnail hoặc banner kênh.",
     "h1": "Kích thước thumbnail YouTube",
     "intro": "Thumbnail (ảnh thu nhỏ) YouTube có kích thước 1280 × 720 pixel, tỷ lệ 16:9. Thêm ảnh của bạn, công cụ sẽ đổi kích thước và cắt ảnh theo cỡ đó ngay trên thiết bị, rồi cho bạn thấy dung lượng tệp.",
     "blurb": "Đổi kích thước ảnh thành thumbnail hoặc banner YouTube.",
@@ -2527,7 +2527,7 @@
   },
   "facebookSize": {
     "title": "Kích thước ảnh Facebook: ảnh bìa, bài đăng - Đổi online",
-    "description": "Kích thước ảnh Facebook theo pixel cho ảnh bìa và bài đăng. Đổi kích thước ảnh vừa Facebook miễn phí, không tải lên, không cần đăng ký, ngay trên thiết bị.",
+    "description": "Kích thước ảnh Facebook theo pixel cho ảnh bìa và bài đăng. Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh vừa Facebook, ngay trên thiết bị.",
     "h1": "Kích thước ảnh Facebook",
     "intro": "Ảnh đẹp nhất trên Facebook khi đã có đúng tỷ lệ. Hãy chọn kích thước bên dưới, công cụ sẽ đổi kích thước và cắt ảnh cho khớp, ngay trên thiết bị của bạn.",
     "blurb": "Đổi kích thước ảnh cho ảnh bìa hoặc bài đăng Facebook.",
@@ -2582,7 +2582,7 @@
   },
   "whatsappSize": {
     "title": "Kích thước ảnh đại diện WhatsApp (DP) - Đổi online",
-    "description": "Kích thước ảnh đại diện WhatsApp (DP) là 500 x 500 pixel, trạng thái là 1080 x 1920. Đổi kích thước ảnh cho WhatsApp miễn phí, không tải lên, không cần đăng ký.",
+    "description": "Kích thước ảnh đại diện WhatsApp (DP) là 500 x 500 pixel, trạng thái 1080 x 1920. Miễn phí, không giới hạn, không cần đăng ký: đổi kích thước ảnh cho WhatsApp.",
     "h1": "Kích thước ảnh đại diện WhatsApp (DP)",
     "intro": "WhatsApp hiển thị ảnh đại diện (DP) của bạn dạng hình tròn, nên ảnh vuông là phù hợp nhất. Thêm ảnh của bạn, công cụ sẽ cắt và đổi kích thước ảnh về đúng cỡ, ngay trên thiết bị.",
     "blurb": "Đổi kích thước ảnh cho ảnh đại diện hoặc trạng thái WhatsApp.",

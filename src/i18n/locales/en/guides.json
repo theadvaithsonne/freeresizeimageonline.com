@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Image Size Guides - Reduce, Convert and Resize Photos",
-      "description": "Plain-language guides on making images smaller, choosing between JPG, PNG and WebP, and meeting photo size limits on online forms.",
+      "description": "Plain-language guides on making images smaller, choosing JPG, PNG or WebP and meeting form upload limits, with a free, unlimited, no-signup resizer.",
       "h1": "Image size guides",
       "intro": "Short, practical guides for the questions people ask most: how to make a picture smaller without making it look worse, which file format to choose, and how to get a photo through an online form that has a strict size limit.",
       "items": [
@@ -53,7 +53,7 @@
     },
     "reduce": {
       "title": "How to Reduce Image Size Without Losing Quality",
-      "description": "Four steps to make photos smaller without visible loss: resize, choose the right format, lower quality a little, and remove hidden data.",
+      "description": "Four steps to shrink photos without visible loss: resize, pick the right format, lower the quality a little, remove hidden data. Free, unlimited, no signup.",
       "h1": "How to reduce image size without losing quality",
       "intro": "A photo from a modern phone can be 3 to 8 MB. That is far more than a web page, an email or an online form needs. The good news is that most pictures can shrink by 70 to 95 percent while looking almost the same on a screen. This guide explains what makes a file big and how to cut it down in four steps.",
       "sections": [
@@ -130,7 +130,7 @@
     },
     "formats": {
       "title": "JPG vs PNG vs WebP: Which Image Format Should You Use?",
-      "description": "A clear comparison of JPG, PNG and WebP: file size, quality, transparency and compatibility, and how to choose the right one.",
+      "description": "JPG, PNG and WebP compared: file size, quality, transparency and compatibility, and how to choose. Convert them free, unlimited, no signup.",
       "h1": "JPG, PNG or WebP: which format should you use?",
       "intro": "The same picture can be 200 KB as a JPG, 1.5 MB as a PNG and 140 KB as a WebP. The format changes the size, the look and where you can use the file. This guide explains what each format does best, so you can pick the right one in a few seconds.",
       "sections": [
@@ -203,7 +203,7 @@
     },
     "forms": {
       "title": "Photo Size for Online Forms: KB Limits, Pixels and Formats",
-      "description": "How to meet photo and signature upload requirements: reading KB and pixel limits, getting a picture under 20, 50 or 200 KB, and fixing common upload errors.",
+      "description": "Photo rejected by a form? Free, unlimited, no signup: get it under 20, 50 or 200 KB with the right pixels and format, and fix common upload errors.",
       "h1": "Photo size for online forms: KB limits, pixels and formats",
       "intro": "Exam registrations, job portals, visa applications and government forms often reject a photo for one of three reasons: the file is too big, the dimensions are wrong, or the format is not accepted. Each requirement can be met in a minute once you know how to read it. This guide shows how.",
       "sections": [

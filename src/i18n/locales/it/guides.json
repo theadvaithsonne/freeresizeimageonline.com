@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Guide sulle immagini: ridurre, convertire, ridimensionare",
-      "description": "Guide semplici per rimpicciolire le immagini, scegliere tra JPG, PNG e WebP e rispettare i limiti di peso delle foto nei moduli online.",
+      "description": "Guide semplici: ridurre le immagini, scegliere JPG, PNG o WebP, rispettare i limiti dei moduli. Gratis, illimitato, senza registrazione, con ridimensionatore.",
       "h1": "Guide sulle dimensioni delle immagini",
       "intro": "Guide brevi e pratiche per le domande più frequenti: come rimpicciolire un'immagine senza peggiorarne l'aspetto, quale formato di file scegliere e come far accettare una foto da un modulo online con un limite di peso rigido.",
       "items": [
@@ -32,7 +32,7 @@
     },
     "reduce": {
       "title": "Come ridurre il peso di un'immagine senza perdere qualità",
-      "description": "Quattro passaggi per rimpicciolire le foto senza perdita visibile: ridimensiona, scegli il formato, abbassa un po' la qualità e togli i dati nascosti.",
+      "description": "Quattro passaggi per ridurre le foto senza perdita visibile: dimensioni, formato giusto, meno qualità, dati nascosti. Gratis, illimitato, senza registrazione.",
       "h1": "Come ridurre il peso di un'immagine senza perdere qualità",
       "intro": "Una foto scattata con un telefono recente può pesare da 3 a 8 MB. È molto più di quanto serva a una pagina web, a un'email o a un modulo online. La buona notizia è che la maggior parte delle immagini si può ridurre dal 70 al 95 percento restando quasi identica su uno schermo. Questa guida spiega cosa rende pesante un file e come ridurlo in quattro passaggi.",
       "sections": [
@@ -100,7 +100,7 @@
     },
     "formats": {
       "title": "JPG, PNG o WebP: le differenze e quale formato scegliere",
-      "description": "Confronto chiaro tra JPG, PNG e WebP: peso del file, qualità, trasparenza e compatibilità, e come scegliere il formato giusto per le tue immagini.",
+      "description": "JPG, PNG e WebP a confronto: peso del file, qualità, trasparenza, compatibilità e come scegliere. Gratis, illimitato, senza registrazione: converti le immagini.",
       "h1": "JPG, PNG o WebP: quale formato usare?",
       "intro": "La stessa immagine può pesare 200 KB in JPG, 1,5 MB in PNG e 140 KB in WebP. Il formato cambia il peso, l'aspetto e i posti in cui puoi usare il file. Questa guida spiega cosa sa fare meglio ogni formato, così puoi scegliere quello giusto in pochi secondi.",
       "sections": [
@@ -164,7 +164,7 @@
     },
     "forms": {
       "title": "Foto per moduli online: peso in KB, dimensioni e formati",
-      "description": "Come rispettare i requisiti di foto e firma nei moduli online: limiti in KB e pixel, foto sotto 20, 50 o 200 KB e come risolvere gli errori.",
+      "description": "Foto rifiutata da un modulo? Gratis, illimitato, senza registrazione: portala sotto 20, 50 o 200 KB con pixel e formato giusti e risolvi gli errori più comuni.",
       "h1": "Foto per moduli online: peso in KB, dimensioni e formati",
       "intro": "Iscrizioni a esami, portali di lavoro, richieste di visto e moduli della pubblica amministrazione rifiutano spesso una foto per uno di tre motivi: il file è troppo pesante, le dimensioni sono sbagliate o il formato non è accettato. Ogni requisito si può rispettare in un minuto, una volta che sai come leggerlo. Questa guida ti mostra come.",
       "sections": [

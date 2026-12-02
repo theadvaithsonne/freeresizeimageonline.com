@@ -140,7 +140,7 @@
   },
   "kb": {
     "title": "Zmniejsz rozmiar zdjęcia w KB online - 20, 50, 100, 200 KB",
-    "description": "Zmniejsz rozmiar zdjęcia w KB online za darmo: zmniejsz zdjęcie do 10, 20, 30, 50, 100, 200 lub 500 KB do formularzy i wysyłania. Bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie do 10, 20, 30, 50, 100, 200 lub 500 KB do formularzy i wysyłania. Prywatnie, na Twoim urządzeniu.",
     "h1": "Zmniejsz rozmiar zdjęcia do KB (20 KB, 50 KB, 100 KB, 200 KB)",
     "intro": "Wiele formularzy online, portali egzaminacyjnych i serwisów z ofertami pracy odrzuca zdjęcia powyżej limitu, takiego jak 50 KB lub 200 KB. To narzędzie zmniejsza obraz do wybranego limitu, zachowując jak najwięcej jakości.",
     "steps": [
@@ -189,7 +189,7 @@
   },
   "cm": {
     "title": "Zmiana rozmiaru zdjęcia w cm, mm lub calach - za darmo",
-    "description": "Zmiana rozmiaru zdjęcia w cm online za darmo: ustaw dokładny rozmiar w centymetrach, milimetrach lub calach z odpowiednim DPI. Bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: ustaw dokładny rozmiar zdjęcia w cm, mm lub calach z odpowiednim DPI. Prywatnie, na Twoim urządzeniu.",
     "h1": "Zmiana rozmiaru zdjęcia w cm, mm lub calach",
     "intro": "Druk i oficjalne formularze często wymagają rozmiaru w centymetrach lub calach, a nie w pikselach. Wpisz rozmiar i DPI, a narzędzie samo przeliczy piksele.",
     "steps": [
@@ -238,7 +238,7 @@
   },
   "passport": {
     "title": "Rozmiar zdjęcia do paszportu, dowodu i wizy - za darmo",
-    "description": "Rozmiar zdjęcia do paszportu, dowodu osobistego i wizy według kraju w mm, calach i pikselach oraz darmowe narzędzie do dopasowania zdjęcia, np. 35x45 mm.",
+    "description": "Rozmiar zdjęcia do paszportu i wizy według kraju w mm, calach i pikselach, np. 2x2 cale i 35x45 mm. Za darmo, bez limitów i bez rejestracji dopasujesz zdjęcie.",
     "h1": "Rozmiar zdjęcia do paszportu, dowodu i wizy",
     "intro": "Różne kraje wymagają różnych rozmiarów zdjęć. Wybierz swój kraj na liście Gotowy rozmiar, aby przyciąć zdjęcie i zmienić jego rozmiar do dokładnych wymiarów przy 300 DPI.",
     "note": "Przepisy się zmieniają, a każdy wniosek może mieć własne wymagania, takie jak kolor tła, wielkość głowy czy brak okularów. Przed wysłaniem zawsze sprawdź oficjalne instrukcje. To narzędzie ustawia tylko rozmiar; nie sprawdza wielkości głowy ani tła.",
@@ -289,7 +289,7 @@
   },
   "social": {
     "title": "Rozmiar zdjęcia na Instagram, Facebook i YouTube - za darmo",
-    "description": "Rozmiar zdjęcia na Instagram (post, relacja), Facebook, miniaturki YouTube, X, LinkedIn i Pinterest oraz darmowe narzędzie do dopasowania bez przycinania.",
+    "description": "Rozmiary zdjęć na Instagram, Facebook, YouTube, X, LinkedIn i Pinterest. Za darmo, bez limitów i bez rejestracji dopasujesz do nich zdjęcie.",
     "h1": "Rozmiar zdjęcia na Instagram, Facebook i YouTube",
     "intro": "Posty wyglądają najlepiej, gdy obraz ma już odpowiedni kształt. Wybierz platformę na liście Gotowy rozmiar, a narzędzie przytnie obraz i zmieni jego rozmiar.",
     "note": "Platformy co jakiś czas aktualizują swoje zalecenia. To powszechnie stosowane rozmiary, które dobrze działają z obecnymi formatami.",
@@ -339,7 +339,7 @@
   },
   "convert": {
     "title": "Konwerter obrazów online - JPG, PNG i WebP, za darmo",
-    "description": "Konwerter obrazów online za darmo: konwertuj zdjęcia na JPG, PNG lub WebP w przeglądarce. Bez rejestracji i wysyłania plików, z wyborem jakości.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj obrazy między JPG, PNG i WebP i wybierz jakość. Nic nie jest wysyłane. Działa na telefonach i komputerach.",
     "h1": "Konwertuj zdjęcia na JPG, PNG lub WebP online",
     "intro": "Wybierz potrzebny format, a narzędzie przekonwertuje każdy dodany obraz. Nic nie jest wysyłane na serwer.",
     "steps": [
@@ -384,7 +384,7 @@
   },
   "compress": {
     "title": "Kompresja zdjęć online - zmniejsz rozmiar zdjęcia za darmo",
-    "description": "Kompresja zdjęć online za darmo: zmniejsz wagę i rozmiar zdjęcia bez widocznej utraty jakości lub do limitu w KB. Bez rejestracji, nic nie jest wysyłane.",
+    "description": "Za darmo, bez limitów i bez rejestracji: skompresuj obrazy bez widocznej utraty jakości lub zmniejsz je do ustalonego rozmiaru w KB. Nic nie jest wysyłane.",
     "h1": "Kompresja zdjęć online",
     "intro": "Mniejsze obrazy wczytują się szybciej, mieszczą się w e-mailach i oszczędzają miejsce. Narzędzie ponownie koduje Twoje obrazy nowoczesnymi kompresorami i pozwala ustawić poziom jakości lub maksymalny rozmiar pliku.",
     "steps": [
@@ -434,7 +434,7 @@
   },
   "kb20": {
     "title": "Zmniejsz zdjęcie do 20 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 20 KB online za darmo: zmniejsz rozmiar zdjęcia lub podpisu do 20 KB albo mniej. Bez rejestracji, obraz nie opuszcza urządzenia.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz rozmiar zdjęcia lub podpisu do 20 KB w przeglądarce. Obraz nigdy nie opuszcza Twojego urządzenia.",
     "h1": "Zmniejsz zdjęcie do 20 KB",
     "intro": "Limit 20 KB często pojawia się przy małych zdjęciach paszportowych i podpisach w formularzach egzaminacyjnych, rekrutacyjnych i urzędowych. Dodaj obraz, a narzędzie krok po kroku obniża jakość, a wymiary zmniejsza tylko wtedy, gdy musi, aż plik będzie mniejszy niż 20 KB.",
     "blurb": "Zmniejsz zdjęcie lub podpis poniżej 20 KB.",
@@ -487,7 +487,7 @@
   },
   "kb50": {
     "title": "Zmniejsz zdjęcie do 50 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 50 KB online za darmo: zmniejsz rozmiar zdjęcia do formularzy egzaminacyjnych, portali pracy i dokumentów. Bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: skompresuj zdjęcie do 50 KB do formularzy egzaminacyjnych, portali pracy i dokumentów. Prywatnie, w przeglądarce.",
     "h1": "Zmniejsz zdjęcie do 50 KB",
     "intro": "50 KB to jeden z najczęściej wymaganych limitów dla zdjęć paszportowych w formularzach online. Ta strona ustawia limit za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 50 KB, który nadal wygląda ostro.",
     "blurb": "Zdjęcie poniżej 50 KB do formularzy i portali.",
@@ -540,7 +540,7 @@
   },
   "kb100": {
     "title": "Zmniejsz zdjęcie do 100 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 100 KB online za darmo: zmniejsz rozmiar zdjęcia do 100 KB lub mniej do podań o pracę, KYC i dokumentów. Bez rejestracji, w pełni prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz rozmiar obrazu do 100 KB do podań o pracę, KYC i wysyłania dokumentów. W pełni prywatnie, w przeglądarce.",
     "h1": "Zmniejsz zdjęcie do 100 KB",
     "intro": "100 KB to częsty limit dla zdjęć do podań, skanów dokumentów tożsamości i zdjęć profilowych. Dodaj obraz i pobierz plik JPG mniejszy niż 100 KB w najwyższej jakości, jaka się zmieści.",
     "blurb": "Obraz poniżej 100 KB do podań i weryfikacji KYC.",
@@ -593,7 +593,7 @@
   },
   "kb200": {
     "title": "Zmniejsz zdjęcie do 200 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 200 KB online za darmo: zmniejsz rozmiar zdjęcia do 200 KB lub mniej do wniosków wizowych i KYC. Bez rejestracji, w przeglądarce.",
+    "description": "Za darmo, bez limitów i bez rejestracji: skompresuj obraz do 200 KB do wniosków wizowych, KYC i portali rządowych. Działa w przeglądarce, nic nie jest wysyłane.",
     "h1": "Zmniejsz zdjęcie do 200 KB",
     "intro": "200 KB to typowy górny limit dla zdjęć wizowych, dokumentów KYC i plików wysyłanych do urzędów. Dodaj obraz i pobierz plik JPG mniejszy niż 200 KB, który zachowuje jak najwięcej szczegółów.",
     "blurb": "Obraz poniżej 200 KB do wiz i wniosków urzędowych.",
@@ -646,7 +646,7 @@
   },
   "signature": {
     "title": "Zmniejsz podpis do 10-20 KB online - za darmo",
-    "description": "Zmień rozmiar podpisu online za darmo: zmniejsz zdjęcie podpisu do 10 KB lub 20 KB i ustalonych pikseli do formularzy. Bez rejestracji, zostaje na urządzeniu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmień rozmiar podpisu do 10 KB lub 20 KB i ustalonych wymiarów w pikselach do formularzy online. Zostaje na urządzeniu.",
     "h1": "Zmień rozmiar zdjęcia podpisu",
     "intro": "Formularze online zwykle wymagają małego, wyraźnego obrazu podpisu: kilku KB, a często także stałej szerokości i wysokości. Dodaj zdjęcie lub skan podpisu i pobierz plik, który spełnia wymagania co do rozmiaru pliku i wymiarów w pikselach.",
     "blurb": "Podpis w rozmiarze pliku, którego wymaga formularz.",
@@ -699,7 +699,7 @@
   },
   "pngToJpg": {
     "title": "PNG na JPG online - konwerter za darmo, bez wysyłania",
-    "description": "PNG na JPG online za darmo: zamień obrazy PNG w mniejsze pliki JPG w przeglądarce. Konwerter bez rejestracji i bez wysyłania plików, z wyborem jakości.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj PNG na JPG w przeglądarce i uzyskaj mniejsze pliki. Wybierz jakość; nic nie jest wysyłane.",
     "h1": "PNG na JPG - konwerter online",
     "intro": "Zamień obrazy PNG w mniejsze pliki JPG w jednym kroku. JPG jest akceptowany prawie wszędzie i jest znacznie mniejszy dla zdjęć. Dodaj pliki PNG, kliknij przycisk i pobierz pliki JPG albo archiwum ZIP ze wszystkimi.",
     "blurb": "Zamień pliki PNG w mniejsze pliki JPG.",
@@ -752,7 +752,7 @@
   },
   "jpgToPng": {
     "title": "JPG na PNG online - konwerter za darmo, bez wysyłania",
-    "description": "JPG na PNG online za darmo w przeglądarce. Konwerter bez rejestracji, bez wysyłania plików i bez znaku wodnego. Działa na telefonie i komputerze.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj JPG na PNG w przeglądarce. Bez wysyłania i znaku wodnego. Działa na telefonach i komputerach.",
     "h1": "JPG na PNG - konwerter online",
     "intro": "Potrzebujesz PNG do logo, programu graficznego albo formularza, który nie przyjmuje JPG? Dodaj pliki JPG i pobierz bezstratne pliki PNG w jednym kroku. Wszystko działa w Twojej przeglądarce.",
     "blurb": "Zamień pliki JPG w bezstratne pliki PNG.",
@@ -805,7 +805,7 @@
   },
   "webpToJpg": {
     "title": "WebP na JPG online - konwerter za darmo, bez wysyłania",
-    "description": "WebP na JPG online za darmo: zamień obrazy WebP w pliki JPG, które otworzą się wszędzie. Konwerter bez rejestracji i wysyłania, na telefonie i komputerze.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj WebP na JPG, aby obrazy otwierały się wszędzie. Bez wysyłania. Działa na telefonach i komputerach.",
     "h1": "WebP na JPG - konwerter online",
     "intro": "Strony internetowe często zapisują obrazy jako WebP, ale wiele programów, drukarek i formularzy przyjmuje tylko JPG. Dodaj obrazy WebP i pobierz pliki JPG, które otworzą się wszędzie.",
     "blurb": "Zamień obrazy WebP w pliki JPG, które otworzą się wszędzie.",
@@ -858,14 +858,14 @@
   },
   "faq": {
     "title": "FAQ - Zmiana rozmiaru, kompresja i konwersja zdjęć",
-    "description": "Odpowiedzi na częste pytania: zmniejszanie zdjęć do KB, rozmiar w cm, zdjęcie paszportowe, kompresja oraz konwersja JPG, PNG i WebP.",
+    "description": "Odpowiedzi: zmniejszanie zdjęć do KB, rozmiar w cm, zdjęcie paszportowe, kompresja i konwersja JPG, PNG i WebP. Za darmo, bez limitów i bez rejestracji.",
     "h1": "Najczęstsze pytania",
     "intro": "Krótkie odpowiedzi o darmowym narzędziu do zmiany rozmiaru zdjęć, pogrupowane według zadań. Wszystko dzieje się w przeglądarce, więc zdjęcia nigdy nie są przesyłane.",
     "jump": "Przejdź do"
   },
   "kb10": {
     "title": "Zmniejsz zdjęcie do 10 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 10 KB online za darmo: zmniejsz rozmiar zdjęcia lub podpisu do 10 KB albo mniej, w przeglądarce. Bez rejestracji, bez wysyłania, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie lub podpis do 10 KB w przeglądarce. Bez wysyłania, obraz pozostaje prywatny.",
     "h1": "Zmniejsz zdjęcie do 10 KB",
     "intro": "10 KB to bardzo mały limit, spotykany przy podpisach, miniaturach i małych polach na zdjęcie w formularzach zgłoszeniowych. Ta strona ustawia limit 10 KB za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 10 KB.",
     "blurb": "Zmniejsz podpis lub małe zdjęcie poniżej 10 KB.",
@@ -918,7 +918,7 @@
   },
   "kb30": {
     "title": "Zmniejsz zdjęcie do 30 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 30 KB online za darmo: zmniejsz rozmiar zdjęcia lub podpisu do 30 KB do formularzy i portali egzaminacyjnych. Bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: skompresuj zdjęcie lub podpis do 30 KB do formularzy i portali egzaminacyjnych. Zostaje na Twoim urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 30 KB",
     "intro": "Limit 30 KB często pojawia się w formularzach egzaminacyjnych, rekrutacyjnych i urzędowych, gdzie zdjęcie i podpis wysyła się w osobnych polach. Ta strona ustawia limit za Ciebie: dodaj zdjęcie i pobierz plik JPG mniejszy niż 30 KB.",
     "blurb": "Zdjęcie poniżej 30 KB do formularzy zgłoszeniowych.",
@@ -971,7 +971,7 @@
   },
   "kb500": {
     "title": "Zmniejsz zdjęcie do 500 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 500 KB online za darmo: zmniejsz rozmiar zdjęcia do e-maila, podań o pracę i wysyłania, z zachowaniem ostrości. Bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: skompresuj zdjęcie do 500 KB do e-maila, podań o pracę i wysyłania, zachowując ostrość. Prywatnie.",
     "h1": "Zmniejsz zdjęcie do 500 KB",
     "intro": "500 KB to częsty limit dla załączników e-mail, podań o pracę i formularzy, w których zdjęcie nadal ma dobrze wyglądać. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 500 KB, który zachowuje ostrość.",
     "blurb": "Obraz poniżej 500 KB, który zachowuje ostrość.",
@@ -1024,7 +1024,7 @@
   },
   "mb1": {
     "title": "Zmniejsz zdjęcie do 1 MB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 1 MB online za darmo: zmniejsz rozmiar zdjęcia do e-maila, formularzy i wysyłania. Bez rejestracji, zdjęcie zostaje na Twoim urządzeniu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie do 1 MB do e-maila, formularzy i wysyłania bez widocznej straty. Zostaje na Twoim urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 1 MB",
     "intro": "Limit 1 MB jest częsty w serwisach e-mail, formularzach zgłoszeniowych i na stronach, które przyjmują zdjęcia. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 1 MB, który nadal wygląda ostro.",
     "blurb": "Obraz poniżej 1 MB do e-maila i wysyłania.",
@@ -1077,7 +1077,7 @@
   },
   "pixels": {
     "title": "Zmiana rozmiaru zdjęcia w pikselach online - za darmo",
-    "description": "Zmiana rozmiaru zdjęcia w pikselach online za darmo: wpisz rozmiar zdjęcia (szerokość i wysokość w px), dopasuj lub przytnij. Bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: ustaw dowolną szerokość i wysokość w pikselach, zachowaj proporcje, dopasuj lub przytnij. Obrazy zostają na urządzeniu.",
     "h1": "Zmiana rozmiaru zdjęcia w pikselach",
     "intro": "Ustaw dokładną szerokość i wysokość obrazu w pikselach, do strony internetowej, formularza, miniatury lub posta w mediach społecznościowych. Dodaj obraz, wpisz rozmiar i pobierz wynik. Proporcje są domyślnie zablokowane, więc nic nie wygląda na rozciągnięte.",
     "blurb": "Ustaw dokładną szerokość i wysokość w pikselach.",
@@ -1130,7 +1130,7 @@
   },
   "bulk": {
     "title": "Masowa zmiana rozmiaru zdjęć online - za darmo",
-    "description": "Masowa zmiana rozmiaru zdjęć online, także hurtowo: setki zdjęć naraz do jednego wymiaru lub limitu pliku, pobranie ZIP. Za darmo, bez rejestracji, prywatnie.",
+    "description": "Za darmo, bez limitów i bez rejestracji: masowo zmień rozmiar setek zdjęć naraz do jednego wymiaru lub rozmiaru pliku i pobierz ZIP. Prywatnie, w przeglądarce.",
     "h1": "Masowa zmiana rozmiaru zdjęć",
     "intro": "Zmień rozmiar wielu zdjęć za jednym razem. Dodaj cały folder zdjęć, wybierz jeden rozmiar lub jeden limit rozmiaru pliku dla wszystkich i pobierz wyniki jako jeden plik ZIP. Wszystko dzieje się na Twoim urządzeniu, więc nie ma wysyłania ani czekania.",
     "blurb": "Zmień rozmiar wielu zdjęć naraz i pobierz ZIP.",
@@ -1183,7 +1183,7 @@
   },
   "jpgToWebp": {
     "title": "JPG na WebP online - konwerter za darmo, bez wysyłania",
-    "description": "Konwersja JPG na WebP online w przeglądarce: mniejsze pliki i szybsze strony. Darmowy konwerter, bez rejestracji, bez wysyłania, z wyborem jakości.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj JPG na WebP w przeglądarce, by uzyskać mniejsze pliki i szybsze strony. Bez wysyłania, z wyborem jakości.",
     "h1": "JPG na WebP - konwerter online",
     "intro": "Pliki WebP są zwykle mniejsze niż JPG przy podobnej jakości, dzięki czemu strony internetowe wczytują się szybciej. Dodaj zdjęcia JPG i pobierz pliki WebP w kilka sekund. Nic nie jest wysyłane: konwersja odbywa się na Twoim urządzeniu.",
     "blurb": "Zamień zdjęcia JPG w mniejsze pliki WebP.",
@@ -1236,7 +1236,7 @@
   },
   "pngToWebp": {
     "title": "PNG na WebP online - konwerter za darmo, bez wysyłania",
-    "description": "PNG na WebP online w przeglądarce: znacznie mniejsze pliki i zachowana przezroczystość. Konwerter za darmo, bez rejestracji, bez wysyłania, z wyborem jakości.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj PNG na WebP w przeglądarce i uzyskaj znacznie mniejsze pliki z zachowaną przezroczystością. Bez wysyłania.",
     "h1": "PNG na WebP - konwerter online",
     "intro": "Pliki PNG mogą być bardzo duże, zwłaszcza w przypadku zdjęć i zrzutów ekranu. WebP też zachowuje przezroczystość i jest zwykle znacznie mniejszy. Dodaj obrazy PNG i pobierz pliki WebP w kilka sekund. Nic nie jest wysyłane: konwersja odbywa się na Twoim urządzeniu.",
     "blurb": "Zamień obrazy PNG w znacznie mniejsze pliki WebP.",
@@ -1289,7 +1289,7 @@
   },
   "kb300": {
     "title": "Zmniejsz zdjęcie do 300 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 300 KB online za darmo: zmniejsz rozmiar zdjęcia do 300 KB lub mniej do formularzy i wysyłania. Bez rejestracji, w przeglądarce.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie do 300 KB do formularzy i wysyłania, zachowując ostrość. Zostaje na Twoim urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 300 KB",
     "intro": "Wiele formularzy zgłoszeniowych, portali egzaminacyjnych i stron internetowych wymaga zdjęcia o rozmiarze najwyżej 300 KB. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 300 KB, który nadal wygląda wyraźnie.",
     "blurb": "Obraz poniżej 300 KB do formularzy i wysyłania.",
@@ -1342,7 +1342,7 @@
   },
   "mb2": {
     "title": "Zmniejsz zdjęcie do 2 MB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 2 MB online za darmo: zmniejsz rozmiar zdjęcia do 2 MB lub mniej do e-maila, formularzy i wysyłania. Bez rejestracji, w przeglądarce.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie do 2 MB do e-maila, formularzy i wysyłania prawie bez widocznej straty. Zostaje na urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 2 MB",
     "intro": "Serwisy e-mail, formularze zgłoszeniowe i strony z wysyłaniem plików często przyjmują obrazy do 2 MB, a zdjęcia z telefonu są zwykle większe. Dodaj obraz i pobierz plik mniejszy niż 2 MB, który nadal wygląda ostro.",
     "blurb": "Obraz poniżej 2 MB do e-maila i wysyłania.",
@@ -1395,7 +1395,7 @@
   },
   "imageToPdf": {
     "title": "Zdjęcie na PDF online - konwerter za darmo",
-    "description": "Zdjęcie na PDF online za darmo: połącz zdjęcia JPG, PNG i WebP w jeden PDF w przeglądarce. Wybierz A4 lub Letter. Bez rejestracji, wysyłania i znaku wodnego.",
+    "description": "Za darmo, bez limitów i bez rejestracji: połącz zdjęcia JPG, PNG i WebP w jeden PDF w przeglądarce. Wybierz A4 lub Letter. Bez wysyłania i znaku wodnego.",
     "h1": "Zdjęcie na PDF - konwerter online",
     "intro": "Zamień jedno zdjęcie lub wiele w jeden plik PDF. Dodaj obrazy, ustaw je w wybranej kolejności, wybierz rozmiar strony i pobierz PDF. Plik powstaje na Twoim urządzeniu, więc zdjęcia nigdy nie są wysyłane, a do tego nie ma znaku wodnego ani limitu użycia.",
     "blurb": "Połącz zdjęcia w jeden plik PDF, na swoim urządzeniu.",
@@ -1453,7 +1453,7 @@
   },
   "jpgToPdf": {
     "title": "JPG na PDF online - konwerter za darmo, bez wysyłania",
-    "description": "JPG na PDF online za darmo: zamień jedno lub wiele zdjęć JPG w PDF w przeglądarce. Wybierz A4 lub Letter, zachowaj kolejność. Bez rejestracji i znaku wodnego.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zamień jedno lub wiele zdjęć JPG w PDF w przeglądarce. Wybierz A4 lub Letter i zachowaj kolejność. Bez znaku wodnego.",
     "h1": "JPG na PDF - konwerter online",
     "intro": "Zrób plik PDF ze zdjęć JPG. Dodaj jedno zdjęcie lub wiele, ustaw je we właściwej kolejności i pobierz jeden plik PDF. Działa na Twoim urządzeniu, więc nic nie jest wysyłane i nie ma znaku wodnego.",
     "blurb": "Zamień zdjęcia JPG w jeden plik PDF.",
@@ -1510,7 +1510,7 @@
   },
   "pngToPdf": {
     "title": "PNG na PDF online - konwerter za darmo, bez wysyłania",
-    "description": "PNG na PDF online za darmo: zamień zrzuty ekranu i obrazy PNG w jeden PDF w przeglądarce. Wybierz A4 lub Letter. Bez rejestracji, wysyłania i znaku wodnego.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zamień zrzuty ekranu i obrazy PNG w jeden PDF w przeglądarce. Wybierz A4 lub Letter. Bez wysyłania i znaku wodnego.",
     "h1": "PNG na PDF - konwerter online",
     "intro": "Zrób plik PDF z obrazów PNG i zrzutów ekranu. Dodaj jeden obraz lub wiele, ustaw je we właściwej kolejności i pobierz jeden plik PDF. Działa na Twoim urządzeniu, więc nic nie jest wysyłane i nie ma znaku wodnego.",
     "blurb": "Zamień obrazy PNG i zrzuty ekranu w PDF.",
@@ -1567,7 +1567,7 @@
   },
   "cmToPx": {
     "title": "CM na piksele - kalkulator online za darmo (300 DPI)",
-    "description": "CM na piksele online za darmo: wpisz centymetry, wybierz DPI i uzyskaj dokładny rozmiar w pikselach. Do druku, zdjęć do paszportu i formularzy.",
+    "description": "Za darmo, bez limitów i bez rejestracji: przelicz cm na piksele. Wpisz cm, wybierz DPI i uzyskaj dokładny rozmiar do druku, zdjęć paszportowych i formularzy.",
     "h1": "Przelicz cm na piksele",
     "intro": "Wpisz rozmiar w centymetrach i zobacz, ile to pikseli przy Twoim DPI. Kalkulator pokazuje też popularne rozmiary wydruków w pikselach i prowadzi do darmowego narzędzia do zmiany rozmiaru zdjęć, aby obraz miał dokładnie taki rozmiar.",
     "blurb": "Przelicz centymetry na piksele przy dowolnym DPI.",
@@ -1620,7 +1620,7 @@
   },
   "inToPx": {
     "title": "Cale na piksele - kalkulator online za darmo",
-    "description": "Cale na piksele online za darmo: wpisz cale, wybierz DPI i uzyskaj dokładny rozmiar w pikselach dla odbitek, dokumentów i formularzy. Na Twoim urządzeniu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: przelicz cale na piksele. Wpisz cale, wybierz DPI i uzyskaj dokładny rozmiar do odbitek, dokumentów i formularzy.",
     "h1": "Przelicz cale na piksele",
     "intro": "Wpisz rozmiar w calach i zobacz, ile to pikseli przy Twoim DPI. Kalkulator pokazuje też popularne rozmiary wydruków w pikselach i prowadzi do darmowego narzędzia do zmiany rozmiaru zdjęć, aby obraz miał dokładnie taki rozmiar.",
     "blurb": "Przelicz cale na piksele przy dowolnym DPI.",
@@ -1673,7 +1673,7 @@
   },
   "mmToPx": {
     "title": "MM na piksele - kalkulator online za darmo (300 DPI)",
-    "description": "MM na piksele online za darmo: wpisz milimetry, wybierz DPI i uzyskaj dokładny rozmiar w pikselach do zdjęć paszportowych, zdjęć do dowodu i formularzy.",
+    "description": "Za darmo, bez limitów i bez rejestracji: przelicz mm na piksele. Wpisz mm, wybierz DPI i uzyskaj dokładny rozmiar do zdjęć na paszport, dowód i formularzy.",
     "h1": "Przelicz mm na piksele",
     "intro": "Wpisz rozmiar w milimetrach i zobacz, ile to pikseli przy Twoim DPI. Przydatne przy zdjęciach do paszportu i dowodu, których rozmiar podaje się w milimetrach. Kalkulator prowadzi do darmowego narzędzia do zmiany rozmiaru zdjęć, aby obraz miał dokładnie taki rozmiar.",
     "blurb": "Przelicz milimetry na piksele przy dowolnym DPI.",
@@ -1726,7 +1726,7 @@
   },
   "pxToCm": {
     "title": "Piksele na cm - kalkulator online za darmo (DPI)",
-    "description": "Piksele na cm online za darmo: wpisz piksele, wybierz DPI i uzyskaj rozmiar wydruku w centymetrach, milimetrach lub calach. Bez rejestracji, w przeglądarce.",
+    "description": "Za darmo, bez limitów i bez rejestracji: przelicz piksele na cm. Wpisz piksele, wybierz DPI i uzyskaj rozmiar wydruku w centymetrach, milimetrach lub calach.",
     "h1": "Przelicz piksele na cm",
     "intro": "Wpisz rozmiar w pikselach i zobacz, jak duży będzie wydruk w centymetrach przy Twoim DPI. Kalkulator pokazuje też popularne rozmiary wydruków w pikselach i prowadzi do darmowego narzędzia do zmiany rozmiaru zdjęć.",
     "blurb": "Przelicz piksele na centymetry przy dowolnym DPI.",
@@ -1779,7 +1779,7 @@
   },
   "webpToPng": {
     "title": "WebP na PNG online - konwerter za darmo, bez wysyłania",
-    "description": "WebP na PNG online za darmo: zamień obrazy WebP w pliki PNG w przeglądarce i zachowaj przezroczystość. Bez rejestracji, bez wysyłania plików i bez limitu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj WebP na PNG w przeglądarce i zachowaj przezroczystość. Bez wysyłania.",
     "h1": "WebP na PNG - konwerter online",
     "intro": "Zamień obrazy WebP w pliki PNG, które otworzą się w każdym programie. Przezroczyste obszary pozostają przezroczyste. Dodaj pliki WebP, kliknij przycisk i pobierz pliki PNG albo archiwum ZIP ze wszystkimi.",
     "blurb": "Zamień obrazy WebP w pliki PNG.",
@@ -1832,7 +1832,7 @@
   },
   "gifToJpg": {
     "title": "GIF na JPG online - konwerter za darmo, bez wysyłania",
-    "description": "GIF na JPG online za darmo: zamień obrazy GIF w pliki JPG w przeglądarce i wybierz jakość. Bez rejestracji, bez wysyłania plików i bez limitu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj GIF na JPG w przeglądarce i wybierz jakość. Bez wysyłania.",
     "h1": "GIF na JPG - konwerter online",
     "intro": "Zamień obrazy GIF w pliki JPG w jednym kroku. JPG jest akceptowany prawie wszędzie i jest znacznie mniejszy dla zdjęć. Dodaj pliki GIF, kliknij przycisk i pobierz pliki JPG albo archiwum ZIP ze wszystkimi.",
     "blurb": "Zamień obrazy GIF w pliki JPG.",
@@ -1885,7 +1885,7 @@
   },
   "bmpToJpg": {
     "title": "BMP na JPG online - konwerter za darmo, bez wysyłania",
-    "description": "BMP na JPG online za darmo: zamień duże obrazy BMP w małe pliki JPG w przeglądarce i wybierz jakość. Bez rejestracji, bez wysyłania plików, bez limitu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zamień duże obrazy BMP w małe pliki JPG w przeglądarce i wybierz jakość. Bez wysyłania.",
     "h1": "BMP na JPG - konwerter online",
     "intro": "Pliki BMP są bardzo duże, ponieważ nie są kompresowane. Zamień je w znacznie mniejsze pliki JPG, które otworzą się wszędzie. Dodaj pliki BMP, kliknij przycisk i pobierz pliki JPG albo archiwum ZIP ze wszystkimi.",
     "blurb": "Zamień duże pliki BMP w małe pliki JPG.",
@@ -1938,7 +1938,7 @@
   },
   "avifToJpg": {
     "title": "AVIF na JPG online - konwerter za darmo, bez wysyłania",
-    "description": "AVIF na JPG online za darmo: zamień obrazy AVIF w pliki JPG, które otworzą się wszędzie, w przeglądarce. Bez rejestracji, bez wysyłania i bez limitu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: konwertuj AVIF na JPG w przeglądarce, aby obrazy otwierały się wszędzie. Bez wysyłania.",
     "h1": "AVIF na JPG - konwerter online",
     "intro": "AVIF to nowy format, którego wiele programów i stron nie potrafi jeszcze otworzyć. Zamień obrazy AVIF w pliki JPG, które działają wszędzie. Dodaj pliki AVIF, kliknij przycisk i pobierz pliki JPG albo archiwum ZIP ze wszystkimi.",
     "blurb": "Zamień obrazy AVIF w pliki JPG.",
@@ -1991,7 +1991,7 @@
   },
   "jfifToJpg": {
     "title": "JFIF na JPG online - konwerter za darmo, bez wysyłania",
-    "description": "JFIF na JPG online za darmo: zapisz obrazy .jfif jako zwykłe pliki .jpg w przeglądarce, aby przyjęła je każda strona. Bez rejestracji, bez wysyłania plików.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zapisz obrazy .jfif jako zwykłe pliki .jpg w przeglądarce, aby każda strona je przyjęła. Bez wysyłania.",
     "h1": "JFIF na JPG - konwerter online",
     "intro": "Niektóre pobrane pliki i przeglądarki zapisują obrazy jako pliki .jfif, które wiele stron i formularzy odrzuca. Zamień je w zwykłe pliki JPG w jednym kroku. Dodaj pliki JFIF, kliknij przycisk i pobierz pliki JPG albo archiwum ZIP ze wszystkimi.",
     "blurb": "Zamień obrazy .jfif w zwykłe pliki JPG.",
@@ -2044,7 +2044,7 @@
   },
   "kb150": {
     "title": "Zmniejsz zdjęcie do 150 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 150 KB online za darmo: zmniejsz rozmiar zdjęcia do 150 KB lub mniej do formularzy egzaminacyjnych i portali. Bez rejestracji.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie do 150 KB do formularzy egzaminacyjnych i portali, zachowując ostrość. Zostaje na Twoim urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 150 KB",
     "intro": "Formularze zgłoszeniowe, portale egzaminacyjne i strony z ofertami pracy często wymagają zdjęcia o rozmiarze najwyżej 150 KB. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 150 KB, który nadal wygląda wyraźnie.",
     "blurb": "Obraz poniżej 150 KB do formularzy i portali.",
@@ -2097,7 +2097,7 @@
   },
   "mb5": {
     "title": "Zmniejsz zdjęcie do 5 MB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 5 MB online za darmo: zmniejsz duże zdjęcie do 5 MB lub mniej do e-maila, formularzy i wysyłania, prawie bez straty. Bez rejestracji.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz duże zdjęcie do 5 MB do e-maila, formularzy i wysyłania prawie bez widocznej straty. Zostaje na urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 5 MB",
     "intro": "Serwisy e-mail, formularze zgłoszeniowe i strony z wysyłaniem plików często przyjmują pliki do 5 MB, a zdjęcia z nowego telefonu lub aparatu mogą być większe. Dodaj obraz i pobierz plik mniejszy niż 5 MB, który nadal wygląda ostro.",
     "blurb": "Obraz poniżej 5 MB do e-maila i wysyłania.",
@@ -2150,7 +2150,7 @@
   },
   "kb15": {
     "title": "Zmniejsz zdjęcie do 15 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 15 KB online za darmo: zmniejsz zdjęcie lub podpis do 15 KB lub mniej do formularzy z surowym limitem. Bez rejestracji i wysyłania.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie lub podpis do 15 KB do wymagających formularzy, zachowując jak największą wyrazistość. Bez wysyłania.",
     "h1": "Zmniejsz zdjęcie do 15 KB",
     "intro": "Niektóre formularze przyjmują tylko bardzo małe obrazy, na przykład podpis albo zdjęcie wielkości znaczka, o rozmiarze 15 KB. Ta strona ustawia limit za Ciebie: dodaj obraz i pobierz plik mniejszy niż 15 KB, który nadal jest czytelny.",
     "blurb": "Malutki obraz poniżej 15 KB do wymagających formularzy.",
@@ -2203,7 +2203,7 @@
   },
   "kb25": {
     "title": "Zmniejsz zdjęcie do 25 KB online - za darmo",
-    "description": "Zmniejsz zdjęcie do 25 KB online za darmo: zmniejsz zdjęcie lub podpis do 25 KB lub mniej do formularzy i portali, zachowując wyrazistość. Bez rejestracji.",
+    "description": "Za darmo, bez limitów i bez rejestracji: zmniejsz zdjęcie lub podpis do 25 KB do formularzy i portali, zachowując wyrazistość. Zostaje na Twoim urządzeniu.",
     "h1": "Zmniejsz zdjęcie do 25 KB",
     "intro": "Formularze i portale, które wymagają małego zdjęcia lub podpisu, często ustalają limit na 25 KB. Ta strona ustawia go za Ciebie: dodaj obraz i pobierz plik mniejszy niż 25 KB, który nadal wygląda wyraźnie.",
     "blurb": "Obraz poniżej 25 KB do formularzy i portali.",
@@ -2256,7 +2256,7 @@
   },
   "pxToIn": {
     "title": "Piksele na cale - kalkulator online za darmo (DPI)",
-    "description": "Piksele na cale online za darmo: wpisz piksele, wybierz DPI i uzyskaj rozmiar wydruku w calach. Do zdjęć, dokumentów i ekranów. Działa na Twoim urządzeniu.",
+    "description": "Za darmo, bez limitów i bez rejestracji: przelicz piksele na cale. Wpisz piksele, wybierz DPI i uzyskaj rozmiar wydruku w calach do zdjęć, dokumentów i ekranów.",
     "h1": "Przelicz piksele na cale",
     "intro": "Wpisz rozmiar w pikselach i zobacz, ile cali ma wydruk przy Twoim DPI. Kalkulator pokazuje też popularne rozmiary wydruków w pikselach i prowadzi do darmowego narzędzia do zmiany rozmiaru zdjęć.",
     "blurb": "Przelicz piksele na cale przy dowolnym DPI.",
@@ -2309,7 +2309,7 @@
   },
   "pxToMm": {
     "title": "Piksele na mm - kalkulator online za darmo (DPI)",
-    "description": "Piksele na mm online za darmo: wpisz piksele, wybierz DPI i zobacz rozmiar wydruku w milimetrach. Przydatne przy zdjęciach do paszportu. Bez wysyłania plików.",
+    "description": "Za darmo, bez limitów i bez rejestracji: przelicz piksele na mm. Wpisz piksele, wybierz DPI, uzyskaj rozmiar wydruku. Przydatne do zdjęć na paszport i dowód.",
     "h1": "Przelicz piksele na mm",
     "intro": "Wpisz rozmiar w pikselach i zobacz, ile milimetrów ma wydruk przy Twoim DPI. Przydatne przy zdjęciach do paszportu i dowodu, których rozmiar podaje się w milimetrach. Kalkulator prowadzi do darmowego narzędzia do zmiany rozmiaru zdjęć.",
     "blurb": "Przelicz piksele na milimetry przy dowolnym DPI.",
@@ -2362,7 +2362,7 @@
   },
   "paperPx": {
     "title": "Rozmiar A4 w pikselach: A5, Letter i inne (72-600 DPI)",
-    "description": "Rozmiar A4 w pikselach przy 72, 96, 150, 300 i 600 DPI oraz A3, A5, A6, Letter i Legal w jednej tabeli, z darmowym kalkulatorem. Działa na Twoim urządzeniu.",
+    "description": "Rozmiar A4 w pikselach przy 72, 96, 150, 300 i 600 DPI oraz A3, A5, A6, Letter i Legal w jednej tabeli. Za darmo, bez limitów i bez rejestracji, z kalkulatorem.",
     "h1": "Rozmiar A4 w pikselach (A5, Letter i inne)",
     "intro": "Ile pikseli ma strona A4? To zależy od DPI. Tabela pokazuje popularne formaty papieru w pikselach przy pięciu wartościach DPI, a kalkulator przelicza każdy inny rozmiar.",
     "blurb": "A4, A5, Letter i inne w pikselach przy dowolnym DPI.",
@@ -2417,7 +2417,7 @@
   },
   "instagramSize": {
     "title": "Rozmiar zdjęcia na Instagram: post, relacja - za darmo",
-    "description": "Rozmiar zdjęcia na Instagram w pikselach: kwadratowy i pionowy post, relacja oraz reel. Dopasuj zdjęcie do Instagrama za darmo, bez wysyłania i rejestracji.",
+    "description": "Rozmiar zdjęcia na Instagram w pikselach: kwadratowy i pionowy post, relacja oraz reel. Za darmo, bez limitów i bez rejestracji dopasujesz do nich zdjęcie.",
     "h1": "Rozmiar zdjęcia na Instagram",
     "intro": "Zdjęcia wyglądają najlepiej na Instagramie, gdy mają już odpowiedni kształt. Wybierz rozmiar poniżej, a narzędzie zmieni rozmiar zdjęcia i przytnie je do niego, na Twoim urządzeniu.",
     "blurb": "Dopasuj zdjęcia do postów, relacji i reelsów na Instagramie.",
@@ -2472,7 +2472,7 @@
   },
   "youtubeSize": {
     "title": "Rozmiar miniaturki YouTube: 1280x720 - za darmo",
-    "description": "Rozmiar miniaturki YouTube to 1280 x 720 pikseli (16:9). Dopasuj zdjęcie do miniaturki lub banera kanału YouTube za darmo, bez wysyłania i rejestracji.",
+    "description": "Rozmiar miniaturki YouTube to 1280 x 720 pikseli (16:9). Za darmo, bez limitów i bez rejestracji dopasujesz obraz do miniaturki lub banera kanału.",
     "h1": "Rozmiar miniaturki YouTube",
     "intro": "Miniaturka na YouTube ma 1280 × 720 pikseli w proporcjach 16:9. Dodaj obraz, a narzędzie zmieni jego rozmiar i przytnie go do tych wymiarów na Twoim urządzeniu oraz pokaże rozmiar pliku.",
     "blurb": "Dopasuj obrazy do miniatury lub banera YouTube.",
@@ -2527,7 +2527,7 @@
   },
   "facebookSize": {
     "title": "Rozmiar zdjęcia na Facebooka: okładka, post - za darmo",
-    "description": "Rozmiary zdjęć na Facebooka w pikselach: okładka i post. Dopasuj obraz do Facebooka za darmo, bez wysyłania i rejestracji, na swoim urządzeniu.",
+    "description": "Rozmiary zdjęć na Facebooka w pikselach: okładka i post. Za darmo, bez limitów i bez rejestracji dopasujesz obraz na swoim urządzeniu.",
     "h1": "Rozmiar zdjęcia na Facebooka",
     "intro": "Zdjęcia wyglądają najlepiej na Facebooku, gdy mają już odpowiedni kształt. Wybierz rozmiar poniżej, a narzędzie zmieni rozmiar obrazu i przytnie go do niego, na Twoim urządzeniu.",
     "blurb": "Dopasuj obrazy do okładki lub posta na Facebooku.",
@@ -2582,7 +2582,7 @@
   },
   "whatsappSize": {
     "title": "Rozmiar zdjęcia na WhatsApp: profilowe i status - za darmo",
-    "description": "Zdjęcie profilowe WhatsApp ma 500 x 500 pikseli, a status 1080 x 1920. Dopasuj zdjęcie do WhatsApp za darmo, bez wysyłania i rejestracji, na swoim urządzeniu.",
+    "description": "Zdjęcie profilowe WhatsApp ma 500 x 500 pikseli, a status 1080 x 1920. Za darmo, bez limitów i bez rejestracji dopasujesz zdjęcie do WhatsApp.",
     "h1": "Rozmiar zdjęcia profilowego WhatsApp",
     "intro": "WhatsApp wyświetla Twoje zdjęcie profilowe (DP) jako koło, więc najlepiej sprawdza się kwadratowy obraz. Dodaj zdjęcie, a narzędzie przytnie je i zmieni jego rozmiar na właściwy, na Twoim urządzeniu.",
     "blurb": "Dopasuj zdjęcia do profilu lub statusu na WhatsApp.",

@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Guias de Imagem: Reduzir, Converter e Redimensionar Fotos",
-      "description": "Guias em linguagem simples para diminuir o tamanho de imagens, escolher entre JPG, PNG e WebP e cumprir limites de tamanho de foto em formulários online.",
+      "description": "Guias em linguagem simples para diminuir imagens, escolher JPG, PNG ou WebP e cumprir limites de upload, com redimensionador. Grátis, ilimitado e sem cadastro.",
       "h1": "Guias de tamanho de imagem",
       "intro": "Guias curtos e práticos para as dúvidas mais comuns: como diminuir uma imagem sem piorar a aparência, qual formato de arquivo escolher e como enviar uma foto em um formulário online com limite de tamanho rígido.",
       "items": [
@@ -32,7 +32,7 @@
     },
     "reduce": {
       "title": "Como Reduzir o Tamanho de uma Imagem Sem Perder Qualidade",
-      "description": "Quatro passos para diminuir fotos sem perda visível: redimensione, escolha o formato certo, baixe um pouco a qualidade e remova dados ocultos.",
+      "description": "Reduza fotos sem perda visível em 4 passos: redimensione, escolha o formato, baixe um pouco a qualidade, remova dados ocultos. Grátis, ilimitado e sem cadastro.",
       "h1": "Como reduzir o tamanho de uma imagem sem perder qualidade",
       "intro": "Uma foto de um celular moderno pode ter de 3 a 8 MB. É muito mais do que uma página da web, um e-mail ou um formulário online precisa. A boa notícia é que a maioria das imagens pode encolher de 70 a 95 por cento e continuar quase igual na tela. Este guia explica o que deixa um arquivo grande e como diminuí-lo em quatro passos.",
       "sections": [
@@ -100,7 +100,7 @@
     },
     "formats": {
       "title": "JPG x PNG x WebP: Qual Formato de Imagem Você Deve Usar?",
-      "description": "Comparação clara entre JPG, PNG e WebP: tamanho do arquivo, qualidade, transparência e compatibilidade, e como escolher o formato certo.",
+      "description": "JPG, PNG e WebP comparados: tamanho do arquivo, qualidade, transparência e compatibilidade, e como escolher. Grátis, ilimitado e sem cadastro para convertê-los.",
       "h1": "JPG, PNG ou WebP: qual formato você deve usar?",
       "intro": "A mesma imagem pode ter 200 KB em JPG, 1,5 MB em PNG e 140 KB em WebP. O formato muda o tamanho, a aparência e os lugares onde você pode usar o arquivo. Este guia explica no que cada formato é melhor, para você escolher o certo em poucos segundos.",
       "sections": [
@@ -164,7 +164,7 @@
     },
     "forms": {
       "title": "Tamanho de Foto em Formulários Online: Limite em KB e Pixels",
-      "description": "Como cumprir as exigências de envio de foto e assinatura: ler limites em KB e pixels, deixar a imagem abaixo de 20, 50 ou 200 KB e corrigir erros comuns.",
+      "description": "Foto recusada pelo formulário? Grátis, ilimitado e sem cadastro: deixe-a abaixo de 20, 50 ou 200 KB, com os pixels e o formato certos, e corrija erros de envio.",
       "h1": "Tamanho de foto para formulários online: limite em KB, pixels e formatos",
       "intro": "Inscrições em concursos, portais de emprego, pedidos de visto e formulários do governo costumam recusar uma foto por um destes três motivos: o arquivo é grande demais, as dimensões estão erradas ou o formato não é aceito. Cada exigência pode ser cumprida em um minuto quando você sabe como interpretá-la. Este guia mostra como.",
       "sections": [

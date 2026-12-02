@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Guides pour réduire, convertir et redimensionner vos images",
-      "description": "Des guides simples pour alléger vos images, choisir entre JPG, PNG et WebP et respecter les limites de taille des photos sur les formulaires en ligne.",
+      "description": "Guides simples : alléger vos images, choisir JPG, PNG ou WebP, respecter les limites des formulaires. Gratuit, illimité, sans inscription, avec redimensionneur.",
       "h1": "Guides sur la taille des images",
       "intro": "Des guides courts et pratiques pour les questions les plus fréquentes : comment alléger une image sans la dégrader, quel format de fichier choisir, et comment faire passer une photo dans un formulaire en ligne qui impose une taille stricte.",
       "items": [
@@ -32,7 +32,7 @@
     },
     "reduce": {
       "title": "Comment réduire le poids d'une image sans perdre en qualité",
-      "description": "Quatre étapes pour alléger vos photos sans perte visible : redimensionner, choisir le bon format, baisser un peu la qualité, supprimer les données cachées.",
+      "description": "Quatre étapes pour alléger vos photos sans perte visible : dimensions, bon format, qualité un peu réduite, données cachées. Gratuit, illimité, sans inscription.",
       "h1": "Comment réduire le poids d'une image sans perdre en qualité",
       "intro": "Une photo prise avec un téléphone récent peut peser de 3 à 8 MB. C'est bien plus que ce dont une page web, un e-mail ou un formulaire en ligne a besoin. Bonne nouvelle : la plupart des images peuvent perdre de 70 à 95 % de leur poids tout en restant presque identiques à l'écran. Ce guide explique ce qui alourdit un fichier et comment l'alléger en quatre étapes.",
       "sections": [
@@ -100,7 +100,7 @@
     },
     "formats": {
       "title": "JPG, PNG ou WebP : quel format d'image choisir ? Comparatif",
-      "description": "Comparaison claire du JPG, du PNG et du WebP : poids du fichier, qualité, transparence et compatibilité, pour choisir le bon format d'image.",
+      "description": "JPG, PNG et WebP comparés : poids du fichier, qualité, transparence, compatibilité et comment choisir. Gratuit, illimité, sans inscription : convertissez-les.",
       "h1": "JPG, PNG ou WebP : quel format choisir ?",
       "intro": "La même image peut peser 200 KB en JPG, 1,5 MB en PNG et 140 KB en WebP. Le format change le poids, l'aspect et les endroits où vous pouvez utiliser le fichier. Ce guide explique ce que chaque format fait de mieux, pour que vous choisissiez le bon en quelques secondes.",
       "sections": [

@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Handleidingen: foto’s verkleinen, converteren en aanpassen",
-      "description": "Duidelijke handleidingen over foto’s kleiner maken, kiezen tussen JPG, PNG en WebP en voldoen aan de groottelimieten van online formulieren.",
+      "description": "Duidelijke handleidingen: foto’s verkleinen, JPG, PNG of WebP kiezen, uploadlimieten van formulieren halen. Plus een tool: Gratis, onbeperkt en zonder account.",
       "h1": "Handleidingen voor afbeeldingsformaat",
       "intro": "Korte, praktische handleidingen voor de vragen die mensen het vaakst stellen: hoe maak je een afbeelding kleiner zonder dat hij er slechter uitziet, welke bestandsindeling kies je en hoe krijg je een foto door een online formulier met een strenge groottelimiet.",
       "items": [
@@ -53,7 +53,7 @@
     },
     "reduce": {
       "title": "Afbeelding verkleinen zonder kwaliteitsverlies in 4 stappen",
-      "description": "Vier stappen om foto’s kleiner te maken zonder zichtbaar verlies: formaat wijzigen, juiste indeling kiezen, iets minder kwaliteit en metadata wissen.",
+      "description": "Foto’s verkleinen zonder zichtbaar verlies: formaat wijzigen, indeling kiezen, kwaliteit iets verlagen, metadata wissen. Gratis, onbeperkt en zonder account.",
       "h1": "Afbeelding verkleinen zonder kwaliteitsverlies",
       "intro": "Een foto van een moderne telefoon is al snel 3 tot 8 MB. Dat is veel meer dan een webpagina, een e-mail of een online formulier nodig heeft. Het goede nieuws: de meeste afbeeldingen kunnen 70 tot 95 procent kleiner worden en zien er op een scherm bijna hetzelfde uit. Deze handleiding legt uit wat een bestand groot maakt en hoe je het in vier stappen verkleint.",
       "sections": [
@@ -130,7 +130,7 @@
     },
     "formats": {
       "title": "JPG, PNG of WebP: welk afbeeldingsformaat kies je het best?",
-      "description": "Een duidelijke vergelijking van JPG, PNG en WebP: bestandsgrootte, kwaliteit, transparantie en compatibiliteit, en hoe je de juiste indeling kiest.",
+      "description": "JPG, PNG en WebP vergeleken: bestandsgrootte, kwaliteit, transparantie en compatibiliteit, en hoe je kiest. Converteren: Gratis, onbeperkt en zonder account.",
       "h1": "JPG, PNG of WebP: welke indeling kies je?",
       "intro": "Dezelfde afbeelding kan als JPG 200 KB zijn, als PNG 1,5 MB en als WebP 140 KB. De indeling bepaalt de grootte, het uiterlijk en waar je het bestand kunt gebruiken. Deze handleiding legt uit waar elke indeling het best in is, zodat je in een paar seconden de juiste kiest.",
       "sections": [

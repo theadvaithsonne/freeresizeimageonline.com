@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Panduan Ukuran Gambar: Kecilkan, Konversi, Ubah Ukuran Foto",
-      "description": "Panduan bahasa sederhana untuk memperkecil ukuran gambar, memilih antara JPG, PNG, dan WebP, serta memenuhi batas ukuran foto pada formulir online.",
+      "description": "Panduan sederhana: mengecilkan gambar, memilih JPG, PNG, atau WebP, dan memenuhi batas unggah formulir, plus alat resize. Gratis, tanpa batas, tanpa daftar.",
       "h1": "Panduan ukuran gambar",
       "intro": "Panduan singkat dan praktis untuk pertanyaan yang paling sering diajukan: cara memperkecil gambar tanpa membuatnya terlihat lebih buruk, format file mana yang sebaiknya dipilih, dan cara meloloskan foto pada formulir online yang punya batas ukuran ketat.",
       "items": [
@@ -44,7 +44,7 @@
     },
     "reduce": {
       "title": "Cara Mengecilkan Ukuran Gambar Tanpa Mengurangi Kualitas",
-      "description": "Empat langkah memperkecil foto tanpa kehilangan kualitas yang terlihat: ubah ukuran, pilih format, turunkan kualitas sedikit, hapus data tersembunyi.",
+      "description": "Empat langkah mengecilkan foto tanpa penurunan kualitas terlihat: resize, format, kurangi kualitas, hapus data tersembunyi. Gratis, tanpa batas, tanpa daftar.",
       "h1": "Cara memperkecil ukuran gambar tanpa mengurangi kualitas",
       "intro": "Foto dari ponsel modern bisa berukuran 3 sampai 8 MB. Itu jauh lebih besar daripada yang dibutuhkan halaman web, email, atau formulir online. Kabar baiknya, sebagian besar gambar bisa menyusut 70 sampai 95 persen dan tetap terlihat hampir sama di layar. Panduan ini menjelaskan apa yang membuat file menjadi besar dan cara memangkasnya dalam empat langkah.",
       "sections": [
@@ -112,7 +112,7 @@
     },
     "formats": {
       "title": "JPG vs PNG vs WebP: Format Gambar Mana yang Harus Dipakai?",
-      "description": "Perbandingan JPG, PNG, dan WebP yang jelas: ukuran file, kualitas, transparansi, dan kompatibilitas, serta cara memilih format yang tepat.",
+      "description": "Perbandingan JPG, PNG, dan WebP: ukuran file, kualitas, transparansi, kompatibilitas, dan cara memilih. Gratis, tanpa batas, tanpa daftar: konversi semuanya.",
       "h1": "JPG, PNG, atau WebP: format mana yang sebaiknya dipakai?",
       "intro": "Gambar yang sama bisa berukuran 200 KB sebagai JPG, 1,5 MB sebagai PNG, dan 140 KB sebagai WebP. Format memengaruhi ukuran, tampilan, dan tempat file bisa dipakai. Panduan ini menjelaskan keunggulan terbaik tiap format, sehingga Anda bisa memilih yang tepat dalam hitungan detik.",
       "sections": [
@@ -176,7 +176,7 @@
     },
     "forms": {
       "title": "Ukuran Foto untuk Formulir Online: Batas KB, Piksel, Format",
-      "description": "Cara memenuhi syarat unggah foto dan tanda tangan: membaca batas KB dan piksel, membuat foto di bawah 20, 50, atau 200 KB, dan mengatasi error umum.",
+      "description": "Foto ditolak formulir? Gratis, tanpa batas, tanpa daftar: buat foto di bawah 20, 50, atau 200 KB dengan pixel dan format tepat, dan atasi error unggah umum.",
       "h1": "Ukuran foto untuk formulir online: batas KB, piksel, dan format",
       "intro": "Pendaftaran ujian, portal lowongan kerja, pengajuan visa, dan formulir pemerintah sering menolak foto karena salah satu dari tiga alasan: file terlalu besar, dimensi salah, atau format tidak diterima. Setiap syarat bisa dipenuhi dalam satu menit setelah Anda tahu cara membacanya. Panduan ini menunjukkan caranya.",
       "sections": [

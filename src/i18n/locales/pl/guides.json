@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Poradniki o zdjęciach: zmniejszanie, formaty i konwersja",
-      "description": "Proste poradniki: jak zmniejszyć zdjęcia, wybrać między JPG, PNG i WebP oraz spełnić limity rozmiaru zdjęć w formularzach online.",
+      "description": "Proste poradniki: jak zmniejszyć zdjęcia, wybrać JPG, PNG lub WebP i spełnić wymogi formularzy. Za darmo, bez limitów i bez rejestracji zmienisz rozmiar zdjęć.",
       "h1": "Poradniki o rozmiarze obrazów",
       "intro": "Krótkie, praktyczne poradniki na najczęstsze pytania: jak zmniejszyć zdjęcie tak, aby nie wyglądało gorzej, jaki format pliku wybrać i jak wysłać zdjęcie przez formularz online, który ma surowy limit rozmiaru.",
       "items": [
@@ -32,7 +32,7 @@
     },
     "reduce": {
       "title": "Jak zmniejszyć rozmiar zdjęcia bez utraty jakości - 4 kroki",
-      "description": "Cztery kroki, by zmniejszyć zdjęcia bez widocznej straty: zmień rozmiar, wybierz właściwy format, lekko obniż jakość i usuń ukryte dane.",
+      "description": "Zmniejsz zdjęcia bez widocznej straty w 4 krokach: zmień rozmiar, wybierz format, lekko obniż jakość, usuń ukryte dane. Za darmo, bez limitów i bez rejestracji.",
       "h1": "Jak zmniejszyć rozmiar obrazu bez utraty jakości",
       "intro": "Zdjęcie z nowoczesnego telefonu może mieć od 3 do 8 MB. To znacznie więcej, niż potrzebuje strona internetowa, e-mail czy formularz online. Dobra wiadomość jest taka, że większość obrazów można zmniejszyć o 70-95 procent, a na ekranie nadal będą wyglądać prawie tak samo. Ten poradnik wyjaśnia, od czego zależy rozmiar pliku i jak go odchudzić w czterech krokach.",
       "sections": [
@@ -100,7 +100,7 @@
     },
     "formats": {
       "title": "JPG, PNG czy WebP - który format zdjęć wybrać? Porównanie",
-      "description": "Jasne porównanie JPG, PNG i WebP: rozmiar pliku, jakość, przezroczystość i zgodność oraz wskazówki, jak wybrać odpowiedni format zdjęcia.",
+      "description": "Porównanie JPG, PNG i WebP: rozmiar pliku, jakość, przezroczystość, zgodność i jak wybrać. Za darmo, bez limitów i bez rejestracji przekonwertujesz je.",
       "h1": "JPG, PNG czy WebP: którego formatu użyć?",
       "intro": "To samo zdjęcie może mieć 200 KB jako JPG, 1,5 MB jako PNG i 140 KB jako WebP. Format zmienia rozmiar, wygląd i miejsca, w których można użyć pliku. Ten poradnik wyjaśnia, w czym każdy format jest najlepszy, więc właściwy wybierzesz w kilka sekund.",
       "sections": [
@@ -164,7 +164,7 @@
     },
     "forms": {
       "title": "Rozmiar zdjęcia do formularzy online: limity KB i piksele",
-      "description": "Jak spełnić wymagania dotyczące zdjęcia i podpisu: odczytanie limitów KB i pikseli, zmniejszenie zdjęcia poniżej 20, 50 lub 200 KB i typowe błędy.",
+      "description": "Formularz odrzucił zdjęcie? Za darmo, bez limitów i bez rejestracji: zmniejsz je poniżej 20, 50 lub 200 KB, dobierz piksele i format, popraw typowe błędy.",
       "h1": "Rozmiar zdjęcia do formularzy online: limity KB, piksele i formaty",
       "intro": "Rejestracje na egzaminy, portale z ofertami pracy, wnioski wizowe i formularze urzędowe często odrzucają zdjęcie z jednego z trzech powodów: plik jest za duży, wymiary są nieprawidłowe albo format nie jest akceptowany. Każde z tych wymagań można spełnić w minutę, gdy wiesz, jak je odczytać. Ten poradnik pokazuje, jak to zrobić.",
       "sections": [

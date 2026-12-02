@@ -136,3 +136,19 @@ structured data, links and sitemap clean. Lab speed on a slowed phone: LCP 0.6-1
 
 Not done on purpose: new landing pages from the audit (they would duplicate existing pages); a bundled HEIC decoder (codec licence
 question: ask the owner); US visa / UPSC / PAN rules (could not be confirmed or the official documents disagree).
+
+## 2026-12-02: what the Indexing report says, and "free, unlimited, no sign-up" in every description
+
+Search Console, Indexing > Pages (owner's screenshots, 2 December): 629 indexed (flat since early November, so nothing was removed) and
+515 not indexed: 510 "Discovered - currently not indexed", 3 "Page with redirect", 1 "Soft 404", 1 "Crawled - currently not indexed".
+The 510 appear in the 24-28 November data, right after the deploys of 23/24 November (about 23 new pages x 20 languages): Google knows the
+addresses and has not fetched them yet. That is waiting, not rejection. The fall in impressions on 22 November came *before* those deploys.
+Google's November 2026 core update began on 10 November (news: up to two weeks), and its status feed (24 November) pre-announces a
+December 2026 core update. Judge rankings about four weeks after the December update has finished. Until then: no new pages, no URL
+changes; links and listings from other sites are what raises Google's interest in crawling. Still wanted from the owner: the example
+addresses behind the soft 404, redirect and crawled rows, and an export (CSV) of the 510.
+
+Owner said yes to adding the three words to the rest of the descriptions: 53 descriptions x 20 languages (tool pages start with them;
+answer pages, guides and the FAQ keep the answer first; legal pages and the six pages of 30 November unchanged). The wording per language,
+the rules and the English before/after are in docs/description-changes-review.md. The language texts are AI-written and script-checked
+(length, lead wording, numbers), not read by native speakers. Compare Search Console after the December core update.

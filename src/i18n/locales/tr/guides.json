@@ -9,7 +9,7 @@
     },
     "index": {
       "title": "Resim Boyutu Rehberleri - Fotoğraf Küçültme ve Dönüştürme",
-      "description": "Resim boyutunu küçültme, JPG, PNG ve WebP arasında seçim yapma ve online formlardaki fotoğraf boyutu sınırlarını aşma konusunda sade rehberler.",
+      "description": "Resim küçültme, JPG, PNG veya WebP seçimi ve form yükleme sınırlarına uyma konusunda sade rehberler ve boyutlandırıcı. Ücretsiz, sınırsız, kayıt gerektirmez.",
       "h1": "Resim boyutu rehberleri",
       "intro": "En sık sorulan sorulara kısa ve pratik rehberler: bir resmi daha kötü göstermeden nasıl küçültürsünüz, hangi dosya biçimini seçmelisiniz ve katı bir boyut sınırı olan online forma fotoğrafı nasıl yüklersiniz.",
       "items": [
@@ -44,7 +44,7 @@
     },
     "reduce": {
       "title": "Kalite Kaybı Olmadan Resim Boyutu Küçültme: 4 Kolay Adım",
-      "description": "Fotoğrafları gözle görülür kayıp olmadan küçültmenin dört adımı: yeniden boyutlandırın, doğru biçimi seçin, kaliteyi biraz düşürün, gizli verileri silin.",
+      "description": "Görünür kayıp olmadan fotoğraf küçültmenin dört adımı: boyutlandırma, doğru biçim, hafif kalite düşüşü, gizli veri silme. Ücretsiz, sınırsız, kayıt gerektirmez.",
       "h1": "Kaliteyi kaybetmeden resim boyutu nasıl küçültülür?",
       "intro": "Modern bir telefonla çekilen fotoğraf 3 ila 8 MB olabilir. Bu, bir web sayfasının, e-postanın veya online formun ihtiyacından çok daha fazladır. İyi haber şu: çoğu resim, ekranda neredeyse aynı görünürken yüzde 70 ila 95 oranında küçültülebilir. Bu rehber, bir dosyanın neden büyük olduğunu ve onu dört adımda nasıl küçülteceğinizi anlatıyor.",
       "sections": [
@@ -112,7 +112,7 @@
     },
     "formats": {
       "title": "JPG, PNG ve WebP Farkı: Hangi Resim Biçimini Seçmelisiniz?",
-      "description": "JPG, PNG ve WebP karşılaştırması: dosya boyutu, kalite, saydamlık ve uyumluluk. Doğru resim biçimini nasıl seçeceğinizi açık bir dille öğrenin.",
+      "description": "JPG, PNG ve WebP karşılaştırması: dosya boyutu, kalite, saydamlık, uyumluluk ve nasıl seçileceği. Ücretsiz, sınırsız, kayıt gerektirmez: biçimleri dönüştürün.",
       "h1": "JPG, PNG veya WebP: hangi biçimi kullanmalısınız?",
       "intro": "Aynı resim JPG olarak 200 KB, PNG olarak 1,5 MB, WebP olarak 140 KB olabilir. Biçim; boyutu, görünümü ve dosyayı nerede kullanabileceğinizi değiştirir. Bu rehber her biçimin en iyi neyi yaptığını anlatıyor, böylece birkaç saniyede doğru olanı seçebilirsiniz.",
       "sections": [
@@ -176,7 +176,7 @@
     },
     "forms": {
       "title": "Form İçin Fotoğraf Boyutu: KB Sınırı, Piksel ve Dosya Biçimi",
-      "description": "Fotoğraf ve imza yükleme şartlarını karşılayın: KB ve piksel sınırlarını okuma, resmi 20, 50 veya 200 KB'ın altına indirme ve yükleme hatalarını giderme.",
+      "description": "Form fotoğrafı reddetti mi? Ücretsiz, sınırsız, kayıt gerektirmez: doğru piksel ve biçimle 20, 50 veya 200 KB altına indirin, yaygın yükleme hatalarını giderin.",
       "h1": "Online formlar için fotoğraf boyutu: KB sınırı, piksel ve biçim",
       "intro": "Sınav kayıtları, iş portalları, vize başvuruları ve resmî formlar fotoğrafı çoğu zaman üç nedenden biriyle reddeder: dosya çok büyüktür, ölçüler yanlıştır veya biçim kabul edilmez. Her şart, nasıl okunacağını bildiğinizde bir dakikada karşılanabilir. Bu rehber nasıl yapılacağını gösteriyor.",
       "sections": [

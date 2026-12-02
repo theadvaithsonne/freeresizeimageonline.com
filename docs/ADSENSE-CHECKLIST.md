@@ -105,3 +105,20 @@ Google Search spam policies
 - Claims are tested in a real browser: exact file sizes (checked byte for byte with a second decoder), exact pixel sizes, pixel art,
   nothing uploads the picture (only the "images resized" number is sent).
 - AI translation is stated in the footer of every translated page.
+
+## Release check 2026-12-02 (later: "free, unlimited, no sign-up" in the other descriptions)
+
+Only text in the language files changed (1,053 description strings, 40 files) plus notes in docs/.
+
+AdSense program policies
+- No change to ad code, ad units, ads.txt, consent, placement or any page layout; descriptions are not shown on the page. No wording that
+  asks for ad clicks.
+
+Google Search spam policies
+- No new URLs (1,140 sitemap addresses before and after).
+- The description matches the page: every tool page in all 20 languages says, in its own words, "no sign-up and no daily limit"
+  (tool.drop.formats), and "free" is in the title; "unlimited" means no limit on use, not on file size.
+- Every page has one description; none is empty or broken; none repeats another page's in the same language; the three words appear
+  once per text (script desc-verify on the built site). Lengths: 160 (most languages), 150, 122 (Thai), 95 (Korean), 85 (Japanese, Chinese).
+- No keyword stuffing, no claims beyond the page (no new numbers, ratings or promises). Legal pages unchanged.
+- Native-speaker review of the non-English texts is still open (see docs/description-changes-review.md).

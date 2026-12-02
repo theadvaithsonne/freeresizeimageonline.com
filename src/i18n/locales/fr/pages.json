@@ -140,7 +140,7 @@
   },
   "kb": {
     "title": "Compresser une image en Ko - 10, 20, 50, 100, 200 Ko",
-    "description": "Compressez ou réduisez une image en Ko : 10, 20, 30, 50, 100, 200 ou 500 Ko pour vos formulaires et démarches. Gratuit, sans inscription, en ligne et privé.",
+    "description": "Gratuit, illimité, sans inscription : redimensionnez une image à 10, 20, 30, 50, 100, 200 ou 500 Ko pour formulaires et envois. Photo privée sur votre appareil.",
     "h1": "Compresser une image en Ko (20 Ko, 50 Ko, 100 Ko, 200 Ko)",
     "intro": "De nombreux formulaires en ligne, portails d'examens et sites d'emploi refusent les photos au-delà d'une limite de taille, comme 50 KB ou 200 KB. Cet outil réduit votre image pour respecter la limite choisie tout en gardant le plus de qualité possible.",
     "steps": [
@@ -189,7 +189,7 @@
   },
   "cm": {
     "title": "Redimensionner une image en cm, mm ou pouces - Gratuit",
-    "description": "Redimensionnez une image ou une photo en cm, mm ou pouces pour l'impression : fixez la taille exacte avec le bon DPI. Gratuit, sans inscription, images privées.",
+    "description": "Gratuit, illimité, sans inscription : fixez la taille exacte d'une photo en cm, mm ou pouces avec le bon DPI. Elle reste privée sur votre appareil.",
     "h1": "Redimensionner une image en cm, mm ou pouces",
     "intro": "Pour l'impression et les formulaires officiels, on demande souvent une taille en centimètres ou en pouces plutôt qu'en pixels. Saisissez la taille et le DPI : l'outil calcule les pixels pour vous.",
     "steps": [
@@ -238,7 +238,7 @@
   },
   "passport": {
     "title": "Taille photo passeport, visa et identité par pays",
-    "description": "Taille photo passeport, visa et photo d'identité par pays en mm, pouces et pixels, avec un outil gratuit pour adapter votre photo : 35x45 mm, 2x2 pouces, etc.",
+    "description": "Taille photo passeport et visa par pays en mm, pouces et pixels : 35x45 mm, 2x2 pouces, etc. Gratuit, illimité, sans inscription : redimensionnez la photo.",
     "h1": "Taille photo passeport, visa et identité",
     "intro": "Selon les pays, la taille de photo demandée diffère. Choisissez votre pays dans la liste Préréglage pour recadrer et redimensionner votre photo aux dimensions exactes à 300 DPI.",
     "note": "Les règles changent et chaque démarche peut ajouter ses propres exigences, comme la couleur du fond, la taille de la tête ou l'interdiction des lunettes. Vérifiez toujours les consignes officielles avant d'envoyer votre dossier. Cet outil définit seulement la taille ; il ne vérifie ni la taille de la tête ni le fond.",
@@ -289,7 +289,7 @@
   },
   "social": {
     "title": "Taille image Instagram, miniature YouTube et Facebook",
-    "description": "Taille image pour Instagram, Facebook, YouTube (miniature), X, LinkedIn et Pinterest, avec un outil gratuit pour adapter votre image sans la recadrer.",
+    "description": "Tailles d'image pour Instagram, Facebook, YouTube, X, LinkedIn et Pinterest. Gratuit, illimité, sans inscription : redimensionnez votre image pour l'adapter.",
     "h1": "Taille image Instagram, YouTube et réseaux sociaux",
     "intro": "Une publication rend mieux quand l'image a déjà les bonnes proportions. Choisissez une plateforme dans la liste Préréglage et l'outil recadre et redimensionne votre image en conséquence.",
     "note": "Les plateformes mettent à jour leurs recommandations de temps en temps. Ces tailles sont très utilisées et conviennent bien aux formats actuels.",
@@ -339,7 +339,7 @@
   },
   "convert": {
     "title": "Convertir une image en JPG, PNG ou WebP - Gratuit",
-    "description": "Convertissez une image en JPG, PNG ou WebP en ligne, gratuitement : sans inscription ni envoi de fichier, qualité au choix, sur téléphone ou ordinateur.",
+    "description": "Gratuit, illimité, sans inscription : convertissez des images entre JPG, PNG et WebP en ligne, qualité au choix. Rien n'est envoyé. Sur téléphone et ordinateur.",
     "h1": "Convertir une image en JPG, PNG ou WebP",
     "intro": "Choisissez le format dont vous avez besoin et l'outil convertit chaque image ajoutée. Rien n'est envoyé sur un serveur.",
     "steps": [
@@ -384,7 +384,7 @@
   },
   "compress": {
     "title": "Compresser une image en ligne - Réduire le poids d'une photo",
-    "description": "Compressez une image en ligne gratuitement : allégez vos photos sans perte visible ou réduisez-les à une limite en Ko. Sans inscription, rien n'est envoyé.",
+    "description": "Gratuit, illimité, sans inscription : compressez vos images sans perte de qualité visible, ou réduisez-les à une limite en Ko. Rien n'est envoyé.",
     "h1": "Compresser des images en ligne",
     "intro": "Des images plus légères se chargent plus vite, passent dans les e-mails et économisent de l'espace de stockage. L'outil réencode vos images avec des compresseurs modernes et vous laisse fixer un niveau de qualité ou une taille de fichier maximale.",
     "steps": [
@@ -434,7 +434,7 @@
   },
   "kb20": {
     "title": "Compresser une image à 20 Ko en ligne - Gratuit",
-    "description": "Compressez une image à 20 Ko ou moins gratuitement : réduisez une photo ou une signature dans votre navigateur. Sans inscription, l'image reste privée.",
+    "description": "Gratuit, illimité, sans inscription : redimensionnez une photo ou une signature à 20 Ko dans votre navigateur. Votre image ne quitte jamais votre appareil.",
     "h1": "Compresser une image à 20 Ko",
     "intro": "Une limite de 20 KB est courante pour les petites photos d'identité et les signatures sur les formulaires d'examen, d'emploi et d'administration. Ajoutez votre image : l'outil baisse la qualité par étapes, et ne réduit les dimensions que si c'est nécessaire, jusqu'à ce que le fichier pèse moins de 20 KB.",
     "blurb": "Une photo ou une signature de moins de 20 KB.",
@@ -487,7 +487,7 @@
   },
   "kb50": {
     "title": "Compresser une image à 50 Ko en ligne - Gratuit",
-    "description": "Compressez une image à 50 Ko ou moins (JPG, JPEG, PNG) pour les formulaires d'examen, les portails d'emploi et les pièces d'identité. Gratuit, sans inscription.",
+    "description": "Gratuit, illimité, sans inscription : compressez une photo à 50 Ko pour formulaires d'examen, portails d'emploi et pièces d'identité. Privé, dans le navigateur.",
     "h1": "Compresser une image à 50 Ko",
     "intro": "50 KB est l'une des limites les plus demandées pour les photos d'identité sur les formulaires de candidature en ligne. Cette page règle la limite à votre place : ajoutez votre photo et téléchargez un JPG de moins de 50 KB qui reste net.",
     "blurb": "Une photo de moins de 50 KB pour formulaires et portails.",
@@ -540,7 +540,7 @@
   },
   "kb100": {
     "title": "Compresser une image à 100 Ko en ligne - Gratuit",
-    "description": "Compressez une image à 100 Ko ou moins gratuitement : candidatures, dossiers KYC et envois de documents. Réduire une photo JPG, sans inscription, sans envoi.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une image à 100 Ko pour candidatures, dossiers KYC et envois de documents. Entièrement privé, dans le navigateur.",
     "h1": "Compresser une image à 100 Ko",
     "intro": "100 KB est une limite courante pour les photos de candidature, les pièces d'identité scannées et les photos de profil. Ajoutez votre image et obtenez un JPG de moins de 100 KB avec la meilleure qualité possible.",
     "blurb": "Une image de moins de 100 KB pour candidatures et KYC.",
@@ -593,7 +593,7 @@
   },
   "kb200": {
     "title": "Compresser une image à 200 Ko en ligne - Gratuit",
-    "description": "Compressez une image ou une photo à moins de 200 Ko pour vos visas, dossiers KYC et démarches administratives. Gratuit, sans inscription, dans le navigateur.",
+    "description": "Gratuit, illimité, sans inscription : compressez une image à 200 Ko pour visa, dossiers KYC et envois administratifs. Dans votre navigateur, rien n'est envoyé.",
     "h1": "Compresser une image à 200 Ko",
     "intro": "200 KB est une limite maximale typique pour les photos de visa, les documents KYC et les envois administratifs. Ajoutez votre image et téléchargez un JPG de moins de 200 KB qui garde un maximum de détails.",
     "blurb": "Une image de moins de 200 KB pour visas et démarches officielles.",
@@ -646,7 +646,7 @@
   },
   "signature": {
     "title": "Redimensionner une signature en ligne - 10 à 20 Ko",
-    "description": "Redimensionnez une signature en ligne : compressez l'image à 10 ou 20 Ko et à une taille en pixels précise pour vos formulaires. Gratuit, sans inscription.",
+    "description": "Gratuit, illimité, sans inscription : redimensionnez une signature à 10 ou 20 Ko et à une taille fixe en pixels pour formulaires en ligne. Sur votre appareil.",
     "h1": "Redimensionner une image de signature",
     "intro": "Les formulaires en ligne demandent généralement une image de signature petite et nette : quelques KB, et souvent une largeur et une hauteur fixes. Ajoutez une photo ou un scan de votre signature et obtenez un fichier qui respecte à la fois le poids et la taille en pixels.",
     "blurb": "Réduisez une signature au poids demandé par le formulaire.",
@@ -699,7 +699,7 @@
   },
   "pngToJpg": {
     "title": "Convertir PNG en JPG gratuit - Sans envoi de fichier",
-    "description": "Convertir PNG en JPG gratuitement avec ce convertisseur en ligne : images plus légères, qualité au choix. Sans inscription ni envoi, dans votre navigateur.",
+    "description": "Gratuit, illimité, sans inscription : convertissez PNG en JPG dans votre navigateur et obtenez des fichiers plus légers. Qualité au choix, rien n'est envoyé.",
     "h1": "Convertir PNG en JPG",
     "intro": "Transformez vos images PNG en fichiers JPG plus légers en une seule étape. Le JPG est accepté presque partout et pèse bien moins pour les photos. Ajoutez vos fichiers PNG, cliquez sur le bouton et téléchargez les JPG, ou un ZIP qui les contient tous.",
     "blurb": "Transformez vos PNG en JPG plus légers.",
@@ -752,7 +752,7 @@
   },
   "jpgToPng": {
     "title": "Convertir JPG en PNG gratuit - Sans envoi de fichier",
-    "description": "Convertir JPG en PNG gratuitement avec ce convertisseur en ligne. Sans inscription, sans envoi de fichier et sans filigrane, sur téléphone ou ordinateur.",
+    "description": "Gratuit, illimité, sans inscription : convertissez JPG en PNG dans votre navigateur. Sans envoi de fichier, sans filigrane. Sur téléphone et ordinateur.",
     "h1": "Convertir JPG en PNG",
     "intro": "Besoin d'un PNG pour un logo, un outil de création ou un formulaire qui n'accepte pas le JPG ? Ajoutez vos fichiers JPG et téléchargez des PNG sans perte en une seule étape. Tout se passe dans votre navigateur.",
     "blurb": "Transformez vos JPG en PNG sans perte.",
@@ -805,7 +805,7 @@
   },
   "webpToJpg": {
     "title": "Convertir WebP en JPG gratuit - Sans envoi de fichier",
-    "description": "Convertir WebP en JPG gratuitement : transformez vos images WebP en JPG lisibles partout. Sans inscription ni envoi, sur téléphone ou ordinateur.",
+    "description": "Gratuit, illimité, sans inscription : convertissez WebP en JPG pour que vos images s'ouvrent partout. Sans envoi de fichier. Sur téléphone et ordinateur.",
     "h1": "Convertir WebP en JPG",
     "intro": "Les sites web enregistrent souvent leurs images en WebP, mais de nombreux logiciels, imprimantes et formulaires d'envoi n'acceptent que le JPG. Ajoutez vos images WebP et téléchargez des fichiers JPG qui s'ouvrent partout.",
     "blurb": "Transformez vos WebP en JPG lisibles partout.",
@@ -858,14 +858,14 @@
   },
   "faq": {
     "title": "FAQ - Redimensionner, compresser et convertir des images",
-    "description": "Réponses aux questions fréquentes : réduire une image en Ko, taille en cm, photo d'identité, compression et conversion JPG, PNG et WebP.",
+    "description": "Réponses pour redimensionner une image (poids, cm, photo passeport), compresser des photos et convertir JPG, PNG et WebP. Gratuit, illimité, sans inscription.",
     "h1": "Questions fréquentes",
     "intro": "Réponses rapides sur l'outil gratuit de redimensionnement d'images, classées par tâche. Tout se passe dans votre navigateur : vos images ne sont jamais envoyées.",
     "jump": "Aller à"
   },
   "kb10": {
     "title": "Compresser une image à 10 Ko en ligne - Gratuit",
-    "description": "Compressez une photo ou une signature à 10 Ko ou moins, ou réduisez une image à 10 Ko. Gratuit, sans inscription, sans envoi : l'image reste privée.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo ou une signature à 10 Ko dans votre navigateur. Aucun envoi, et votre image reste privée.",
     "h1": "Compresser une image à 10 Ko",
     "intro": "10 KB est une limite très basse, courante pour les signatures, les miniatures et les petites photos des formulaires de candidature. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un JPG de moins de 10 KB.",
     "blurb": "Une signature ou une petite photo de moins de 10 KB.",
@@ -918,7 +918,7 @@
   },
   "kb30": {
     "title": "Compresser une image à 30 Ko en ligne - Gratuit",
-    "description": "Compressez une photo ou une signature à 30 Ko ou moins pour vos formulaires et portails d'examen. Réduire une image à 30 Ko : gratuit, sans inscription.",
+    "description": "Gratuit, illimité, sans inscription : compressez une photo ou une signature à 30 Ko pour formulaires et portails d'examen. Tout reste sur votre appareil.",
     "h1": "Compresser une image à 30 Ko",
     "intro": "Une limite de 30 KB est courante sur les formulaires d'examen, d'emploi et d'administration, où la photo et la signature sont envoyées dans des champs séparés. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un JPG de moins de 30 KB.",
     "blurb": "Une photo de moins de 30 KB pour les formulaires de candidature.",
@@ -971,7 +971,7 @@
   },
   "kb500": {
     "title": "Compresser une image à 500 Ko en ligne - Gratuit",
-    "description": "Compressez une photo à 500 Ko ou moins pour vos e-mails, candidatures et envois, en la gardant nette. Réduire une image : gratuit, sans inscription, privé.",
+    "description": "Gratuit, illimité, sans inscription : compressez une photo à 500 Ko pour e-mails, candidatures et envois, en la gardant nette. Privé.",
     "h1": "Compresser une image à 500 Ko",
     "intro": "500 KB est une limite courante pour les pièces jointes d'e-mail, les candidatures et les formulaires d'envoi qui veulent encore une belle image. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 500 KB qui reste net.",
     "blurb": "Une image de moins de 500 KB, tout en restant nette.",
@@ -1024,7 +1024,7 @@
   },
   "mb1": {
     "title": "Compresser une image à 1 Mo en ligne - Gratuit",
-    "description": "Compressez une image à 1 Mo ou moins pour vos e-mails, formulaires et envois, sans perte visible. Réduire une photo JPG : gratuit, sans inscription, privé.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo à 1 Mo pour e-mails, formulaires et envois, sans perte visible. Tout reste sur votre appareil.",
     "h1": "Compresser une image à 1 Mo",
     "intro": "Une limite de 1 MB est courante sur les messageries, les formulaires de candidature et les sites qui acceptent des photos. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 1 MB qui reste net.",
     "blurb": "Une image de moins de 1 MB pour e-mails et envois.",
@@ -1077,7 +1077,7 @@
   },
   "pixels": {
     "title": "Redimensionner une image en pixels - Largeur et hauteur",
-    "description": "Redimensionnez une image en pixels (px) : saisissez la largeur et la hauteur exactes, gardez les proportions, ajustez ou recadrez. Gratuit, sans inscription.",
+    "description": "Gratuit, illimité, sans inscription : redimensionnez en pixels, largeur et hauteur au choix, gardez les proportions, ajustez ou recadrez. Sur votre appareil.",
     "h1": "Redimensionner une image en pixels",
     "intro": "Définissez la largeur et la hauteur exactes d'une image en pixels, pour un site web, un formulaire, une miniature ou une publication sur les réseaux sociaux. Ajoutez votre image, saisissez la taille et téléchargez le résultat. Les proportions sont verrouillées par défaut : rien n'est étiré.",
     "blurb": "Fixez la largeur et la hauteur exactes en pixels.",
@@ -1130,7 +1130,7 @@
   },
   "bulk": {
     "title": "Redimensionner plusieurs images en même temps - Gratuit",
-    "description": "Redimensionnez plusieurs images en même temps, en masse ou en lot : même taille ou même poids pour des centaines de photos, en ZIP. Gratuit, sans inscription.",
+    "description": "Gratuit, illimité, sans inscription : redimensionnez des centaines de photos en lot à une même taille ou un même poids, en ZIP. Privé, dans le navigateur.",
     "h1": "Redimensionner plusieurs images en même temps",
     "intro": "Redimensionnez de nombreuses images en une seule fois. Ajoutez un dossier entier de photos, choisissez une taille ou une limite de poids pour toutes et téléchargez les résultats dans un seul fichier ZIP. Tout se passe sur votre appareil : pas d'envoi, pas d'attente.",
     "blurb": "Redimensionnez beaucoup de photos d'un coup et téléchargez un ZIP.",
@@ -1183,7 +1183,7 @@
   },
   "jpgToWebp": {
     "title": "Convertir JPG en WebP gratuit - Sans envoi de fichier",
-    "description": "Convertir JPG en WebP dans votre navigateur avec ce convertisseur gratuit : fichiers plus légers, pages plus rapides. Sans inscription, sans envoi.",
+    "description": "Gratuit, illimité, sans inscription : convertissez JPG en WebP dans votre navigateur. Fichiers plus légers, pages plus rapides, qualité au choix. Sans envoi.",
     "h1": "Convertir JPG en WebP",
     "intro": "Les fichiers WebP sont généralement plus légers que les JPG à qualité comparable, ce qui fait charger les sites plus vite. Ajoutez vos images JPG et téléchargez des fichiers WebP en quelques secondes. Rien n'est envoyé : la conversion se fait sur votre appareil.",
     "blurb": "Transformez vos JPG en WebP plus légers.",
@@ -1236,7 +1236,7 @@
   },
   "pngToWebp": {
     "title": "Convertir PNG en WebP gratuit - Sans envoi de fichier",
-    "description": "Convertir PNG en WebP dans votre navigateur avec ce convertisseur gratuit : fichiers bien plus légers, transparence conservée. Sans inscription, sans envoi.",
+    "description": "Gratuit, illimité, sans inscription : convertissez PNG en WebP dans votre navigateur. Fichiers bien plus légers, transparence conservée. Sans envoi de fichier.",
     "h1": "Convertir PNG en WebP",
     "intro": "Les fichiers PNG peuvent être très lourds, surtout pour les photos et les captures d'écran. Le WebP conserve aussi la transparence et est généralement bien plus léger. Ajoutez vos images PNG et téléchargez des fichiers WebP en quelques secondes. Rien n'est envoyé : la conversion se fait sur votre appareil.",
     "blurb": "Transformez vos PNG en WebP bien plus légers.",
@@ -1289,7 +1289,7 @@
   },
   "kb300": {
     "title": "Compresser une image à 300 Ko en ligne - Gratuit",
-    "description": "Compressez une image ou une photo à 300 Ko ou moins pour vos formulaires et envois, en gardant un rendu net. Gratuit, sans inscription, rien n'est envoyé.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo à 300 Ko pour formulaires et envois, en la gardant nette. Tout reste sur votre appareil.",
     "h1": "Compresser une image à 300 Ko",
     "intro": "De nombreux formulaires de candidature, portails d'examen et sites demandent une photo de 300 Ko au maximum. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 300 Ko qui reste net.",
     "blurb": "Une image de moins de 300 Ko pour formulaires et envois.",
@@ -1342,7 +1342,7 @@
   },
   "mb2": {
     "title": "Compresser une image à 2 Mo en ligne - Gratuit",
-    "description": "Compressez une image à 2 Mo ou moins pour vos e-mails, formulaires et envois, presque sans perte visible. Gratuit, sans inscription, reste sur votre appareil.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo à 2 Mo pour e-mails, formulaires et envois, presque sans perte visible. Tout reste sur votre appareil.",
     "h1": "Compresser une image à 2 Mo",
     "intro": "Les messageries, les formulaires de candidature et les pages d'envoi acceptent souvent des images jusqu'à 2 Mo, alors que les photos de téléphone sont généralement plus lourdes. Ajoutez votre image et téléchargez un fichier de moins de 2 Mo qui reste net.",
     "blurb": "Une image de moins de 2 Mo pour e-mails et envois.",
@@ -1395,7 +1395,7 @@
   },
   "imageToPdf": {
     "title": "Image en PDF gratuit - Convertir et fusionner en ligne",
-    "description": "Convertissez des images en PDF gratuitement : fusionnez des photos JPG, PNG et WebP dans votre navigateur. A4 ou Letter, sans inscription ni filigrane.",
+    "description": "Gratuit, illimité, sans inscription : fusionnez des photos JPG, PNG et WebP en un seul PDF dans le navigateur. A4 ou Letter au choix. Sans envoi ni filigrane.",
     "h1": "Convertir une image en PDF",
     "intro": "Transformez une image ou plusieurs en un seul PDF. Ajoutez vos images, placez-les dans l'ordre voulu, choisissez le format de page et téléchargez le PDF. Il est créé sur votre appareil : vos images ne sont jamais envoyées, il n'y a pas de filigrane et aucune limite d'utilisation.",
     "blurb": "Réunissez des images dans un seul PDF, sur votre appareil.",
@@ -1453,7 +1453,7 @@
   },
   "jpgToPdf": {
     "title": "JPG en PDF gratuit - Convertir en ligne, sans envoi",
-    "description": "Convertissez JPG en PDF gratuitement : transformez une ou plusieurs photos en PDF dans votre navigateur. A4 ou Letter, sans inscription ni filigrane.",
+    "description": "Gratuit, illimité, sans inscription : transformez une ou plusieurs photos JPG en PDF dans votre navigateur. A4 ou Letter, ordre conservé. Sans filigrane.",
     "h1": "Convertir JPG en PDF",
     "intro": "Créez un PDF à partir de vos photos JPG. Ajoutez une ou plusieurs images, placez-les dans le bon ordre et téléchargez un seul fichier PDF. Tout se passe sur votre appareil : rien n'est envoyé et il n'y a pas de filigrane.",
     "blurb": "Transformez des photos JPG en un seul PDF.",
@@ -1510,7 +1510,7 @@
   },
   "pngToPdf": {
     "title": "PNG en PDF gratuit - Convertir en ligne, sans envoi",
-    "description": "Convertissez PNG en PDF gratuitement : transformez captures d'écran et images PNG en PDF dans votre navigateur. A4 ou Letter, sans inscription ni filigrane.",
+    "description": "Gratuit, illimité, sans inscription : transformez vos captures d'écran et images PNG en un seul PDF dans le navigateur. A4 ou Letter. Sans envoi ni filigrane.",
     "h1": "Convertir PNG en PDF",
     "intro": "Créez un PDF à partir de vos images PNG et captures d'écran. Ajoutez une ou plusieurs images, placez-les dans le bon ordre et téléchargez un seul PDF. Tout se passe sur votre appareil : rien n'est envoyé et il n'y a pas de filigrane.",
     "blurb": "Transformez des images PNG et des captures d'écran en PDF.",
@@ -1567,7 +1567,7 @@
   },
   "cmToPx": {
     "title": "Convertir cm en pixels - Calculateur gratuit (300 DPI)",
-    "description": "Convertissez cm en pixels gratuitement : saisissez des centimètres, choisissez le DPI et obtenez la taille en pixels pour l'impression et les formulaires.",
+    "description": "Gratuit, illimité, sans inscription : convertissez cm en pixels. Choisissez le DPI, obtenez la taille exacte pour impression, photos passeport et formulaires.",
     "h1": "Convertir cm en pixels",
     "intro": "Saisissez une taille en centimètres et voyez combien de pixels elle représente à votre DPI. Le calculateur affiche aussi les formats d'impression courants en pixels et renvoie vers le redimensionneur d'images gratuit, pour donner à votre image exactement cette taille.",
     "blurb": "Convertissez des centimètres en pixels pour n'importe quel DPI.",
@@ -1620,7 +1620,7 @@
   },
   "inToPx": {
     "title": "Convertir pouces en pixels - Calculateur gratuit",
-    "description": "Convertissez pouces en pixels gratuitement : saisissez des pouces, choisissez le DPI et obtenez la taille exacte en pixels pour tirages photo et formulaires.",
+    "description": "Gratuit, illimité, sans inscription : convertissez pouces en pixels. Choisissez le DPI, obtenez la taille exacte pour impressions, documents et formulaires.",
     "h1": "Convertir pouces en pixels",
     "intro": "Saisissez une taille en pouces et voyez combien de pixels elle représente à votre DPI. Le calculateur affiche aussi les formats d'impression courants en pixels et renvoie vers le redimensionneur d'images gratuit, pour donner à votre image exactement cette taille.",
     "blurb": "Convertissez des pouces en pixels pour n'importe quel DPI.",
@@ -1673,7 +1673,7 @@
   },
   "mmToPx": {
     "title": "Convertir mm en pixels - Calculateur gratuit (300 DPI)",
-    "description": "Convertissez mm en pixels gratuitement : saisissez des millimètres, choisissez le DPI et obtenez la taille en pixels pour photos d'identité et formulaires.",
+    "description": "Gratuit, illimité, sans inscription : convertissez mm en pixels. Choisissez le DPI, obtenez la taille exacte pour formulaires, photos passeport et d'identité.",
     "h1": "Convertir mm en pixels",
     "intro": "Saisissez une taille en millimètres et voyez combien de pixels elle représente à votre DPI. Pratique pour les photos d'identité et de passeport, dont la taille est donnée en millimètres. Le calculateur renvoie vers le redimensionneur d'images gratuit, pour donner à votre image exactement cette taille.",
     "blurb": "Convertissez des millimètres en pixels pour n'importe quel DPI.",
@@ -1726,7 +1726,7 @@
   },
   "pxToCm": {
     "title": "Convertir pixels en cm - Calculateur gratuit (DPI)",
-    "description": "Convertissez pixels en cm gratuitement : saisissez des pixels, choisissez le DPI et obtenez la taille d'impression en cm, mm ou pouces. Sans inscription.",
+    "description": "Gratuit, illimité, sans inscription : convertissez pixels en cm. Saisissez des pixels, choisissez le DPI et obtenez la taille d'impression en cm, mm ou pouces.",
     "h1": "Convertir pixels en cm",
     "intro": "Saisissez une taille en pixels et voyez quelle taille elle atteint à l'impression, en centimètres, à votre DPI. Le calculateur affiche aussi les formats d'impression courants en pixels et renvoie vers le redimensionneur d'images gratuit.",
     "blurb": "Convertissez des pixels en centimètres pour n'importe quel DPI.",
@@ -1779,7 +1779,7 @@
   },
   "webpToPng": {
     "title": "Convertir WebP en PNG gratuit - Sans envoi de fichier",
-    "description": "Convertir WebP en PNG gratuitement : transformez vos images WebP en PNG dans votre navigateur, transparence conservée. Sans inscription, sans envoi.",
+    "description": "Gratuit, illimité, sans inscription : convertissez WebP en PNG dans votre navigateur et conservez la transparence. Sans envoi de fichier.",
     "h1": "Convertir WebP en PNG",
     "intro": "Transformez vos images WebP en fichiers PNG qui s'ouvrent dans tous les logiciels. Les zones transparentes restent transparentes. Ajoutez vos fichiers WebP, cliquez sur le bouton et téléchargez les PNG, ou un ZIP qui les contient tous.",
     "blurb": "Transformez vos WebP en fichiers PNG.",
@@ -1832,7 +1832,7 @@
   },
   "gifToJpg": {
     "title": "Convertir GIF en JPG gratuit - Sans envoi de fichier",
-    "description": "Convertir GIF en JPG gratuitement : transformez vos images GIF en JPG dans votre navigateur et choisissez la qualité. Sans inscription, sans envoi, sans limite.",
+    "description": "Gratuit, illimité, sans inscription : convertissez GIF en JPG dans votre navigateur et choisissez la qualité. Sans envoi de fichier.",
     "h1": "Convertir GIF en JPG",
     "intro": "Transformez vos images GIF en fichiers JPG en une seule étape. Le JPG est accepté presque partout et pèse bien moins pour les photos. Ajoutez vos fichiers GIF, cliquez sur le bouton et téléchargez les JPG, ou un ZIP qui les contient tous.",
     "blurb": "Transformez vos GIF en fichiers JPG.",
@@ -1885,7 +1885,7 @@
   },
   "bmpToJpg": {
     "title": "Convertir BMP en JPG gratuit - Sans envoi de fichier",
-    "description": "Convertir BMP en JPG gratuitement : transformez de gros BMP en petits JPG dans votre navigateur, qualité au choix. Sans inscription, sans envoi, sans limite.",
+    "description": "Gratuit, illimité, sans inscription : transformez de gros BMP en petits JPG dans votre navigateur et choisissez la qualité. Sans envoi de fichier.",
     "h1": "Convertir BMP en JPG",
     "intro": "Les fichiers BMP sont très volumineux, car ils ne sont pas compressés. Transformez-les en JPG, bien plus légers et lisibles partout. Ajoutez vos fichiers BMP, cliquez sur le bouton et téléchargez les JPG, ou un ZIP qui les contient tous.",
     "blurb": "Transformez vos gros BMP en petits JPG.",
@@ -1938,7 +1938,7 @@
   },
   "avifToJpg": {
     "title": "Convertir AVIF en JPG gratuit - Sans envoi de fichier",
-    "description": "Convertir AVIF en JPG gratuitement : transformez vos images AVIF en JPG lisibles partout, dans votre navigateur. Sans inscription, sans envoi et sans limite.",
+    "description": "Gratuit, illimité, sans inscription : convertissez AVIF en JPG pour des images lisibles partout, dans votre navigateur. Sans envoi de fichier.",
     "h1": "Convertir AVIF en JPG",
     "intro": "L'AVIF est un format récent que de nombreux logiciels et sites ne savent pas encore ouvrir. Transformez vos images AVIF en JPG qui fonctionnent partout. Ajoutez vos fichiers AVIF, cliquez sur le bouton et téléchargez les JPG, ou un ZIP qui les contient tous.",
     "blurb": "Transformez vos AVIF en fichiers JPG.",
@@ -1991,7 +1991,7 @@
   },
   "jfifToJpg": {
     "title": "Convertir JFIF en JPG gratuit - Sans envoi de fichier",
-    "description": "Convertir JFIF en JPG gratuitement : enregistrez vos images .jfif en fichiers .jpg normaux dans votre navigateur. Sans inscription, sans envoi, sans limite.",
+    "description": "Gratuit, illimité, sans inscription : enregistrez vos images .jfif en fichiers .jpg normaux dans votre navigateur, acceptés partout. Sans envoi de fichier.",
     "h1": "Convertir JFIF en JPG",
     "intro": "Certains téléchargements et navigateurs enregistrent les images en fichiers .jfif, que de nombreux sites et formulaires refusent. Transformez-les en JPG normaux en une seule étape. Ajoutez vos fichiers JFIF, cliquez sur le bouton et téléchargez les JPG, ou un ZIP qui les contient tous.",
     "blurb": "Transformez vos images .jfif en JPG normaux.",
@@ -2044,7 +2044,7 @@
   },
   "kb150": {
     "title": "Compresser une image à 150 Ko en ligne - Gratuit",
-    "description": "Compressez une image à 150 Ko ou moins pour vos formulaires et portails d'examen, en gardant un rendu net. Gratuit, sans inscription, rien n'est envoyé.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo à 150 Ko pour formulaires et portails d'examen, en la gardant nette. Tout reste sur votre appareil.",
     "h1": "Compresser une image à 150 Ko",
     "intro": "Les formulaires de candidature, portails d'examen et sites d'emploi demandent souvent une photo de 150 Ko au maximum. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 150 Ko qui reste net.",
     "blurb": "Une image de moins de 150 Ko pour formulaires et portails.",
@@ -2097,7 +2097,7 @@
   },
   "mb5": {
     "title": "Compresser une image à 5 Mo en ligne - Gratuit",
-    "description": "Compressez une image à 5 Mo ou moins pour vos e-mails, formulaires et envois, presque sans perte visible. Gratuit, sans inscription, reste sur votre appareil.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une grosse photo à 5 Mo pour e-mails, formulaires et envois, quasi sans perte visible. Tout reste sur l'appareil.",
     "h1": "Compresser une image à 5 Mo",
     "intro": "Les messageries, les formulaires de candidature et les pages d'envoi acceptent souvent des fichiers jusqu'à 5 Mo, alors que les photos d'un téléphone ou d'un appareil photo récent peuvent être plus lourdes. Ajoutez votre image et téléchargez un fichier de moins de 5 Mo qui reste net.",
     "blurb": "Une image de moins de 5 Mo pour e-mails et envois.",
@@ -2150,7 +2150,7 @@
   },
   "kb15": {
     "title": "Compresser une image à 15 Ko en ligne - Gratuit",
-    "description": "Compressez une image ou une signature à 15 Ko ou moins pour les formulaires stricts, en gardant un maximum de clarté. Gratuit, sans inscription, sans envoi.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo ou une signature à 15 Ko pour les formulaires stricts, en gardant un maximum de clarté. Aucun envoi.",
     "h1": "Compresser une image à 15 Ko",
     "intro": "Certains formulaires n'acceptent que de très petites images, comme une signature ou une photo format timbre de 15 Ko. Cette page règle la limite à votre place : ajoutez votre image et téléchargez un fichier de moins de 15 Ko qui reste lisible.",
     "blurb": "Une toute petite image de moins de 15 Ko pour formulaires stricts.",
@@ -2203,7 +2203,7 @@
   },
   "kb25": {
     "title": "Compresser une image à 25 Ko en ligne - Gratuit",
-    "description": "Compressez une image ou une signature à 25 Ko ou moins pour vos formulaires et portails, en gardant un rendu net. Gratuit, sans inscription, sans envoi.",
+    "description": "Gratuit, illimité, sans inscription : réduisez une photo ou une signature à 25 Ko pour formulaires et portails, en la gardant nette. Tout reste sur l'appareil.",
     "h1": "Compresser une image à 25 Ko",
     "intro": "Les formulaires et portails qui demandent une petite photo ou une signature fixent souvent la limite à 25 Ko. Cette page la règle pour vous : ajoutez votre image et téléchargez un fichier de moins de 25 Ko qui reste net.",
     "blurb": "Une image de moins de 25 Ko pour formulaires et portails.",
@@ -2256,7 +2256,7 @@
   },
   "pxToIn": {
     "title": "Convertir pixels en pouces - Calculateur gratuit (DPI)",
-    "description": "Convertissez pixels en pouces gratuitement : saisissez les pixels, choisissez le DPI et lisez la taille d'impression en pouces. Pour photos et documents.",
+    "description": "Gratuit, illimité, sans inscription : convertissez pixels en pouces. Choisissez le DPI, lisez la taille d'impression en pouces pour photos, documents et écrans.",
     "h1": "Convertir pixels en pouces",
     "intro": "Saisissez une taille en pixels et voyez combien de pouces elle fait à l'impression, à votre DPI. Le calculateur affiche aussi les formats d'impression courants en pixels et renvoie vers le redimensionneur d'images gratuit.",
     "blurb": "Convertissez des pixels en pouces pour n'importe quel DPI.",
@@ -2309,7 +2309,7 @@
   },
   "pxToMm": {
     "title": "Convertir pixels en mm - Calculateur gratuit (DPI)",
-    "description": "Convertissez pixels en mm gratuitement : saisissez les pixels, choisissez le DPI et lisez la taille en millimètres. Pratique pour les photos d'identité.",
+    "description": "Gratuit, illimité, sans inscription : convertissez pixels en mm. Choisissez le DPI, obtenez la taille d'impression, utile pour photos passeport et d'identité.",
     "h1": "Convertir pixels en mm",
     "intro": "Saisissez une taille en pixels et voyez combien de millimètres elle fait à l'impression, à votre DPI. Pratique pour les photos de passeport et d'identité, dont la taille est donnée en millimètres. Le calculateur renvoie vers le redimensionneur d'images gratuit.",
     "blurb": "Convertissez des pixels en millimètres pour n'importe quel DPI.",
@@ -2362,7 +2362,7 @@
   },
   "paperPx": {
     "title": "Format A4 en pixels : A5, Letter, de 72 à 600 DPI",
-    "description": "Format A4 en pixels à 72, 96, 150, 300 et 600 DPI, avec A3, A5, A6, Letter et Legal dans un seul tableau et un calculateur gratuit. Sur votre appareil.",
+    "description": "Format A4 en pixels à 72, 96, 150, 300 et 600 DPI, avec A3, A5, A6, Letter et Legal dans un seul tableau et un calculateur. Gratuit, illimité, sans inscription.",
     "h1": "Formats de papier en pixels (A4, A5, Letter)",
     "intro": "Combien de pixels fait une page A4 ? Cela dépend du DPI. Le tableau donne les formats de papier courants en pixels pour cinq valeurs de DPI, et le calculateur convertit n'importe quelle autre taille.",
     "blurb": "A4, A5, Letter et plus en pixels, pour n'importe quel DPI.",
@@ -2417,7 +2417,7 @@
   },
   "instagramSize": {
     "title": "Taille image Instagram : publication, story, reel - Gratuit",
-    "description": "Taille d'image Instagram en pixels : publications carrées et portrait, stories et reels. Adaptez votre photo gratuitement, sans envoi ni inscription.",
+    "description": "Taille d'image Instagram en pixels : publications carrées et portrait, stories et reels. Gratuit, illimité, sans inscription : redimensionnez votre photo.",
     "h1": "Taille image Instagram",
     "intro": "Une image rend mieux sur Instagram quand elle a déjà les bonnes proportions. Choisissez la taille ci-dessous : l'outil redimensionne et recadre votre photo en conséquence, sur votre appareil.",
     "blurb": "Adaptez vos photos aux publications, stories et reels Instagram.",
@@ -2472,7 +2472,7 @@
   },
   "youtubeSize": {
     "title": "Taille miniature YouTube : 1280x720 - Gratuit",
-    "description": "Une miniature YouTube fait 1280 x 720 pixels (16:9). Redimensionnez votre image en miniature ou en bannière, gratuitement, sans envoi ni inscription.",
+    "description": "Une miniature YouTube fait 1280 x 720 pixels (16:9). Gratuit, illimité, sans inscription : redimensionnez votre image en miniature ou en bannière de chaîne.",
     "h1": "Taille miniature YouTube",
     "intro": "Une miniature YouTube fait 1280 × 720 pixels, en 16:9. Ajoutez votre image : l'outil la redimensionne et la recadre à cette taille, sur votre appareil, et vous montre le poids du fichier.",
     "blurb": "Redimensionnez vos images en miniature ou bannière YouTube.",
@@ -2527,7 +2527,7 @@
   },
   "facebookSize": {
     "title": "Taille image Facebook : couverture, publication - Gratuit",
-    "description": "Taille d'image Facebook en pixels pour les photos de couverture et les publications. Adaptez votre image gratuitement, sans envoi ni inscription.",
+    "description": "Taille d'image Facebook en pixels : photos de couverture et publications. Gratuit, illimité, sans inscription : redimensionnez votre image sur votre appareil.",
     "h1": "Taille image Facebook",
     "intro": "Une image rend mieux sur Facebook quand elle a déjà les bonnes proportions. Choisissez la taille ci-dessous : l'outil redimensionne et recadre votre image en conséquence, sur votre appareil.",
     "blurb": "Adaptez vos images à une couverture ou une publication Facebook.",
@@ -2582,7 +2582,7 @@
   },
   "whatsappSize": {
     "title": "Taille photo de profil WhatsApp et statut - Gratuit",
-    "description": "La photo de profil WhatsApp fait 500 x 500 pixels et le statut 1080 x 1920. Adaptez votre photo à WhatsApp gratuitement, sans envoi ni inscription.",
+    "description": "La photo de profil WhatsApp fait 500 x 500 pixels et le statut 1080 x 1920. Gratuit, illimité, sans inscription : redimensionnez votre photo pour WhatsApp.",
     "h1": "Taille photo de profil WhatsApp",
     "intro": "WhatsApp affiche votre photo de profil en cercle : une image carrée convient donc le mieux. Ajoutez votre photo : l'outil la recadre et la redimensionne à la bonne taille, sur votre appareil.",
     "blurb": "Redimensionnez vos photos pour un profil ou un statut WhatsApp.",
